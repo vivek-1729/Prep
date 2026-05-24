@@ -1,0 +1,155 @@
+{
+  "moduleId": "bain-style",
+  "moduleTitle": "Bain Case Style",
+  "generationBatch": "bain-style-dc2d9d9a3a",
+  "theoryContentHash": "03a111e5",
+  "generatedAt": "2026-05-23T10:16:47.849Z",
+  "questions": [
+    {
+      "id": "bain-style-mcq-01",
+      "type": "mcq",
+      "kind": "recall",
+      "difficulty": 1,
+      "prompt": "What is the primary structure of Bain case interviews?",
+      "options": [
+        "Candidate-led",
+        "Interviewer-led",
+        "Team-based",
+        "Role-playing"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bain interviews are primarily candidate-led, meaning the candidate controls the structure and pacing of the case."
+    },
+    {
+      "id": "bain-style-mcq-02",
+      "type": "mcq",
+      "kind": "recall",
+      "difficulty": 1,
+      "prompt": "Which of the following best describes the tone of Bain interviews?",
+      "options": [
+        "Overly formal",
+        "Conversational",
+        "Competitive",
+        "Interrogative"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bain interviews are typically conversational rather than overly formal, focusing on natural dialogue."
+    },
+    {
+      "id": "bain-style-mcq-03",
+      "type": "mcq",
+      "kind": "recall",
+      "difficulty": 1,
+      "prompt": "What type of problems do Bain cases typically address?",
+      "options": [
+        "Technical issues",
+        "Personal development",
+        "Approachable business situations",
+        "Legal cases"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bain cases focus on relatable business situations such as retail and consumer brands."
+    },
+    {
+      "id": "bain-style-mcq-04",
+      "type": "mcq",
+      "kind": "application",
+      "difficulty": 2,
+      "prompt": "If a candidate identifies a potential growth strategy in a Bain case, what should they do next?",
+      "options": [
+        "Directly recommend an immediate implementation",
+        "Quantify the potential trade-offs associated with it",
+        "Ask the interviewer for validation",
+        "Ignore it and move to the next topic"
+      ],
+      "correctIndex": 1,
+      "explanation": "Candidates should quantify the trade-offs between options to support their recommendations thoughtfully."
+    },
+    {
+      "id": "bain-style-mcq-05",
+      "type": "mcq",
+      "kind": "application",
+      "difficulty": 2,
+      "prompt": "You are in a Bain case and need data on customer behavior. What is the best way to request this data?",
+      "options": [
+        "Demand the numbers from the interviewer",
+        "Clearly articulate why this data is essential",
+        "Ignore data requests and proceed with assumptions",
+        "Wait for the interviewer to offer the data"
+      ],
+      "correctIndex": 1,
+      "explanation": "Candidates should articulate the importance of data to drive discussions and show understanding of the case context."
+    },
+    {
+      "id": "bain-style-mcq-06",
+      "type": "mcq",
+      "kind": "application",
+      "difficulty": 3,
+      "prompt": "During a discussion about a promotional strategy for a Coffee Shop Co. case, you suspect you're not addressing the root cause. What is your next step?",
+      "options": [
+        "Stick with the promotional ideas being discussed",
+        "Stop and reassess what the root causes might be",
+        "Wait for the interviewer to change the topic",
+        "Continue pushing for a decision on promotions"
+      ],
+      "correctIndex": 1,
+      "explanation": "It's vital to reassess the root causes before proceeding vigorously with solutions to ensure that the correct problem is being addressed."
+    },
+    {
+      "id": "bain-style-short-answer-01",
+      "type": "short_answer",
+      "kind": "application",
+      "difficulty": 2,
+      "prompt": "You are preparing for a FashionCo case where you need to diagnose a five-year revenue decline. What steps would you take?",
+      "rubric": [
+        "Identify potential causes of revenue decline",
+        "Apply a structured approach to diagnose issues",
+        "Suggest appropriate strategic options",
+        "Present findings clearly in a summary"
+      ],
+      "sampleAnswer": "First, I would analyze revenue trends and identify key areas of decline, such as changes in customer behavior. Next, I would evaluate market conditions, competition, and internal factors like product offerings. After diagnosing, I would suggest options like launching a loyalty program to retain customers or evaluating the feasibility of opening new stores based on performance."
+    },
+    {
+      "id": "bain-style-short-answer-02",
+      "type": "short_answer",
+      "kind": "application",
+      "difficulty": 3,
+      "prompt": "You have an upcoming Bain interview. How would you prepare for a case focusing on customer economics?",
+      "rubric": [
+        "Show understanding of key customer metrics",
+        "Explain the steps of your preparation",
+        "Demonstrate familiarity with Bain case structure",
+        "Include possible practice methods"
+      ],
+      "sampleAnswer": "I would start by reviewing key customer metrics such as customer lifetime value and acquisition cost. To prepare, I'd practice candidate-led cases focusing on customer economics while utilizing Bain's resources. I’d also ensure that I can perform mental math accurately and quickly for calculations related to revenues and margins, which are crucial for presenting in the case."
+    },
+    {
+      "id": "bain-style-short-answer-03",
+      "type": "short_answer",
+      "kind": "application",
+      "difficulty": 2,
+      "prompt": "What is an effective way to close a case during a Bain interview, specifically after discussing options?",
+      "rubric": [
+        "Summarize the key findings",
+        "Present a clear recommendation",
+        "Address potential risks or trade-offs",
+        "Call to action for CEO or stakeholders"
+      ],
+      "sampleAnswer": "To effectively close a case, I would begin by summarizing the main insights discussed, highlighting the options considered. Then, I would clearly state my recommendation, focusing on the option with the highest impact based on our analysis. Additionally, I would address key risks associated with my recommendation and conclude with a concrete action plan for the CEO that focuses on immediate next steps."
+    },
+    {
+      "id": "bain-style-short-answer-04",
+      "type": "short_answer",
+      "kind": "application",
+      "difficulty": 2,
+      "prompt": "Describe how you would manage time during a 30-minute Bain case interview.",
+      "rubric": [
+        "Demonstrate awareness of time management",
+        "Explain pacing for different segments",
+        "Include monitoring progress",
+        "Adapt approach as necessary"
+      ],
+      "sampleAnswer": "I would break the 30-minute case into segments, allocating 10 minutes for problem identification, 15 minutes for analysis and discussion of options, and 5 minutes for the conclusion. Throughout, I would regularly check my watch to gauge progress and adjust as needed, ensuring I allocate enough time for key parts of the case, particularly the conclusion to summarize my findings effectively."
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "description": "Case source files merged at load/seed time. Add any *-cases.json or list explicit files.",
+  "patterns": ["*-cases.json"],
+  "files": ["cases.json"]
+}

@@ -1,0 +1,114 @@
+{
+  "id": "communication",
+  "section": "meta",
+  "placeholder": false,
+  "tag": "Case Meta-Skill",
+  "title": "Communicating While Thinking",
+  "subtitle": "Consulting interviews reward structured thinking made audible — signpost, hypothesize, narrate math, and checkpoint without filling silence with noise.",
+  "blocks": [
+    {
+      "type": "prose",
+      "title": "When to use",
+      "body": "Use deliberate communication throughout the entire case — not only at the opening and close. This meta-skill matters whenever you are structuring, interpreting exhibits, doing math, brainstorming, or synthesizing under interviewer scrutiny.\n\nIt is especially high-stakes when: you need time to think (silence feels like failure), you are mid-calculation, you receive contradictory data, or you are in a candidate-led case where the interviewer has little visibility into your logic unless you narrate it.\n\nStrong communication does not mean talking constantly. It means the interviewer always knows your current hypothesis, your plan, and what you are doing next."
+    },
+    {
+      "type": "steps",
+      "title": "Core approach",
+      "steps": [
+        "Signpost: state where you are in the case and what comes next (\"Now I'll move from revenue to variable costs\")",
+        "Hypothesize: tie each branch to a testable belief (\"If mix shift is the driver, we should see margin fall in e-commerce\")",
+        "Think aloud: narrate setup before calculating — inputs, formula, expected order of magnitude",
+        "Checkpoint: ask if direction is right before a long dive (more common in candidate-led)",
+        "Synthesize in flight: every 5-10 minutes, state \"so what\" from what you learned",
+        "Close loops: when you finish a branch, say what you concluded and whether the hypothesis holds"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "How to run it in a live case",
+      "steps": [
+        "After your opening, announce the first branch and why it is highest priority",
+        "Before reading an exhibit, say what you are looking for (\"I want to see whether Region B drove the decline\")",
+        "When stuck, verbalize options: \"I see two explanations — I'll test the larger revenue impact first\"",
+        "For math: write the equation, plug numbers verbally, sanity-check against benchmarks",
+        "After math, interpret: \"That implies roughly $40M savings, which is material but not sufficient alone\"",
+        "When pivoting, acknowledge new data: \"This contradicts my hypothesis — I'll weight competitive response more\"",
+        "Before recommendation, preview: \"Based on the analysis, I'm leaning toward Option A because...\"",
+        "Deliver the final answer in pyramid style: recommendation first, then supporting points"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "What good sounds like",
+      "items": [
+        "I'll structure my analysis into three parts and start with customer economics because that's where the largest gap sits",
+        "My hypothesis is that volume is stable but price/mix deteriorated — I'll test that with segment data",
+        "I'm going to calculate total savings as rural families times monthly savings times twelve months",
+        "The order of magnitude looks reasonable — about 1% of revenue — so I'll proceed to sensitivity",
+        "So what: even though revenue grew, contribution margin fell in the discount channel",
+        "Does it make sense to explore pricing next, or should I go deeper on operations first?",
+        "To summarize where we are: the problem is concentrated in one region, and the primary lever is mix, not price"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Common mistakes",
+      "items": [
+        "Long silent stretches while scribbling — interviewer cannot coach or score your logic",
+        "Rambling without signposts — lists of ideas with no hierarchy or priority",
+        "Stating conclusions without explaining the reasoning chain",
+        "Doing math in a black box and only sharing the final number",
+        "Using jargon or acronyms without defining them once",
+        "Repeating the case prompt instead of adding insight",
+        "Never updating the hypothesis when data changes",
+        "Apologizing excessively instead of correcting course confidently",
+        "Asking for validation after every trivial step (over-checkpointing in interviewer-led)",
+        "Ending branches without a \"so what\" — analysis that does not accumulate toward a recommendation"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Interviewer probes",
+      "items": [
+        "Walk me through your thought process on that calculation",
+        "What are you trying to learn from this exhibit?",
+        "Summarize your findings so far in 30 seconds",
+        "Why did you prioritize this branch over the others?",
+        "What would change your mind?",
+        "Explain that chart to the CEO in plain language",
+        "You went quiet for a while — what were you thinking?",
+        "If you had to cut your answer in half, what would you keep?",
+        "How would you communicate this recommendation to a skeptical client?",
+        "What is the one number that matters most here?"
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "Firm differences",
+      "left": "McKinsey: shorter answers, less rambling, excel at crisp synthesis after each question. Checkpoints are lighter — the interviewer steers. Precision and brevity beat lengthy narration.",
+      "right": "BCG/Bain: more continuous narration expected — you drive, so signposting and hypothesis updates carry the case. Written cases reward the same clarity in prose form."
+    },
+    {
+      "type": "prose",
+      "title": "Pro tip",
+      "body": "Treat the interviewer as a client partner, not an examiner. Consultants do not hide their thinking — they make it easy to follow and easy to challenge. If you are unsure, say what you would test next rather than guessing silently."
+    },
+    {
+      "type": "list",
+      "title": "Practice prompts",
+      "items": [
+        "Narrate a market sizing for electric vehicle chargers in Germany without writing anything for two minutes",
+        "Interpret a two-table exhibit (survey scores by region) out loud with hypotheses",
+        "Recover from a 2x math error mid-stream — show how you communicate the fix",
+        "Give a 60-second \"so what\" after a profitability branch",
+        "Practice pyramid-style recommendation: answer first, then three supports"
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "How this connects to other frameworks",
+      "left": "Every core framework needs communication scaffolding: profitability (segment before drill), market sizing (assumptions stated), market entry (separate attractiveness from right-to-win). Communication is how frameworks become interview performance.",
+      "right": "Combine with Case Opening (set the narrative arc), Handling Curveballs (acknowledge-reframe-adjust out loud), and Synthesis & Close (pyramid recommendation). In the app, practice narration in Full Case Prep Guided mode before Free simulation."
+    }
+  ]
+}

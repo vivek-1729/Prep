@@ -1,0 +1,155 @@
+{
+  "moduleId": "bcg-style",
+  "moduleTitle": "BCG Case Style",
+  "generationBatch": "bcg-style-a1ffda61e8",
+  "theoryContentHash": "3757af13",
+  "generatedAt": "2026-05-23T10:17:05.714Z",
+  "questions": [
+    {
+      "id": "bcg-style-mcq-01",
+      "type": "mcq",
+      "kind": "recall",
+      "difficulty": 1,
+      "prompt": "What type of flow should candidates expect during a BCG case interview?",
+      "options": [
+        "Interviewer-led flow",
+        "Candidate-led flow",
+        "Group-led flow",
+        "Panel interview format"
+      ],
+      "correctIndex": 1,
+      "explanation": "Candidates are expected to lead the case, presenting their structure and guiding the discussion."
+    },
+    {
+      "id": "bcg-style-mcq-02",
+      "type": "mcq",
+      "kind": "recall",
+      "difficulty": 1,
+      "prompt": "What is a common mistake candidates make in BCG case interviews?",
+      "options": [
+        "Providing too many examples",
+        "Analysis paralysis",
+        "Being too decisive",
+        "Over-preparing written formats"
+      ],
+      "correctIndex": 1,
+      "explanation": "Analysis paralysis occurs when candidates explore too many branches without synthesizing their insights."
+    },
+    {
+      "id": "bcg-style-mcq-03",
+      "type": "mcq",
+      "kind": "recall",
+      "difficulty": 1,
+      "prompt": "What should candidates do when preparing for a BCG case?",
+      "options": [
+        "Focus only on verbal case practices",
+        "Prioritize all possible datasets equally",
+        "Practice full candidate-led openings",
+        "Avoid using structured arguments"
+      ],
+      "correctIndex": 2,
+      "explanation": "Candidates should practice full candidate-led openings to effectively drive the case."
+    },
+    {
+      "id": "bcg-style-mcq-04",
+      "type": "mcq",
+      "kind": "application",
+      "difficulty": 2,
+      "prompt": "During a case about GenCo prioritizing growth initiatives, which question should you ask first?",
+      "options": [
+        "What data do you need next and why?",
+        "How would you structure this problem for the CEO?",
+        "What are the top three drivers?",
+        "How would you implement this in the organization?"
+      ],
+      "correctIndex": 1,
+      "explanation": "Structuring the problem appropriately is essential before diving into specific data requests."
+    },
+    {
+      "id": "bcg-style-mcq-05",
+      "type": "mcq",
+      "kind": "application",
+      "difficulty": 2,
+      "prompt": "If tasked with analyzing a chart showing market share changes, what is a key aspect to focus on?",
+      "options": [
+        "Just read the numbers",
+        "Identify implications for the recommendation",
+        "Discuss it with another candidate",
+        "Ignore it and move to the next point"
+      ],
+      "correctIndex": 1,
+      "explanation": "Understanding the implications of data is crucial for making clear recommendations."
+    },
+    {
+      "id": "bcg-style-mcq-06",
+      "type": "mcq",
+      "kind": "application",
+      "difficulty": 3,
+      "prompt": "You are analyzing potential tradeoffs for a new product. Which approach should you take?",
+      "options": [
+        "List all advantages and disadvantages without prioritizing",
+        "Focus solely on financial implications",
+        "Identify key tradeoffs between growth, margin, and conflict",
+        "Take a narrow view of the product value"
+      ],
+      "correctIndex": 2,
+      "explanation": "It's important to consider multiple aspects such as growth potential, profit margins, and potential conflicts."
+    },
+    {
+      "id": "bcg-style-short-01",
+      "type": "short_answer",
+      "kind": "application",
+      "difficulty": 2,
+      "prompt": "How would you drive a BCG case on prioritizing initiatives in the healthcare sector?",
+      "rubric": [
+        "Identifies relevant healthcare-specific issues",
+        "Prioritizes based on strategic impact",
+        "Proposes a structured approach",
+        "Considers potential trade-offs"
+      ],
+      "sampleAnswer": "To drive a case on prioritizing healthcare initiatives, I would first identify the key market dynamics affecting growth, such as regulatory changes and patient needs. Then, I would create a structured framework to evaluate each initiative based on its strategic impact, feasibility, and alignment with company goals. I would also consider trade-offs like budget constraints versus potential return on investment."
+    },
+    {
+      "id": "bcg-style-short-02",
+      "type": "short_answer",
+      "kind": "application",
+      "difficulty": 2,
+      "prompt": "You are presented with a dataset on customer preferences. Describe your approach to utilizing this data in a case.",
+      "rubric": [
+        "Defines the hypothesis based on initial data",
+        "Assigns priorities for which data to analyze first",
+        "Integrates findings into the overall recommendation",
+        "Explains implications of data insights"
+      ],
+      "sampleAnswer": "My approach would begin with forming a hypothesis about customer preferences based on known market trends. I'd prioritize analyzing data points that directly relate to this hypothesis to confirm or challenge it. After interpreting the data, I'd integrate key insights into my final recommendation, highlighting how these preferences influence strategic decisions."
+    },
+    {
+      "id": "bcg-style-short-03",
+      "type": "short_answer",
+      "kind": "application",
+      "difficulty": 3,
+      "prompt": "In preparing for a BCG written case, what steps would you take?",
+      "rubric": [
+        "Outlines a clear reading strategy",
+        "Develops an organized memo structure",
+        "Identifies key recommendations and risks",
+        "Demonstrates time management"
+      ],
+      "sampleAnswer": "To prepare for a written case, I would start by skimming the material to identify key themes and issues. I would then outline my memo structure, ensuring it includes an introduction, a recommendation section, and risk assessments. Time management would be crucial, so I would allocate specific time blocks for each part of the reading and writing process to stay focused and efficient."
+    },
+    {
+      "id": "bcg-style-short-04",
+      "type": "short_answer",
+      "kind": "application",
+      "difficulty": 3,
+      "prompt": "How would you synthesize insights from multiple exhibits during a case?",
+      "rubric": [
+        "Identifies overlapping data points across exhibits",
+        "Draws conclusions based on integrated information",
+        "Communicates findings clearly",
+        "Links insights to the case recommendation"
+      ],
+      "sampleAnswer": "In synthesizing insights from multiple exhibits, I would first identify overlapping data points and trends between them. This would allow me to draw more robust conclusions based on integrated information. I would communicate these findings clearly and connect them directly to my case recommendations, ensuring the analysis is cohesive and logically flows into the final proposal."
+    }
+  ]
+}

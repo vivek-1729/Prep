@@ -1,0 +1,102 @@
+{
+  "id": "mckinsey-style",
+  "section": "firm",
+  "placeholder": false,
+  "tag": "Firm Format",
+  "title": "McKinsey Case Style",
+  "subtitle": "Interviewer-led, quantitative, and synthesis-heavy — the interviewer steers while you deliver crisp structure, accurate math, and clear answers under pressure.",
+  "blocks": [
+    {
+      "type": "prose",
+      "title": "When to use",
+      "body": "Use this module when preparing for McKinsey first- and second-round interviews, PST/Solve-adjacent problem solving, and any interviewer-led simulation. McKinsey cases typically feel like a series of focused questions rather than a single 45-minute monologue you control.\n\nOfficial McKinsey practice cases in this app (Beautify, Diconsa, Electro-Light, Talbot Trucks) mirror the firm's emphasis on structured communication, exhibit interpretation, and multi-step math with real-world context. PEI (Personal Experience Interview) is separate but often back-to-back with cases — bring the same clarity and answer-first discipline."
+    },
+    {
+      "type": "list",
+      "title": "What to expect",
+      "items": [
+        "Interviewer-led flow: you answer the question asked, then wait for the next probe",
+        "Short, precise responses with periodic deep dives on one branch",
+        "Heavy emphasis on numerical accuracy, units, and sanity checks",
+        "Exhibits released when relevant — often charts, tables, or survey data mid-case",
+        "Brainstorming questions that still require MECE buckets (not unstructured lists)",
+        "Frequent synthesis: \"What does this mean for the client?\" after quantitative work",
+        "Cases spanning profitability, market entry, operations, and digital/AI themes",
+        "Partner rounds with more curveballs, pushback, and judgment under ambiguity"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "How to prepare",
+      "steps": [
+        "Complete McKinsey Solve or legacy problem-solving practice on the official site (see Online Assessments)",
+        "Drill mental math and breakeven / NPV-style setups with explicit assumptions",
+        "Practice interviewer-led: answer, stop, listen — resist running the full case yourself",
+        "Run all four official library cases twice: once Guided, once Free simulation",
+        "Record yourself on 60-second synthesis closes — answer first, always",
+        "Prepare 5-8 PEI stories with Situation-Action-Result and measurable impact",
+        "Review meta-skills: Case Opening (tight), Communicating While Thinking (brief narration), Synthesis & Close"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "How to practice in app",
+      "items": [
+        "Full Case Prep → Case Library → filter McKinsey → Beautify (virtual beauty advisors, training economics, AI exhibit)",
+        "Diconsa (rural financial services, benefit-payment savings math, regional survey exhibits)",
+        "Electro-Light (manufacturer profitability and pricing — operations + financial tradeoffs)",
+        "Talbot Trucks (B2B equipment / services case — segmentation and growth logic)",
+        "Set interview format to interviewer-led in simulation settings when available",
+        "Start Guided mode to learn question pacing; graduate to Free for realistic pressure",
+        "Pair cases with Theory → Interviewer vs Candidate-Led and McKinsey Case Style review after each debrief"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Common mistakes",
+      "items": [
+        "Treating McKinsey like a BCG case and talking for five minutes without a question",
+        "Skipping the recap at the start — interviewers still want a crisp situation restatement",
+        "Black-box math — no setup, no units, no order-of-magnitude check",
+        "Ignoring the exact question (answering a broader case than asked)",
+        "Weak brainstorming — long lists without categories or prioritization",
+        "Failing to interpret exhibits: describing data without \"so what\"",
+        "No recommendation at the end — endless analysis without a decision",
+        "Under-preparing Solve and over-preparing only live cases",
+        "PEI stories without personal ownership or quantified impact"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Interviewer probes",
+      "items": [
+        "Walk me through your calculation step by step",
+        "What does this exhibit tell you about the client's decision?",
+        "Brainstorm five factors — now bucket them MECE",
+        "What would you tell the CEO in 60 seconds?",
+        "How sensitive is your answer to assumption X?",
+        "What is the biggest risk to your recommendation?",
+        "We only have time for one more analysis — what do you choose?",
+        "Challenge your hypothesis with this new data point",
+        "How does your answer change for a different segment?",
+        "Why McKinsey — tie to problem-solving style you demonstrated today"
+      ]
+    },
+    {
+      "type": "prose",
+      "title": "Pro tip",
+      "body": "In McKinsey rounds, brevity is respect for the interviewer's plan. When you do not know the answer, say what you would test and why — that is better than rambling. The four official cases in the library are high-fidelity prep; run them until math and synthesis feel automatic."
+    },
+    {
+      "type": "list",
+      "title": "Practice prompts",
+      "items": [
+        "Beautify: calculate years to profitability under stated assumptions — narrate every step",
+        "Diconsa: size annual savings for rural families collecting benefits at Diconsa stores",
+        "Electro-Light: recommend whether to adjust price, cost, or portfolio — 90-second close",
+        "Talbot Trucks: identify highest-growth customer segment with limited data",
+        "Generic: interviewer asks three rapid-fire math questions — stay structured between each"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "id": "written-cases",
+  "section": "firm",
+  "placeholder": false,
+  "tag": "Firm Format",
+  "title": "Written Cases",
+  "subtitle": "Timed reading of dense exhibits plus a structured written memo — BCG and Bain use this format to test judgment, writing, and answer-first communication under pressure.",
+  "blocks": [
+    {
+      "type": "prose",
+      "title": "When to use",
+      "body": "Use this module when your target office schedules a written case (common in some BCG and Bain processes, and variations at other firms). You typically receive a packet of slides or pages, 20-30 minutes to read and take notes, then 20-40 minutes to produce a structured written response — sometimes followed by a short discussion defending your memo.\n\nWritten cases test the same consulting skills as live cases — structuring, exhibit interpretation, quantitative reasoning, and synthesis — but punish unclear writing and missing citations to exhibits. Verbal charisma cannot rescue a vague memo."
+    },
+    {
+      "type": "list",
+      "title": "What to expect",
+      "items": [
+        "Large packet: charts, tables, text slides, and sometimes conflicting data points",
+        "Strict time split: read and outline first, write second — do not start writing immediately",
+        "Deliverable: often 1-4 pages or slides with executive summary style recommendation",
+        "Answer-first structure with bullets supported by exhibit references",
+        "Quantitative work shown clearly — assumptions stated inline",
+        "Risks, alternatives considered, and next steps expected in strong memos",
+        "Possible follow-up interview: defend recommendation, handle pushback",
+        "Less interviewer coaching during the writing block — you are on your own"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "How to prepare",
+      "steps": [
+        "Practice timed reading: 25 minutes on a dense PDF without writing the final memo yet",
+        "Build a one-page outline template: Situation, Question, Recommendation, Pillar 1-3, Risks, Next steps",
+        "Drill exhibit tagging — note page/slide numbers and key numbers as you read",
+        "Write under time pressure: 25-35 minute memo from outline only",
+        "Use pyramid style in prose — lead every section with the conclusion",
+        "Review grammar and clarity — partners read hundreds of memos; sloppy writing fails",
+        "Simulate defense: 10-minute verbal summary of your written recommendation"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "How to practice in app",
+      "items": [
+        "Full Case Prep → Case Library → BCG Foods Inc. or GenCo — read all exhibits, then write a one-page memo instead of verbal only",
+        "Bain FashionCo. — excellent for option comparison write-up (loyalty vs expansion) with numbers from the case",
+        "McKinsey Beautify or Diconsa — use exhibits for written practice even though live McKinsey is interviewer-led",
+        "Theory → Synthesis & Close — same pyramid logic applies to written executive summaries",
+        "Theory → Communicating While Thinking — translate signposting into headings and topic sentences",
+        "When Written Case timed UI ships in the app, use content/written_cases.json exercises for clock discipline",
+        "Debrief: highlight every claim with which exhibit supports it"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Common mistakes",
+      "items": [
+        "Writing before finishing a read-through — missed exhibits and contradictions",
+        "No clear recommendation — descriptive recap of charts without a decision",
+        "Claims without exhibit references — \"revenue is down\" with no slide citation",
+        "Ignoring instructions (page limit, specific questions, format)",
+        "Unstructured stream of consciousness instead of headings and bullets",
+        "New analysis not grounded in provided data — inventing facts",
+        "Weak executive summary — burying the answer on page three",
+        "Spending all time reading and having 10 minutes to write",
+        "Sloppy math or inconsistent units in the memo",
+        "Skipping risks and next steps — looks unrealistic to readers"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Interviewer probes",
+      "items": [
+        "Walk me through your recommendation — why not the alternative?",
+        "Which exhibit most influenced your decision?",
+        "What is the weakest part of your memo?",
+        "If you had one more hour, what would you analyze?",
+        "Quantify the impact of your recommendation",
+        "How would you present this to the board in five slides?",
+        "We disagree with your assumption on X — respond",
+        "What risks did you underweight?",
+        "How does your memo answer the precise question asked?",
+        "Compare your written vs verbal synthesis — are they consistent?"
+      ]
+    },
+    {
+      "type": "prose",
+      "title": "Pro tip",
+      "body": "During reading, write only: hypothesis, key numbers, exhibit map, and open questions. During writing, never hunt for data — you should already know slide 7 has channel margin. Strong written cases read like a partner email: short, decisive, and evidence-backed."
+    },
+    {
+      "type": "list",
+      "title": "Practice prompts",
+      "items": [
+        "25-minute read + 30-minute memo on Foods Inc. channel strategy",
+        "FashionCo written CEO brief: diagnosis, option choice, risks, next steps",
+        "GenCo: two-page memo prioritizing growth initiatives with exhibit citations",
+        "Defense drill: 10-minute verbal summary of a memo you wrote under time pressure",
+        "Revise a weak memo — add answer-first summary and three cited pillars"
+      ]
+    }
+  ]
+}

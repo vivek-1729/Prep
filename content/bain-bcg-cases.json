@@ -1,0 +1,290 @@
+[
+  {
+    "id": "bain-coffee-shop",
+    "title": "Coffee Shop Co.",
+    "firm": "Bain",
+    "source": "Bain Official",
+    "source_url": "https://www.bain.com/careers/hiring-process/interviewing/coffee-case-study/",
+    "type": "market_entry",
+    "secondary_type": "market_sizing",
+    "industry": "Food & Beverage / Retail",
+    "difficulty": 1,
+    "format": "candidate_led",
+    "opening_prompt": "You're having lunch with an old friend from university who is thinking of opening a coffee shop in Cambridge, England — a large university city an hour and a half from London. She sees potential in the business but wants your help determining whether opening a coffee shop is a good idea. What do you think?",
+    "key_context": [
+      "Cambridge is a large university city with a population of approximately 100,000 residents",
+      "The client is an individual friend, not a corporation — tone is advisory and accessible",
+      "This is a Bain candidate-led case — you are expected to drive the structure and analysis",
+      "The case covers market sizing, break-even analysis, and strategic recommendation"
+    ],
+    "questions": [
+      {
+        "number": 1,
+        "type": "framework_structure",
+        "prompt": "Your friend wants to know whether opening a coffee shop in Cambridge is a good idea. How would you approach this problem? What framework would you use?",
+        "what_tested": "Ability to structure a market entry / business viability problem; covering market size, competition, economics, and go-to-market strategy",
+        "sample_framework": {
+          "buckets": [
+            "Market opportunity — how big is the market? Is demand sufficient?",
+            "Economics — what does it cost to open and run the shop? What's the break-even point?",
+            "Competition — who are the competitors? How will this shop differentiate?",
+            "Go-to-market — what's the strategy to acquire and retain customers?"
+          ],
+          "exhibit_url": "https://www.bain.com/contentassets/ad9f2c4df4ad45428a2f62df950e579e/coffee-framework.png"
+        }
+      },
+      {
+        "number": 2,
+        "type": "market_sizing",
+        "prompt": "Your friend wants to understand the size of the market — specifically, how many cups of coffee could be sold to Cambridge residents per day. Assume Cambridge has a population of 100,000 and each person drinks on average 1 cup of coffee per day. Estimate the annual market size in cups.",
+        "what_tested": "Top-down vs bottom-up market sizing; simple population-based estimation; communicating assumptions",
+        "given_data": {
+          "cambridge_population": "100,000",
+          "avg_cups_per_person_per_day": "1"
+        },
+        "worked_solution": "Top-down approach: 100,000 people × 1 cup/day × 365 days = 36,500,000 cups per year (~36.5M cups annually). Note: the case also references 7,000,000 cups as a more conservative figure if adjusting for realistic coffee drinker penetration — either approach is valid if assumptions are stated clearly.",
+        "exhibit_url": "https://www.bain.com/contentassets/91d1c832a30d419fac2f47020251be8b/coffee-topdown.png"
+      },
+      {
+        "number": 3,
+        "type": "case_math",
+        "prompt": "Now that you have the market size, your friend wants to know how much coffee she needs to sell to break even in her first year. Use the following data: Price per coffee = £3; Cost to open shop = £245,610; Cost to run shop per year = £163,740; Variable cost per cup = £1. How many cups does she need to sell to break even?",
+        "what_tested": "Break-even analysis; fixed vs variable cost distinction; clear structured calculation",
+        "given_data": {
+          "price_per_cup": "£3",
+          "cost_to_open": "£245,610",
+          "annual_running_cost": "£163,740",
+          "variable_cost_per_cup": "£1"
+        },
+        "worked_solution": "Break-even: Revenue = Total Costs. (3 × Q) = (245,610 + 163,740) + (1 × Q). 3Q = 409,350 + Q. 2Q = 409,350. Q = 204,675 cups to break even in Year 1."
+      },
+      {
+        "number": 4,
+        "type": "recommendation",
+        "prompt": "After running through the calculations, do you think it is reasonable for your friend to open a coffee shop? Give your recommendation.",
+        "what_tested": "Ability to synthesize analysis into a clear, structured recommendation; identifying risks and next steps",
+        "good_answer": "Yes — the break-even point of ~204,675 cups is approximately 3% of the estimated market, which is achievable.",
+        "better_answer": "Yes, but with important caveats. Breaking even is achievable at ~3% market share, but we'd want to understand: (1) investment timeline — how many years does she plan to run the store, and can she recoup the £245K opening cost? (2) differentiation — how will the shop compete with established players? (3) go-to-market — what's the customer acquisition strategy? The financials suggest viability, but execution risk is significant."
+      }
+    ],
+    "framework_hint": "Market Entry viability: (1) Market size — is demand sufficient? (2) Unit economics — what's the break-even? what margin per cup? (3) Competition — who are the players, what's the differentiation strategy? (4) Execution — what's needed to launch and sustain the business?",
+    "key_themes": ["market entry", "break-even analysis", "market sizing", "small business viability"],
+    "interviewer_notes": "Classic beginner-level Bain candidate-led case. Deliberately approachable — a friend asking for advice rather than a corporate client. Tests the fundamentals: structuring, market sizing, break-even math, recommendation. Good case to start with before harder profitability or M&A cases. Candidate should drive the case direction; interviewer provides data when asked."
+  },
+
+  {
+    "id": "bain-fashionco",
+    "title": "FashionCo.",
+    "firm": "Bain",
+    "source": "Bain Official",
+    "source_url": "https://www.bain.com/careers/hiring-process/interviewing/fashion-case-study/",
+    "type": "profitability",
+    "secondary_type": "growth_strategy",
+    "industry": "Retail / Fashion",
+    "difficulty": 2,
+    "format": "candidate_led",
+    "opening_prompt": "Our client is FashionCo, a player in the women's fashion market. It has been in the industry for a long time but has experienced declining revenues each year for the past five years. FashionCo wants to understand: What is causing this decline? And what can the organization do to drive revenue? The CEO wants a recommendation from Bain before a management meeting at the end of the week.",
+    "key_context": [
+      "FashionCo is an established women's fashion retailer with a long history",
+      "Revenue has declined every year for five consecutive years — this is a sustained trend, not a one-off",
+      "The CEO needs a recommendation within the week — there is time pressure",
+      "The case has both a diagnostic component (why is revenue declining?) and a prescriptive component (what should they do?)"
+    ],
+    "questions": [
+      {
+        "number": 1,
+        "type": "framework_structure",
+        "prompt": "FashionCo has experienced declining revenues for five consecutive years. How would you structure your approach to diagnosing the problem and identifying solutions? What would you want to understand first?",
+        "what_tested": "Profitability / revenue decline framework; separating diagnosis from prescription; MECE structuring",
+        "suggested_questions_to_ask": [
+          "What have sales looked like in the broader women's fashion market over the past 5 years — is this an industry-wide trend?",
+          "Are any new companies disrupting the market?",
+          "Which styles does FashionCo offer, and do we know what consumers want today?",
+          "How has the split between online and brick-and-mortar changed?"
+        ]
+      },
+      {
+        "number": 2,
+        "type": "qualitative_analysis",
+        "prompt": "After developing your framework, you deep-dive into market and consumer trends. What additional information would you seek, and what hypotheses would you generate about the causes of FashionCo's revenue decline?",
+        "what_tested": "Hypothesis-driven thinking; business intuition about retail/fashion trends; consumer behavior analysis",
+        "sample_hypotheses": [
+          "Shift from brick-and-mortar to online shopping has hurt FashionCo if its digital presence is weak",
+          "Competitors integrating technology (loyalty apps, mobile payments, seamless returns) have taken market share",
+          "FashionCo's styles may not align with shifting consumer preferences (e.g., casualization, sustainability trends)",
+          "Younger customer segments may be moving to fast-fashion or direct-to-consumer brands"
+        ]
+      },
+      {
+        "number": 3,
+        "type": "case_math",
+        "prompt": "The CFO and CMO have narrowed revenue recovery options to two: Option A (Rewards Program) and Option B (Intermittent Sales). Which generates more revenue in Year 1?\n\nOption A — Rewards Program:\n• 10M customers (flat), 25% participate in Year 1\n• Average pre-sale spend: $100/customer/year\n• One-time customer activation fee: $50\n• Rewards members always receive 20% off\n\nOption B — Intermittent Sales:\n• 10M customers (flat)\n• Average pre-sale spend: $100/customer/year (evenly distributed)\n• 20% discount for 3 months per year\n• Discount increases pre-sale purchase volume by 100% during those 3 months",
+        "what_tested": "Comparative financial analysis; careful reading of assumptions; structured calculation with multiple variables",
+        "given_data": {
+          "customers": "10,000,000",
+          "avg_spend_per_customer": "$100/year",
+          "option_a_participation_rate": "25% in Year 1",
+          "option_a_activation_fee": "$50 per participating customer",
+          "option_a_discount": "20% off always for members",
+          "option_b_discount_months": "3 months at 20% off",
+          "option_b_volume_uplift": "100% increase in volume during discount months"
+        },
+        "worked_solution": "Option A: Participating customers = 10M × 25% = 2.5M. Revenue from members = 2.5M × $100 × 80% (after 20% discount) = $200M. Activation fees = 2.5M × $50 = $125M. Non-member revenue = 7.5M × $100 = $750M. Total Option A revenue = $200M + $125M + $750M = $1,075M.\n\nOption B: Non-discount months (9 months): 10M × $75 (9/12 × $100) = $750M. Discount months (3 months): volume doubles, so 2× normal volume at 80% price. Normal 3-month spend = 10M × $25. Doubled volume at 80% price = 10M × $25 × 2 × 80% = $400M. Total Option B revenue = $750M + $400M = $1,150M.\n\nOption B generates ~$75M more revenue in Year 1. Recommend Option B.",
+        "exhibit_urls": {
+          "option_a": "https://www.bain.com/contentassets/f4e0e90eacfa4979b4eb074e655e081f/fashionco-optiona.png",
+          "option_b": "https://www.bain.com/contentassets/50f605715e2f446a9729fd9e3b3a1a6b/option-b.png"
+        }
+      },
+      {
+        "number": 4,
+        "type": "recommendation",
+        "prompt": "What are your recommended next steps for FashionCo? Give a structured recommendation to the CEO.",
+        "what_tested": "Synthesis of analysis into a clear recommendation; identifying risks, caveats, and next steps",
+        "good_answer": "Recommend Option B (intermittent sales) as it generates approximately $75M more revenue in Year 1.",
+        "better_answer": "Recommend Option B as the near-term revenue lever, but flag that: (1) Option A may outperform in Year 2+ if loyal customers increase spend — worth modeling. (2) Neither option addresses the root cause of declining revenues; FashionCo must also address digital capabilities and potential style misalignment with consumer trends. (3) Next steps: test rewards program economics in Year 2 sensitivity; commission consumer survey to ground style/digital hypotheses in data; revisit with CEO."
+      }
+    ],
+    "framework_hint": "Revenue decline diagnosis: (1) Is it price, volume, or mix? (2) Is it internal (product, brand, distribution) or external (market trends, competition)? (3) Is it across all segments/channels or concentrated? Then: revenue recovery options evaluated on financial impact, feasibility, and brand risk.",
+    "key_themes": ["profitability", "revenue decline", "retail strategy", "consumer trends", "comparative financial analysis"],
+    "interviewer_notes": "Solid intermediate Bain candidate-led case. Has both qualitative (diagnosing decline, market trends) and quantitative (Option A vs B comparison) components. The math in Q3 has multiple steps and requires careful reading of assumptions — a common Bain trap. The better answers always go beyond the math to flag strategic risks. Candidate should drive structure; interviewer provides data exhibits when the candidate asks the right questions."
+  },
+
+  {
+    "id": "bcg-foods-inc",
+    "title": "Foods Inc.",
+    "firm": "BCG",
+    "source": "BCG Official",
+    "source_url": "https://www.bcg.com/careers/interviewing",
+    "type": "growth_strategy",
+    "secondary_type": "competitive_response",
+    "industry": "Consumer Goods / Food & Beverage",
+    "difficulty": 2,
+    "format": "candidate_led",
+    "opening_prompt": "Our client is the sugar cereal division of Foods Inc., a U.S.-based distributor and manufacturer of packaged foods. The division has traditionally distributed through grocery stores, but sales to Big M Mart — a discount chain — have been growing at 15% per year, and Big M Mart has recently become the largest distributor of the client's product nationwide. The client has asked BCG to help evaluate their distribution strategy in light of Big M Mart's growth.",
+    "key_context": [
+      "Foods Inc. sugar cereal division is the client — not the entire company",
+      "Traditional channel: grocery stores",
+      "Emerging dominant channel: Big M Mart (discount chain), growing at 15%/year, now the largest distributor",
+      "The fundamental tension: discount channel growth vs. brand positioning and margin implications",
+      "BCG candidate-led format — candidate must drive the structure and direct the conversation"
+    ],
+    "questions": [
+      {
+        "number": 1,
+        "type": "framework_structure",
+        "prompt": "Foods Inc.'s sugar cereal division has seen Big M Mart become its largest distributor, growing at 15% per year. How would you structure an analysis of the distribution strategy going forward?",
+        "what_tested": "Distribution strategy framework; channel economics; competitive dynamics; brand/channel conflict thinking",
+        "suggested_questions_to_ask": [
+          "What are the margin profiles of sales through Big M Mart vs. grocery stores?",
+          "Are grocery store sales growing, flat, or declining?",
+          "What is the brand positioning of Foods Inc. cereals — premium, mid-market, or value?",
+          "Are competitors also selling through Big M Mart, or is this a unique channel for Foods Inc.?",
+          "What leverage does Big M Mart have — can they demand lower prices or exclusive terms?"
+        ]
+      },
+      {
+        "number": 2,
+        "type": "qualitative_analysis",
+        "prompt": "Given the growth of Big M Mart as a channel, what are the key risks and opportunities for Foods Inc. in leaning further into this relationship vs. protecting the grocery store channel?",
+        "what_tested": "Channel strategy thinking; brand positioning; customer concentration risk; negotiating leverage analysis",
+        "key_considerations": [
+          "Opportunity: Big M Mart's 15% annual growth means increasing sales volume and market reach",
+          "Risk: Over-reliance on one distributor creates customer concentration and negotiating leverage risk",
+          "Risk: Discount channel association may erode brand equity with premium grocery shoppers",
+          "Risk: Grocery stores may respond by reducing shelf space or promotional support if they feel de-prioritized",
+          "Opportunity: Cost savings from concentrated distribution could improve margins even at lower per-unit prices"
+        ]
+      },
+      {
+        "number": 3,
+        "type": "recommendation",
+        "prompt": "Based on your analysis, what is your recommendation to Foods Inc. on their distribution strategy? Should they lean into the Big M Mart relationship, protect the grocery channel, or pursue a different approach?",
+        "what_tested": "Synthesizing analysis into a nuanced, defensible recommendation; handling trade-offs; structuring a clear conclusion with risks and next steps",
+        "good_answer": "Lean into Big M Mart given its growth trajectory, while managing the grocery relationship carefully to avoid channel conflict.",
+        "better_answer": "Pursue a dual-channel strategy that recognizes Big M Mart's strategic importance while protecting grocery relationships. Specifically: (1) formalize the Big M Mart relationship with clear terms to manage margin and exclusivity risk; (2) consider product differentiation — different SKUs or pack sizes for each channel to reduce direct comparison and channel conflict; (3) invest in direct consumer marketing to maintain brand equity independent of channel; (4) monitor grocery channel health with clear thresholds for intervention. Avoid full dependence on either channel."
+      }
+    ],
+    "framework_hint": "Distribution strategy: (1) Channel economics — what are the margins, volumes, and trends in each channel? (2) Customer/channel power — what leverage does Big M Mart have? (3) Brand implications — what does each channel say about the brand? (4) Competitive dynamics — what are competitors doing? (5) Strategic options — lean in, diversify, differentiate by channel",
+    "key_themes": ["distribution strategy", "channel conflict", "brand positioning", "customer concentration", "retail strategy"],
+    "interviewer_notes": "BCG candidate-led format. The candidate must drive structure — BCG interviewers are less directive than McKinsey. The case has a classic strategic tension: volume growth through discount channel vs. brand/margin protection. No single right answer — BCG values nuanced thinking over cookie-cutter conclusions. Strong candidates will ask good questions to understand channel economics before recommending. Note: BCG's official case content is JavaScript-rendered and not fully public; this reconstruction is based on the officially published opening prompt and widely documented case details."
+  },
+
+  {
+    "id": "bcg-genco",
+    "title": "GenCo Healthcare",
+    "firm": "BCG",
+    "source": "BCG Official",
+    "source_url": "https://www.bcg.com/careers/interviewing",
+    "type": "growth_strategy",
+    "secondary_type": "market_entry",
+    "industry": "Healthcare / Medical Devices",
+    "difficulty": 2,
+    "format": "candidate_led",
+    "opening_prompt": "Our client is GenCo, a large international diversified company with a healthcare division that produces a wide variety of medical instruments and related services. The parent company recently acquired a healthcare software company — before this acquisition, GenCo was not involved in healthcare software. The division is looking for new ways to increase revenue and has asked BCG to help evaluate growth opportunities.",
+    "key_context": [
+      "GenCo is a large diversified company — healthcare is one division among several",
+      "The healthcare division makes medical instruments and services",
+      "A software company was recently acquired — this is a new capability and potential growth lever",
+      "The question is focused on revenue growth, not cost reduction",
+      "BCG candidate-led format — candidate must drive the structure"
+    ],
+    "questions": [
+      {
+        "number": 1,
+        "type": "framework_structure",
+        "prompt": "GenCo's healthcare division wants to identify new ways to increase revenue. How would you structure your analysis of growth opportunities?",
+        "what_tested": "Growth strategy framework; Ansoff matrix application; ability to generate structured options across organic and inorganic growth",
+        "suggested_questions_to_ask": [
+          "What is the current revenue mix — instruments vs. services vs. (now) software?",
+          "Which customer segments does GenCo currently serve — hospitals, clinics, individual practitioners?",
+          "What is the geographic footprint — which markets are they in vs. not in?",
+          "Are there adjacent product areas where GenCo's capabilities could create value?",
+          "What has been the historical growth rate of the division vs. the market?"
+        ]
+      },
+      {
+        "number": 2,
+        "type": "qualitative_analysis",
+        "prompt": "GenCo has recently acquired a healthcare software company. How could this software capability be leveraged to drive revenue growth in the medical instruments and services business?",
+        "what_tested": "Cross-sell / bundle thinking; software-hardware integration strategy; value proposition development",
+        "key_considerations": [
+          "Software can create recurring revenue streams (subscription/SaaS) vs. one-time instrument sales",
+          "Bundled hardware + software solutions increase switching costs and customer stickiness",
+          "Data from connected instruments could create new analytics/insights products",
+          "Software could enable remote monitoring, preventive maintenance, and service upsell",
+          "Risk: software and instruments may require very different go-to-market motions and sales capabilities"
+        ]
+      },
+      {
+        "number": 3,
+        "type": "framework_structure",
+        "prompt": "Beyond the software integration opportunity, what other growth vectors should GenCo's healthcare division evaluate? Structure your recommendations across organic and inorganic options.",
+        "what_tested": "Comprehensive growth strategy thinking; organic vs. inorganic options; prioritization instincts",
+        "growth_vectors": {
+          "organic": [
+            "Geographic expansion — enter new markets where GenCo has limited presence",
+            "New customer segments — move from large hospitals to mid-size clinics or emerging markets",
+            "Product line extension — adjacent instruments or services leveraging existing R&D and manufacturing",
+            "Pricing strategy — value-based pricing for high-differentiation products"
+          ],
+          "inorganic": [
+            "Tuck-in acquisitions of complementary instrument makers",
+            "Partnership with health systems for preferred provider status",
+            "Distribution agreements in new geographies"
+          ]
+        }
+      },
+      {
+        "number": 4,
+        "type": "recommendation",
+        "prompt": "Synthesize your analysis. What are your top 2-3 recommendations to GenCo for driving revenue growth in the healthcare division, and how would you prioritize them?",
+        "what_tested": "Prioritization and synthesis; clear recommendation structure; defensible logic",
+        "good_answer": "Prioritize software-hardware integration as the highest-impact near-term lever, then geographic expansion.",
+        "better_answer": "Three prioritized recommendations: (1) Integrate software capability into the instrument portfolio to create bundled solutions — this leverages the recent acquisition, increases switching costs, and opens recurring revenue streams; pursue this first as it uses existing assets. (2) Move into adjacent customer segments (mid-size clinics, emerging markets) where the current instrument portfolio can be sold with lower competitive intensity than large hospital systems. (3) Build a data analytics offering using connected instrument data — longer-term but highest-margin opportunity if executed well. Each recommendation builds on the others and can be sequenced over 1-3 year horizons."
+      }
+    ],
+    "framework_hint": "Growth strategy: use Ansoff matrix — (1) Market penetration (sell more to existing customers); (2) Market development (new geographies or segments with existing products); (3) Product development (new products for existing customers — software integration fits here); (4) Diversification (new products for new markets — highest risk). Also consider organic vs. inorganic for each quadrant.",
+    "key_themes": ["growth strategy", "software integration", "healthcare", "M&A integration", "revenue diversification"],
+    "interviewer_notes": "BCG candidate-led growth strategy case. The software acquisition subplot is the key differentiating insight — candidates who recognize this as a strategic asset and build a coherent integration thesis will score highest. BCG values creativity here — there's no single right answer but structured thinking and business intuition are essential. Note: BCG's official case content is JavaScript-rendered and not fully public; this reconstruction is based on the officially published opening prompt and widely documented case details."
+  }
+]

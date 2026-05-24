@@ -1,0 +1,134 @@
+{
+  "id": "curveballs",
+  "section": "meta",
+  "placeholder": false,
+  "tag": "Case Meta-Skill",
+  "title": "Handling Curveballs",
+  "subtitle": "New data, shifting goals, pushback, and mistakes are features of real cases — pivot with structure instead of panic.",
+  "blocks": [
+    {
+      "type": "prose",
+      "title": "When to use",
+      "body": "Expect curveballs in most second-round and partner-level interviews — and in any strong mock where the interviewer tests adaptability. A curveball is anything that invalidates your plan: contradictory exhibits, a new objective (\"actually the CEO cares about speed, not profit\"), aggressive pushback, a math error caught mid-stream, or a hypothetical twist (\"what if the competitor drops price 20%?\").\n\nThis skill is not about being right on the first try. It is about demonstrating intellectual honesty, structured pivots, and calm problem-solving when the case departs from your script.\n\nCandidates who defend a broken hypothesis lose credibility. Candidates who abandon structure entirely look unstructured. The goal is the middle path: acknowledge, reframe, adjust."
+    },
+    {
+      "type": "tree",
+      "title": "Core approach",
+      "nodes": [
+        {
+          "label": "Acknowledge",
+          "sub": "Name what changed — new data, new goal, mistake, or pushback",
+          "accent": "gold"
+        },
+        {
+          "label": "Reframe",
+          "sub": "State implication for hypothesis and priority (\"This suggests X matters more\")",
+          "accent": "accent"
+        },
+        {
+          "label": "Adjust structure",
+          "sub": "Add, deprioritize, or reorder buckets — stay MECE",
+          "accent": "accent"
+        },
+        {
+          "label": "Re-test",
+          "sub": "Run the fastest analysis to validate the new direction",
+          "accent": "accent"
+        },
+        {
+          "label": "Synthesize",
+          "sub": "Update recommendation and risks with the new reality",
+          "accent": "gold"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "How to run it in a live case",
+      "steps": [
+        "Pause briefly — do not improvise a long answer while flustered",
+        "Acknowledge explicitly: \"That's helpful — it changes how I think about the problem\"",
+        "State what is no longer true or what is now lower priority",
+        "Revise hypothesis in one sentence",
+        "Show the adjusted structure on paper if the pivot is large",
+        "Pick the highest-impact next step under the new framing",
+        "If you made a math error: stop, identify the step, recalculate cleanly, do not hide it",
+        "If pushback on recommendation: separate facts from judgment; concede when fair, defend with logic when sound",
+        "Close with an updated answer that addresses the new constraint"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "What good sounds like",
+      "items": [
+        "That's helpful — it suggests my initial hypothesis on the revenue side was wrong",
+        "Given this exhibit, I would deprioritize cost cutting and focus on competitive response",
+        "Let me adjust my framework to include regulatory risk as a first-order bucket",
+        "I made an error in the conversion step — let me redo the calculation from households to savings",
+        "If the CEO's primary metric is time to market, my recommendation shifts toward the partnership option",
+        "I still believe Option B is directionally right, but the volume assumption needs to be halved — here's the impact",
+        "Under the competitor price-cut scenario, margin would fall below our threshold — we'd need a differentiation play"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Common mistakes",
+      "items": [
+        "Ignoring contradictory data and continuing down the original branch",
+        "Panicking and restarting the entire case from scratch without retaining valid work",
+        "Arguing with the interviewer instead of engaging with fair pushback",
+        "Over-apologizing or becoming defensive after a math mistake",
+        "Adding random ideas without MECE structure after a pivot",
+        "Failing to update the final recommendation when the objective shifted mid-case",
+        "Treating curveballs as traps rather than signals to demonstrate adaptability",
+        "Going silent instead of narrating the pivot",
+        "Doubling down on a recommendation with no quantitative support under new assumptions",
+        "Forgetting to mention risks that the curveball introduced"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Interviewer probes",
+      "items": [
+        "What if this exhibit is wrong — how would you validate it?",
+        "The CEO now cares about employee morale, not cost. What changes?",
+        "Your math was off by 10x — walk me through the correction",
+        "Competitors just launched a me-too product. Respond in 60 seconds.",
+        "Why shouldn't we do the opposite of your recommendation?",
+        "What is the weakest part of your analysis?",
+        "If you had to decide with only one data point, which would you pick?",
+        "How does your answer change in a recession?",
+        "What would you tell a skeptical board member?",
+        "Combine two curveballs: new data plus a new objective — still answer clearly"
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "Firm differences",
+      "left": "McKinsey: curveballs often arrive as sharp follow-ups on one branch; respond concisely, recalc quickly, synthesize. Partner interviews may stack hypotheticals.",
+      "right": "BCG/Bain: you may need to self-correct after misreading an exhibit you requested; narrate the pivot. Written cases test whether your memo still holds when exhibits conflict."
+    },
+    {
+      "type": "prose",
+      "title": "Pro tip",
+      "body": "Use the phrase \"That's helpful\" genuinely — interviewers often give data to steer you. A curveball handled well can raise your score more than a smooth case with no stress. Show that you would thrive on a real engagement when facts change on a Tuesday afternoon."
+    },
+    {
+      "type": "list",
+      "title": "Practice prompts",
+      "items": [
+        "Mid-profitability case: interviewer says revenue grew 10% but profit fell — pivot in 30 seconds",
+        "After recommending price increases, learn elasticity is -3 — revise recommendation",
+        "Market entry case: new regulation blocks foreign ownership — restructure",
+        "You double-counted population in a sizing — fix and reinterpret",
+        "Partner pushback: \"Your recommendation is too risky\" — defend or concede with tradeoffs"
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "How this connects to other frameworks",
+      "left": "Curveballs stress-test whichever framework you chose: profitability (new segment data), pricing (elasticity shock), market entry (regulatory block), M&A (synergy cut). The framework stays; weights and priorities change.",
+      "right": "Depends on Communicating While Thinking (narrate the pivot) and Synthesis & Close (update the answer). Practice with McKinsey cases that release exhibits mid-stream (Beautify, Diconsa) and Bain cases with option tradeoffs (FashionCo)."
+    }
+  ]
+}

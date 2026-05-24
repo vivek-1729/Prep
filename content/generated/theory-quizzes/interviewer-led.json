@@ -1,0 +1,155 @@
+{
+  "moduleId": "interviewer-led",
+  "moduleTitle": "Interviewer vs Candidate-Led",
+  "generationBatch": "interviewer-led-c05142945d",
+  "theoryContentHash": "4face806",
+  "generatedAt": "2026-05-23T10:19:35.764Z",
+  "questions": [
+    {
+      "id": "interviewer-led-mcq-01",
+      "type": "mcq",
+      "kind": "recall",
+      "difficulty": 1,
+      "prompt": "In an interviewer-led interview format, who primarily guides the case?",
+      "options": [
+        "The interviewer",
+        "The candidate",
+        "Both equally",
+        "An external case guide"
+      ],
+      "correctIndex": 0,
+      "explanation": "In the interviewer-led format, it is the interviewer who steers the questioning and pacing throughout the case."
+    },
+    {
+      "id": "interviewer-led-mcq-02",
+      "type": "mcq",
+      "kind": "recall",
+      "difficulty": 1,
+      "prompt": "What is a common mistake in McKinsey-style interviewer-led cases?",
+      "options": [
+        "Summarizing too often",
+        "Running a 10-minute monologue",
+        "Asking for data proactively",
+        "Synthesis at the end"
+      ],
+      "correctIndex": 1,
+      "explanation": "A common mistake is to run excessively long monologues, which can detract from the concise answering expected in this format."
+    },
+    {
+      "id": "interviewer-led-mcq-03",
+      "type": "mcq",
+      "kind": "recall",
+      "difficulty": 1,
+      "prompt": "In which context would you opt for a candidate-led case format?",
+      "options": [
+        "When you want to structure upfront",
+        "When detailed math synthesis is required",
+        "When brief answers are needed",
+        "When time is limited"
+      ],
+      "correctIndex": 0,
+      "explanation": "Candidate-led formats emphasize presenting MECE structure early and managing the conversation based on that framework."
+    },
+    {
+      "id": "interviewer-led-mcq-04",
+      "type": "mcq",
+      "kind": "application",
+      "difficulty": 2,
+      "prompt": "During an interviewer-led interview, you receive an exhibit. What should your first step be?",
+      "options": [
+        "Dive deep into calculations",
+        "State what you are looking for",
+        "Ask the interviewer for more data",
+        "Ignore it and answer the last question"
+      ],
+      "correctIndex": 1,
+      "explanation": "In an interviewer-led case, the correct approach is to first clarify what you are looking for in the exhibit before interpreting it."
+    },
+    {
+      "id": "interviewer-led-mcq-05",
+      "type": "mcq",
+      "kind": "application",
+      "difficulty": 2,
+      "prompt": "You are in a candidate-led interview and are given data to analyze. What is your best approach?",
+      "options": [
+        "Analyze it on your own",
+        "Summarize it without connecting to structure",
+        "Tie it back to your opening structure",
+        "Request even more data immediately"
+      ],
+      "correctIndex": 2,
+      "explanation": "In a candidate-led format, it is essential to tie data back to your initial structure to ensure coherent analysis and discussion."
+    },
+    {
+      "id": "interviewer-led-mcq-06",
+      "type": "mcq",
+      "kind": "application",
+      "difficulty": 2,
+      "prompt": "If you realize your approach in an interviewer-led case is missing a key structure element, what should you do?",
+      "options": [
+        "Continue without addressing it",
+        "Apologize for the oversight",
+        "Summarize what you've learned so far and adjust",
+        "Shift to a different topic"
+      ],
+      "correctIndex": 2,
+      "explanation": "In interviewer-led formats, it's important to synthesize and adjust your approach when you identify any missing components."
+    },
+    {
+      "id": "interviewer-led-short-01",
+      "type": "short_answer",
+      "kind": "application",
+      "difficulty": 3,
+      "prompt": "Describe how you would approach the closing of a McKinsey-style interviewer-led case.",
+      "rubric": [
+        "Includes a clear summary",
+        "Delivers answer-first synthesis",
+        "Completes in under 90 seconds",
+        "Addresses key findings"
+      ],
+      "sampleAnswer": "In closing a McKinsey-style interviewer-led case, I would summarize the key findings succinctly, then provide a direct answer to the main question posed. I would aim to deliver this synthesis in under 90 seconds, ensuring I highlight the most crucial insights that led to my recommendation."
+    },
+    {
+      "id": "interviewer-led-short-02",
+      "type": "short_answer",
+      "kind": "application",
+      "difficulty": 3,
+      "prompt": "What adjustments would you make during a case if you sense the interviewer is losing interest?",
+      "rubric": [
+        "Recognizes interviewer's cues",
+        "Modifies pace and response length",
+        "Introduces engagement strategies",
+        "Returns focus to case topic"
+      ],
+      "sampleAnswer": "If I sense the interviewer losing interest, I would adjust my pace and response length, aiming for more concise answers. I'd also introduce engagement strategies, such as asking clarifying questions to involve them more. Importantly, I’d ensure to steer the conversation back to the case topic to maintain focus."
+    },
+    {
+      "id": "interviewer-led-short-03",
+      "type": "short_answer",
+      "kind": "application",
+      "difficulty": 3,
+      "prompt": "How would you handle a situation where you need more data in a candidate-led format during an interview?",
+      "rubric": [
+        "Proactively asks for data",
+        "Articulates specific needs",
+        "Connects request to case structure",
+        "Maintains engagement with interviewer"
+      ],
+      "sampleAnswer": "In a candidate-led format, I would proactively ask for the specific data I need to analyze further, ensuring I articulate my request clearly and connect it back to my case structure. This shows my analytical approach, and helps maintain engagement with the interviewer by steering the conversation towards relevant details."
+    },
+    {
+      "id": "interviewer-led-short-04",
+      "type": "short_answer",
+      "kind": "application",
+      "difficulty": 3,
+      "prompt": "Explain how you would summarize findings in a candidate-led case closure.",
+      "rubric": [
+        "Identifies key insights",
+        "Structures summary coherently",
+        "Reserves appropriate closing time",
+        "Reflects on implications of findings"
+      ],
+      "sampleAnswer": "In a candidate-led case closure, I would begin by identifying the key insights derived from my analysis, ensuring they are presented coherently. I'd typically reserve the final 3-5 minutes for summarization. Finally, I would reflect on the implications of these findings, linking them back to the client's objectives to leave a lasting impression."
+    }
+  ]
+}

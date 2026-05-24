@@ -1,0 +1,145 @@
+{
+  "id": "opening",
+  "section": "meta",
+  "placeholder": false,
+  "tag": "Case Meta-Skill",
+  "title": "Case Opening",
+  "subtitle": "The first two minutes set credibility — listen, clarify, structure, and lead with a hypothesis before diving into analysis.",
+  "blocks": [
+    {
+      "type": "prose",
+      "title": "When to use",
+      "body": "Use a disciplined opening at the start of every live case, mock, and AI simulation — before any math, brainstorming, or deep dives. A strong opening is especially critical in candidate-led formats (BCG, Bain) where you must own the structure upfront, and in interviewer-led formats (McKinsey) where you still need a crisp recap and hypothesis even though the interviewer will steer question by question.\n\nThe opening is not optional \"small talk.\" It is how interviewers judge whether you can translate an ambiguous business problem into a MECE structure, whether you ask smart clarifying questions instead of generic ones, and whether you communicate like a consultant under time pressure.\n\nWeak openings force the interviewer to rescue you with structure. Strong openings make the rest of the case feel inevitable."
+    },
+    {
+      "type": "tree",
+      "title": "Core approach",
+      "nodes": [
+        {
+          "label": "Listen & restate",
+          "sub": "Client, situation, objective, and success metric in one sentence",
+          "accent": "gold"
+        },
+        {
+          "label": "Clarify",
+          "sub": "2-4 targeted questions on scope, constraints, timeline, and metric",
+          "accent": "accent"
+        },
+        {
+          "label": "Pause & structure",
+          "sub": "60-90 seconds silent; build MECE buckets and initial hypothesis",
+          "accent": "accent"
+        },
+        {
+          "label": "Present framework",
+          "sub": "3-4 buckets, hypothesis, and where you would start first",
+          "accent": "gold"
+        },
+        {
+          "label": "Align & proceed",
+          "sub": "Checkpoint with interviewer, then enter analysis on highest-value branch",
+          "accent": "accent"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Before / during / after the opening",
+      "steps": [
+        "Before the case: know 4-5 core frameworks cold so you can adapt quickly; have a default clarifying-question checklist",
+        "During listen: jot client name, problem, and decision — do not interrupt with clarifiers until the prompt is complete",
+        "During clarify: ask questions that change your structure, not facts you could assume reasonably",
+        "During pause: say you need a minute to structure; use paper or whiteboard with MECE labels",
+        "After present: ask if the structure resonates, then explicitly choose the first branch to investigate",
+        "After opening: revisit hypothesis when new data arrives; do not cling to a wrong first guess"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "How to run it in a live case",
+      "steps": [
+        "Restate the situation in your own words: who is the client, what changed, what decision they need",
+        "Confirm the objective and metric: profit, share, NPV, risk reduction, time to breakeven, etc.",
+        "Ask 2-4 clarifying questions tied to your likely framework (not a laundry list of ten)",
+        "Request 60-90 seconds to structure; interviewers expect the pause",
+        "Present 3-4 MECE buckets with a one-line description each",
+        "State an initial hypothesis and which bucket you will explore first and why",
+        "Check alignment: \"Does this structure address the question?\" or \"Should I weight X more?\"",
+        "Transition with signposting: \"I'll start by testing whether the issue is revenue-driven...\""
+      ]
+    },
+    {
+      "type": "list",
+      "title": "What good sounds like",
+      "items": [
+        "Let me play back the situation to make sure I have it right: our client is X, facing Y, and needs to decide Z",
+        "Before I structure, I'd like to clarify three things: the time horizon, the geographic scope, and how we define success",
+        "I'd like to take about 90 seconds to lay out an initial structure and hypothesis",
+        "I'll organize the problem into four areas: market attractiveness, competitive dynamics, internal capabilities, and financial impact",
+        "My initial hypothesis is that margin compression is driven by channel mix, so I'd start by segmenting revenue by channel",
+        "Does this framing match what you're looking for, or should I emphasize a different angle?",
+        "If that sounds right, I'll begin with the customer and competitive data before moving to costs"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Common mistakes",
+      "items": [
+        "Jumping into analysis without restating the problem or confirming the objective",
+        "Asking ten generic clarifying questions instead of 2-4 that shape the framework",
+        "Presenting a memorized framework that does not fit the case (e.g. Porter for a pure profitability case)",
+        "Skipping the pause and rambling through an unstructured brainstorm",
+        "Burying the hypothesis at the end instead of leading with where you think the answer lives",
+        "Failing to say which branch you will investigate first — interviewers cannot follow your plan",
+        "Not checking alignment before diving deep into the wrong tree",
+        "Over-clarifying facts the interviewer expects you to assume or estimate later",
+        "Reading slides or exhibits before presenting structure in candidate-led cases",
+        "Treating the opening as separate from the recommendation — the close should echo the opening hypothesis"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Interviewer probes",
+      "items": [
+        "Why did you choose that framework instead of another?",
+        "What is your hypothesis and what would disprove it?",
+        "Which clarifying question mattered most and why?",
+        "What would you do if you only had five minutes left?",
+        "How would your opening change if the CEO cared about growth instead of profit?",
+        "What did you assume, and how sensitive is your approach to those assumptions?",
+        "Is your structure MECE? What overlaps or gaps exist?",
+        "Where is the biggest risk of going down the wrong branch?",
+        "How does your opening differ for McKinsey versus Bain?",
+        "Walk me through your first branch in more detail"
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "Firm differences",
+      "left": "McKinsey (interviewer-led): keep the opening tight — crisp recap, short clarifiers, clear hypothesis. You may not present the full tree aloud; be ready to answer the first focused question immediately after a brief structure. Math and synthesis often come early.",
+      "right": "BCG/Bain (candidate-led): invest more in the opening — broader MECE structure, explicit asks for data, and a visible plan for the next 20 minutes. The interviewer expects you to drive; silence after the prompt hurts more than a imperfect framework."
+    },
+    {
+      "type": "prose",
+      "title": "Pro tip",
+      "body": "Interviewers forgive an imperfect framework more than a missing hypothesis. Say where you think the answer lives, even if you are 60% confident. The opening is a contract: if you promise to start with customer segmentation, follow through — or explicitly revise the plan when data contradicts you."
+    },
+    {
+      "type": "list",
+      "title": "Practice prompts",
+      "items": [
+        "A regional airline asks whether to enter a new short-haul market. Open the case in two minutes.",
+        "A PE-backed SaaS company has flat revenue and rising churn. Clarify and structure.",
+        "A consumer goods CEO wants to cut costs 15% without losing market share. Present your opening.",
+        "You receive only: \"Our profits fell 20%. What should we do?\" — how do you open?",
+        "Mid-case, the interviewer says the real goal is speed to market, not profit. Re-open in 30 seconds."
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "How this connects to other frameworks",
+      "left": "The opening selects which core framework to emphasize: profitability for margin cases, market entry for expansion, pricing for elasticity, operations for cost and throughput. Your clarifying questions should preview that choice.",
+      "right": "Pair this skill with Communicating While Thinking (signpost through the case), Synthesis & Close (answer the question you framed at the start), and Interviewer vs Candidate-Led (adjust depth and pacing by firm)."
+    }
+  ]
+}

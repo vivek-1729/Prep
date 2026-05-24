@@ -1,0 +1,194 @@
+{
+  "id": "profitability",
+  "section": "core",
+  "placeholder": false,
+  "tag": "Core Framework",
+  "title": "Profitability Framework",
+  "subtitle": "A structured approach for diagnosing why profits changed and identifying the highest-impact levers to improve them.",
+  "blocks": [
+    {
+      "type": "prose",
+      "title": "When to use",
+      "body": "Use the profitability framework when the core question is some version of: profits are declining, margins are compressing, growth is not translating into earnings, or management wants to improve economics. Typical triggers include revenue decline, cost inflation, market share loss, operational inefficiency, or investor pressure on margins.\n\nThis framework is especially useful when the case requires isolating the primary driver behind a financial outcome. It works well in industries with measurable unit economics such as retail, SaaS, airlines, manufacturing, pharma, and consumer goods.\n\nDo not force this framework onto pure market entry or M&A strategy cases unless profitability is the explicit objective. Many candidates default to revenue and cost buckets too early without understanding the strategic context, customer behavior, or competitive dynamics driving the economics."
+    },
+    {
+      "type": "tree",
+      "title": "Core structure",
+      "nodes": [
+        {
+          "label": "Profit",
+          "sub": "Revenue minus costs; determine whether issue is topline, cost base, or both",
+          "accent": "gold"
+        },
+        {
+          "label": "Revenue",
+          "sub": "Price × Volume × Mix; segment by geography, customer, channel, product, or cohort",
+          "accent": "accent"
+        },
+        {
+          "label": "Variable Costs",
+          "sub": "Costs that scale with volume such as COGS, labor, shipping, commissions, raw materials",
+          "accent": "accent"
+        },
+        {
+          "label": "Fixed Costs",
+          "sub": "Overhead, SG&A, leases, R&D, marketing, technology, corporate functions",
+          "accent": "accent"
+        },
+        {
+          "label": "Unit Economics",
+          "sub": "Contribution margin per unit/customer/order and customer acquisition payback",
+          "accent": "accent"
+        },
+        {
+          "label": "External Drivers",
+          "sub": "Competition, regulation, macro inflation, supplier power, customer shifts",
+          "accent": "accent"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Key drivers deep dive",
+      "items": [
+        "Price drivers: discounting, promotional intensity, premium positioning, willingness to pay, contract renegotiations, competitor pricing pressure",
+        "Volume drivers: customer acquisition, retention, utilization, frequency, basket size, conversion rates, capacity constraints",
+        "Mix drivers: shift toward lower-margin products, channel mix deterioration, geographic mix changes, enterprise versus SMB customers",
+        "Variable cost drivers: input inflation, logistics costs, labor productivity, supplier concentration, yield losses, utilization inefficiency",
+        "Fixed cost drivers: SG&A growth ahead of revenue, duplicated functions, underutilized assets, technology investments, expansion overhead",
+        "Segment profitability: determine whether a specific region, customer segment, SKU family, or channel is destroying margins",
+        "Unit economics: revenue per unit minus fully loaded variable costs; identify whether scale improves or worsens contribution margin",
+        "Fixed-cost step-down: understand whether reducing volume creates negative operating leverage by spreading fixed costs across fewer units",
+        "Price/mix/volume decomposition: isolate how much of revenue or margin change came from pricing, sales quantity, or product/customer mix",
+        "Competitive dynamics: identify whether the issue is internal execution or industry-wide margin pressure"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "How to run it in a live case",
+      "steps": [
+        "Start by defining the exact profitability metric: gross profit, EBITDA, operating margin, contribution margin, or net income",
+        "Clarify the trend: absolute decline, margin compression, or growth below expectations; quantify magnitude and timing",
+        "State an initial hypothesis on whether the issue is revenue-driven, cost-driven, or mix-driven",
+        "Segment aggressively: product, geography, customer type, channel, or time period to localize the problem",
+        "Prioritize the largest value pools first instead of boiling the ocean; follow the biggest delta in the P&L",
+        "Drill into revenue using price, volume, and mix before jumping randomly between buckets",
+        "Separate variable from fixed costs and identify whether the company has operating leverage or diseconomies of scale",
+        "Connect operational drivers to financial outcomes; explain why costs or revenues changed, not just that they changed",
+        "Synthesize frequently: state the emerging answer, implications, and next analysis step",
+        "End with a recommendation balancing impact, feasibility, timing, and risks"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Clarifying questions",
+      "items": [
+        "How has profitability changed over time and which metric matters most?",
+        "Is the issue company-specific or affecting the entire industry?",
+        "Which products, regions, or customer segments contribute most to profits?",
+        "Did revenues decline, costs increase, or both?",
+        "Are margins compressing despite revenue growth?",
+        "Has the company changed pricing, promotions, or product mix recently?",
+        "What does the competitive landscape look like?",
+        "Are there capacity utilization or operational constraints?",
+        "How fixed versus variable is the cost structure?",
+        "What strategic objective matters most: short-term margin recovery or long-term growth?"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Quant / math hooks",
+      "items": [
+        "Profit = Revenue − Costs",
+        "Revenue = Price × Volume",
+        "Gross margin = (Revenue − COGS) ÷ Revenue",
+        "Contribution margin = Revenue − Variable costs",
+        "Break-even volume = Fixed costs ÷ Contribution margin per unit",
+        "Price/mix/volume bridge analysis",
+        "Customer lifetime value versus customer acquisition cost in SaaS or subscription businesses",
+        "Capacity utilization calculations for airlines, factories, hotels, or logistics networks",
+        "Sensitivity analysis on pricing changes and volume elasticity",
+        "Operating leverage analysis to determine fixed-cost absorption"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Mini walkthrough",
+      "steps": [
+        "The client is a national retailer whose operating profit declined 25% over two years despite stable revenue.",
+        "I would first determine whether the issue is primarily margin compression or hidden revenue deterioration at the segment level.",
+        "On the revenue side, I would analyze price, volume, and mix by category and channel to see whether growth shifted toward lower-margin products or discount channels.",
+        "On the cost side, I would separate variable costs like freight and labor from fixed overhead to understand whether inflation or operational inefficiency drove the decline.",
+        "My initial hypothesis is that the company expanded aggressively into e-commerce, which increased fulfillment and promotional costs while cannibalizing higher-margin store sales."
+      ]
+    },
+    {
+      "type": "list",
+      "title": "What good sounds like",
+      "items": [
+        "I want to localize where the profit decline is occurring before diving deeper",
+        "My hypothesis is that margin compression is primarily driven by mix shift rather than topline decline",
+        "I would segment profitability by customer and channel to isolate the highest-impact issue",
+        "The key tradeoff is protecting margins versus maintaining share",
+        "This appears to be an operating leverage problem because fixed costs remained stable while volume declined",
+        "I would prioritize the largest value pool first to maintain an 80/20 approach",
+        "The data suggests the issue is concentrated in one underperforming geography rather than enterprise-wide",
+        "So what: even though revenue grew, contribution margin deteriorated materially"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Common mistakes",
+      "items": [
+        "Using a generic revenue-cost split without tailoring to the industry or context",
+        "Failing to define the profitability metric being discussed",
+        "Ignoring segmentation and analyzing only company-wide averages",
+        "Treating all costs the same instead of separating fixed and variable components",
+        "Jumping into brainstorming before understanding where the problem actually sits",
+        "Confusing revenue growth with profit growth and missing mix deterioration",
+        "Over-focusing on cost cutting without considering strategic implications or customer impact",
+        "Failing to connect operational drivers to financial outcomes",
+        "Missing operating leverage effects in declining-volume businesses",
+        "Giving recommendations without quantifying expected impact"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Interviewer probes",
+      "items": [
+        "Which customer segment would you prioritize and why?",
+        "How would you determine whether pricing increases are feasible?",
+        "What if revenue is stable but margins continue declining?",
+        "How would your approach differ for a SaaS business versus a manufacturer?",
+        "What tradeoffs exist between cutting costs and preserving growth?",
+        "How would you isolate the impact of inflation versus internal inefficiency?",
+        "Which metric would you use to evaluate unit economics?",
+        "What if fixed costs cannot be reduced in the short term?",
+        "How would competitor actions affect your recommendation?",
+        "What risks could emerge from aggressive margin improvement initiatives?"
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "How this connects to other frameworks",
+      "left": "Profitability often serves as the diagnostic layer underneath market entry, pricing, operations, growth strategy, and M&A cases. Once the economics problem is localized, candidates typically transition into customer segmentation, competitive analysis, pricing strategy, or operational improvement frameworks.",
+      "right": "This framework pairs naturally with market sizing for demand estimation, pricing frameworks for elasticity analysis, operations frameworks for cost optimization, and growth strategy frameworks when profitability issues stem from expansion or channel shifts."
+    },
+    {
+      "type": "prose",
+      "title": "Pro tip",
+      "body": "Strong candidates do not just identify that profits fell. They identify where, why, and whether the driver is structural or temporary. The highest-level signal interviewers look for is whether you can isolate the economic engine of the business quickly instead of mechanically walking through a generic framework."
+    },
+    {
+      "type": "list",
+      "title": "Practice prompts",
+      "items": [
+        "A budget airline's profits fell despite record passenger volume. Diagnose the issue.",
+        "A SaaS company doubled revenue but margins declined materially. Walk through the drivers.",
+        "A retailer is considering raising prices to offset inflation. Structure the analysis.",
+        "A pharma manufacturer saw stable revenue but declining EBITDA after expanding internationally.",
+        "An industrial company wants to improve plant profitability without reducing headcount."
+      ]
+    }
+  ]
+}

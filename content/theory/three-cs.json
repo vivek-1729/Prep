@@ -1,0 +1,198 @@
+{
+  "id": "three-cs",
+  "section": "core",
+  "placeholder": false,
+  "tag": "Core Framework",
+  "title": "3Cs",
+  "subtitle": "Company, Customer, and Competitor — a strategic triangle for diagnosing how a business can win in its market.",
+  "blocks": [
+    {
+      "type": "prose",
+      "title": "When to use",
+      "body": "Use the 3Cs when the case centers on strategy, growth, positioning, share gain, or \"how should we compete?\" rather than a narrow financial decomposition. Typical triggers include declining market share, unclear value proposition, need to prioritize segments, competitive threat, or evaluating whether the client has the right capabilities to pursue an opportunity.\n\nThis framework is especially useful in consumer, retail, technology, and services cases where customer needs and competitive moves explain outcomes more than cost accounting alone. It helps structure market entry, product strategy, channel choices, and turnaround narratives where the answer depends on fit between what the company can do, what customers want, and what rivals offer.\n\nDo not default to 3Cs when the explicit question is why profits fell and the interviewer expects a profitability tree first. Many candidates treat the three buckets as parallel lists without defining the target customer, articulating a differentiated position, or stress-testing whether competitors can copy the plan."
+    },
+    {
+      "type": "tree",
+      "title": "Core structure",
+      "nodes": [
+        {
+          "label": "Strategic Fit",
+          "sub": "Alignment of capabilities, customer value, and competitive position",
+          "accent": "gold"
+        },
+        {
+          "label": "Company",
+          "sub": "Capabilities, assets, cost position, brand, culture, constraints, financial capacity",
+          "accent": "accent"
+        },
+        {
+          "label": "Customer",
+          "sub": "Segments, jobs-to-be-done, willingness to pay, behaviors, unmet needs, trends",
+          "accent": "accent"
+        },
+        {
+          "label": "Competitor",
+          "sub": "Shares, strategies, cost curves, strengths, likely responses, white space",
+          "accent": "accent"
+        },
+        {
+          "label": "Value Proposition",
+          "sub": "Why target customers choose the client versus alternatives",
+          "accent": "accent"
+        },
+        {
+          "label": "Channel & Go-to-Market",
+          "sub": "How the company reaches, sells to, and retains target customers",
+          "accent": "accent"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Key drivers deep dive",
+      "items": [
+        "Company capabilities: R&D, manufacturing scale, data, sales force, partnerships, and what is hard to replicate",
+        "Cost and asset position: whether the client can compete on cost, quality, speed, or innovation",
+        "Financial and organizational constraints: capital, debt, legacy IT, incentives, and speed of decision-making",
+        "Customer segmentation: demographic, behavioral, needs-based, or profitability-based segments",
+        "Jobs-to-be-done and pain points: functional, emotional, and economic drivers of purchase",
+        "Willingness to pay and price sensitivity: premium versus value segments and elasticity",
+        "Customer journey: awareness, consideration, purchase, usage, renewal, and advocacy",
+        "Competitive mapping: direct rivals, substitutes, and emerging disruptors by segment",
+        "Share trends and win-loss: where the client gains or loses and why",
+        "Competitor economics: cost leaders, differentiators, and vertical integrators in the category",
+        "Likely competitive response: price cuts, feature matching, bundling, or channel blocking",
+        "White space: underserved segments, geographies, or need states with weaker competition",
+        "Strategic coherence: whether product, price, place, and promotion reinforce the same position"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "How to run it in a live case",
+      "steps": [
+        "Clarify the strategic question: grow share, defend position, enter a segment, or fix stagnation",
+        "Define the market and the primary customer segment under discussion; avoid \"all customers\"",
+        "Map Company: strengths, weaknesses, and non-negotiable constraints that bound options",
+        "Map Customer: needs, behaviors, and economic attractiveness of priority segments",
+        "Map Competitor: who wins today in that segment and with what value proposition",
+        "Identify gaps: unmet customer needs where the company has credible capability",
+        "Form a hypothesis on winning position: cost leadership, differentiation, or focus niche",
+        "Stress-test feasibility: can the company deliver, scale, and fund the chosen path",
+        "Anticipate competitive reaction and switching barriers for customers",
+        "Recommend a focused package: target segment, offer, channel, and metrics to track"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Clarifying questions",
+      "items": [
+        "What is the client's strategic objective: growth, profitability, or share defense?",
+        "Who is the core customer today and who should it be tomorrow?",
+        "How is the market segmented and which segments are growing fastest?",
+        "Why do customers choose us versus the leading competitor?",
+        "What are our distinctive capabilities and what do we lack?",
+        "How has market share shifted over the past three to five years?",
+        "What are competitors investing in: price, product, digital, or M&A?",
+        "Are customer needs changing due to technology, regulation, or demographics?",
+        "Which channels matter most for target customers?",
+        "What constraints limit rapid change: capital, talent, brand, or operations?"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Quant / math hooks",
+      "items": [
+        "Market share and share of wallet by segment and competitor",
+        "Customer lifetime value and acquisition cost by segment",
+        "Revenue and margin contribution by customer cohort",
+        "Net Promoter Score or retention/churn rates versus competitors",
+        "Price premium or discount index relative to key rival",
+        "Conversion rates by funnel stage and channel",
+        "Win-loss analysis percentages and drivers from sales data",
+        "Market sizing for target segment (TAM/SAM/SOM)",
+        "Break-even on strategic investments: new product, channel, or capability build",
+        "Scenario impact if competitor matches price or launches a me-too product"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Mini walkthrough",
+      "steps": [
+        "A mid-tier bank is losing share among mass-affluent customers to digital-first competitors.",
+        "Company: strong branch network and trust brand but weak mobile experience and high cost to serve.",
+        "Customer: mass-affluent wants seamless digital advice, fast credit decisions, and transparent fees.",
+        "Competitor: neobanks win on UX and cost; large banks win on full product suite and balance sheet.",
+        "Hypothesis: the client should target hybrid customers who want human advice plus digital convenience, not chase pure digital natives head-on.",
+        "Recommendation: upgrade mobile onboarding, bundle wealth lite services in branches, and reposition fees on high-value households."
+      ]
+    },
+    {
+      "type": "list",
+      "title": "What good sounds like",
+      "items": [
+        "I will anchor on a specific customer segment before evaluating company and competitor fit",
+        "The gap is on convenience and speed, not base product features",
+        "Our cost structure prevents a pure price war; we need differentiated service in a niche",
+        "Competitors are over-indexed on millennials; underserved seniors are a white-space opportunity",
+        "Capability-wise we can win on distribution depth even if product lags today",
+        "If we move premium, we must accept losing price-sensitive subsegments",
+        "Competitive retaliation likely focuses on promotions, so we need switching costs via bundling",
+        "So what: growth requires repositioning the value proposition, not incremental marketing spend alone"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Common mistakes",
+      "items": [
+        "Covering three generic lists without choosing a target segment or strategic stance",
+        "Analyzing company internals without linking to customer needs",
+        "Ignoring substitutes and adjacent competitors outside the obvious peer set",
+        "Confusing 3Cs with a profitability framework when the case is financial",
+        "Recommending \"invest in digital\" without specifying customer job or metric",
+        "Assuming static competitors and skipping likely responses",
+        "Failing to prioritize one or two strategic levers with highest impact",
+        "Treating all customers as one homogeneous group",
+        "Overlooking internal constraints that make a strategy infeasible",
+        "Ending with buzzwords instead of a coherent where-to-play and how-to-win story"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Interviewer probes",
+      "items": [
+        "Which segment would you deprioritize and why?",
+        "How would you respond if the market leader cuts price 15%?",
+        "What capability would you build versus buy versus partner for?",
+        "How do you know customers value your proposed improvement?",
+        "Can a cost leader and a differentiator both win in this market?",
+        "What leading indicators would you track in the first 12 months?",
+        "How does your answer change for B2B versus B2C?",
+        "What if the client's brand conflicts with the growth segment?",
+        "How would you validate white space before major investment?",
+        "When would you recommend exiting a segment instead of fighting for share?"
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "How this connects to other frameworks",
+      "left": "3Cs is the strategic triangle for winning in a market. Use the profitability framework when the question is why earnings changed; use 3Cs when the question is how to compete, grow, or reposition. Five Forces adds industry-level context; 3Cs makes the analysis client- and segment-specific.",
+      "right": "Pair 3Cs with the 4Ps to translate positioning into marketing mix decisions, with market sizing to quantify segments, with Porter or competitive analysis for rival depth, and with new product launch when the answer requires a concrete offer and go-to-market plan."
+    },
+    {
+      "type": "prose",
+      "title": "Pro tip",
+      "body": "Strong candidates pick a segment first, then weave Company and Competitor around that customer's decision. The highest signal is a crisp value proposition that explains tradeoffs and anticipates competitive reaction, not three parallel brainstorm lists."
+    },
+    {
+      "type": "list",
+      "title": "Practice prompts",
+      "items": [
+        "A legacy retailer is losing younger shoppers to online pure-plays. How should it respond?",
+        "A B2B software vendor faces a low-cost open-source alternative. Structure the 3Cs.",
+        "A national airline wants to win business travelers on a single hub route.",
+        "A consumer goods brand has flat share despite heavy advertising. Diagnose with 3Cs.",
+        "Should a hospital system launch a direct-to-consumer virtual care line?"
+      ]
+    }
+  ]
+}

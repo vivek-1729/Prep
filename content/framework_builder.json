@@ -1,0 +1,9 @@
+[
+  {
+    "id": "fb-1",
+    "source": "Sample",
+    "industry": "Retail",
+    "type": "profitability",
+    "opening_prompt": "Your client is a national apparel retailer whose EBIT margin has fallen from 12% to 7% over three years despite flat revenue. The CEO wants to understand why and what to do."
+  }
+]

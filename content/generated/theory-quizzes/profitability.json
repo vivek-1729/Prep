@@ -1,0 +1,155 @@
+{
+  "moduleId": "profitability",
+  "moduleTitle": "Profitability Framework",
+  "generationBatch": "profitability-e11e186e86",
+  "theoryContentHash": "a1ae0863",
+  "generatedAt": "2026-05-23T09:44:20.405Z",
+  "questions": [
+    {
+      "id": "profitability-mcq-01",
+      "type": "mcq",
+      "kind": "recall",
+      "difficulty": 1,
+      "prompt": "What does the profitability framework primarily help diagnose?",
+      "options": [
+        "Supply chain issues",
+        "Profit changes",
+        "Employee satisfaction",
+        "Customer retention rates"
+      ],
+      "correctIndex": 1,
+      "explanation": "The profitability framework is designed to diagnose changes in profits and identify levers for improvement."
+    },
+    {
+      "id": "profitability-mcq-02",
+      "type": "mcq",
+      "kind": "recall",
+      "difficulty": 1,
+      "prompt": "Which component does NOT contribute to calculating Revenue?",
+      "options": [
+        "Price",
+        "Volume",
+        "Mix",
+        "Fixed costs"
+      ],
+      "correctIndex": 3,
+      "explanation": "Revenue is calculated as Price times Volume times Mix, and does not include Fixed costs."
+    },
+    {
+      "id": "profitability-mcq-03",
+      "type": "mcq",
+      "kind": "recall",
+      "difficulty": 2,
+      "prompt": "What are variable costs?",
+      "options": [
+        "Costs that remain the same regardless of output",
+        "Costs that scale with volume",
+        "Costs associated with administrative salaries",
+        "Depreciation expenses"
+      ],
+      "correctIndex": 1,
+      "explanation": "Variable costs include expenses such as COGS and labor, which change with production levels."
+    },
+    {
+      "id": "profitability-mcq-04",
+      "type": "mcq",
+      "kind": "application",
+      "difficulty": 2,
+      "prompt": "A company experiences a decline in profitability despite stable revenues. Which area should be prioritized for analysis?",
+      "options": [
+        "Cost structure",
+        "Market share",
+        "Brand awareness",
+        "Product development"
+      ],
+      "correctIndex": 0,
+      "explanation": "With stable revenues but declining profitability, the cost structure should be prioritized for analysis."
+    },
+    {
+      "id": "profitability-mcq-05",
+      "type": "mcq",
+      "kind": "application",
+      "difficulty": 3,
+      "prompt": "In a scenario where costs are increasing due to rising labor expenses, what should be analyzed next?",
+      "options": [
+        "Customer satisfaction",
+        "Revenue mix",
+        "Marketing effectiveness",
+        "Supplier relationships"
+      ],
+      "correctIndex": 1,
+      "explanation": "Analyzing Revenue mix helps understand how different product or service channels react positively or negatively in a cost-increasing environment."
+    },
+    {
+      "id": "profitability-mcq-06",
+      "type": "mcq",
+      "kind": "application",
+      "difficulty": 3,
+      "prompt": "If a company adjusts its pricing strategy by increasing prices, what should be the next step in the profitability analysis?",
+      "options": [
+        "Evaluate fixed costs",
+        "Assess customer retention",
+        "Determine variable costs",
+        "Calculate employee salaries"
+      ],
+      "correctIndex": 1,
+      "explanation": "Assessing customer retention helps gauge the impact of the pricing strategy on sales and profitability."
+    },
+    {
+      "id": "profitability-short-01",
+      "type": "short_answer",
+      "kind": "application",
+      "difficulty": 2,
+      "prompt": "A restaurant has seen increased foot traffic but declining profits. What factors would you analyze to address this issue?",
+      "rubric": [
+        "Identifies key factors to analyze",
+        "Demonstrates understanding of revenue drivers",
+        "Considers cost elements",
+        "Suggests a structured approach"
+      ],
+      "sampleAnswer": "I would first analyze the revenue drivers, focusing on customer volume and average spend per customer. Next, I would look into variable costs such as food costs and labor, as well as fixed overheads like rent. Understanding the mix of promotions and pricing strategies that may be affecting profitability would also be crucial."
+    },
+    {
+      "id": "profitability-short-02",
+      "type": "short_answer",
+      "kind": "application",
+      "difficulty": 3,
+      "prompt": "A tech company is facing pressure from investors to improve margins despite stable revenues. How would you approach this situation?",
+      "rubric": [
+        "Articulates methods to assess margins",
+        "Identifies potential cost-saving areas",
+        "Considers market dynamics",
+        "Proposes specific next steps"
+      ],
+      "sampleAnswer": "I would start by analyzing the cost structure, particularly focusing on SG&A expenses to identify any unnecessary redundancies. Additionally, I'd evaluate whether product pricing or mix alterations could enhance margins while maintaining revenue stability. Understanding competitive pressures in the tech space would also be crucial in formulating a strategy."
+    },
+    {
+      "id": "profitability-short-03",
+      "type": "short_answer",
+      "kind": "application",
+      "difficulty": 2,
+      "prompt": "In response to inflation, a retail chain considers cutting costs. What approach would you recommend?",
+      "rubric": [
+        "Discusses potential cost categories",
+        "Analyzes impact on operations and customer",
+        "Evaluates short-term vs long-term consequences",
+        "Suggests alternatives to cost-cutting"
+      ],
+      "sampleAnswer": "I would recommend a careful analysis of both variable and fixed costs. Potential areas include renegotiating supplier contracts and optimizing labor utilization. However, I would caution against excessive cuts that could harm product quality or customer service, suggesting instead that the company look for efficiency improvements or invest in technology that could reduce costs in the long term."
+    },
+    {
+      "id": "profitability-short-04",
+      "type": "short_answer",
+      "kind": "application",
+      "difficulty": 3,
+      "prompt": "A manufacturer is experiencing margin pressure due to increasing raw material costs. How would you analyze the situation?",
+      "rubric": [
+        "Identifies key cost elements to assess",
+        "Considers pricing strategies",
+        "Discusses importance of mix analysis",
+        "Proposes actionable steps"
+      ],
+      "sampleAnswer": "I would look closely at raw material costs and evaluate if there are alternative suppliers or materials that could help lower costs. Additionally, I would analyze the pricing strategy to see if there's room for price increases without losing customers. Understanding the product mix is also essential to determine if higher-margin products can be prioritized over lower-margin ones."
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "id": "operations",
+  "section": "core",
+  "placeholder": false,
+  "tag": "Core Framework",
+  "title": "Operations / Cost Optimization",
+  "subtitle": "Improve performance by diagnosing process, capacity, supply chain, and cost drivers — then prioritizing fixes that move margin and service levels.",
+  "blocks": [
+    {
+      "type": "prose",
+      "title": "When to use",
+      "body": "Use the operations framework when the case focuses on cost reduction, efficiency, quality, throughput, lead times, or service levels. Typical triggers include margin pressure, supply chain disruption, plant underutilization, logistics cost spikes, and scaling bottlenecks in high-growth businesses.\n\nThis framework is especially useful when financial outcomes depend on operational drivers such as yield, cycle time, utilization, and defect rates. It applies to manufacturing, logistics, hospitals, call centers, retail fulfillment, and tech infrastructure with unit cost curves.\n\nDo not jump to layoffs or generic lean initiatives. Diagnose root causes, separate structural from one-time issues, and weigh customer impact. Operations fixes should link to quantified savings and strategic constraints, not activity for its own sake."
+    },
+    {
+      "type": "tree",
+      "title": "Core structure",
+      "nodes": [
+        {
+          "label": "Performance Gap",
+          "sub": "Define metric: unit cost, OEE, lead time, defect rate, fill rate, or capacity",
+          "accent": "gold"
+        },
+        {
+          "label": "Process & Flow",
+          "sub": "Value stream, bottlenecks, changeovers, batch size, and non-value-added steps",
+          "accent": "accent"
+        },
+        {
+          "label": "Capacity & Utilization",
+          "sub": "Throughput limits, downtime, scheduling, and demand variability",
+          "accent": "accent"
+        },
+        {
+          "label": "Supply Chain & Inputs",
+          "sub": "Suppliers, logistics, inventory, procurement, and input quality",
+          "accent": "accent"
+        },
+        {
+          "label": "Labor & Productivity",
+          "sub": "Staffing models, skills, automation, and output per labor hour",
+          "accent": "accent"
+        },
+        {
+          "label": "Enablers & Risk",
+          "sub": "Technology, capex, change management, quality tradeoffs, and service impact",
+          "accent": "accent"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Key drivers deep dive",
+      "items": [
+        "Bottleneck identification: constraint step sets system throughput — optimize the binding constraint first",
+        "Overall equipment effectiveness: availability × performance × quality for asset-heavy operations",
+        "Cycle time and lead time: order-to-cash, procure-to-pay, and clinic patient flow",
+        "Yield and scrap: rework, waste, and first-pass yield in plants and labs",
+        "Inventory and working capital: safety stock, obsolescence, and stockouts versus carrying cost",
+        "Logistics network: lane costs, mode mix, warehouse location, and last-mile expense",
+        "Procurement: supplier consolidation, spec rationalization, and should-cost modeling",
+        "Labor productivity: span of control, shift design, training, and automation ROI",
+        "Demand variability: seasonality, forecast error, and bullwhip amplification upstream",
+        "Fixed versus variable footprint: plant closures, shift reduction, or shared services"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "How to run it in a live case",
+      "steps": [
+        "Define the operational KPI and gap versus benchmark or target",
+        "Map the value chain from inputs to customer delivery to localize the problem",
+        "Form hypothesis on whether the issue is throughput, cost, quality, or variability",
+        "Quantify baseline performance by site, line, shift, or product where data allows",
+        "Identify bottlenecks and root causes — not symptoms like high overtime alone",
+        "Generate improvement levers: quick wins, process redesign, tech, network changes",
+        "Estimate savings and investment; prioritize by impact, feasibility, and risk to service",
+        "Consider tradeoffs: quality, lead time, and customer experience",
+        "Build implementation sequence with owners and change management needs",
+        "Link operational improvements to P&L outcomes and sustainability"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Clarifying questions",
+      "items": [
+        "What operational metric is underperforming and by how much?",
+        "Is the issue company-wide or isolated to specific plants, regions, or SKUs?",
+        "What changed recently: volume, mix, suppliers, or labor rules?",
+        "Where is the bottleneck in the process or network?",
+        "How do we benchmark versus best-in-class peers?",
+        "What is the cost structure: fixed assets versus variable labor and materials?",
+        "Are quality or service levels slipping alongside cost pressure?",
+        "What capital is available for automation or network redesign?",
+        "Are there contractual or union constraints on changes?",
+        "What is the timeline — quick savings versus structural transformation?"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Quant / math hooks",
+      "items": [
+        "Unit cost = Total cost ÷ Units produced or orders fulfilled",
+        "OEE = Availability × Performance rate × Quality yield",
+        "Capacity utilization = Actual output ÷ Maximum feasible output",
+        "Inventory carrying cost = Average inventory × Holding cost %",
+        "Breakeven for automation: (Labor savings − Maintenance) × years versus capex",
+        "Little's Law: Inventory = Throughput rate × Cycle time",
+        "Yield improvement savings: Scrap rate reduction × Material cost per unit",
+        "Logistics cost per unit: Total freight ÷ Units shipped",
+        "Labor productivity: Output units ÷ Labor hours",
+        "Scenario: 5% throughput gain on constraint line × contribution margin"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Mini walkthrough",
+      "steps": [
+        "A automotive supplier's plant operating cost is 18% above peers with OEE at 62%.",
+        "I would decompose OEE into downtime, speed losses, and quality to find the dominant loss bucket.",
+        "If downtime drives the gap, I would analyze changeover length, maintenance planning, and shift handoffs.",
+        "Quick wins might be SMED on top changeovers; medium-term investments in predictive maintenance.",
+        "I would quantify savings per point of OEE gained and ensure quality metrics do not slip before recommending a two-phase rollout."
+      ]
+    },
+    {
+      "type": "list",
+      "title": "What good sounds like",
+      "items": [
+        "I want to localize whether the gap is utilization, yield, or input cost before recommending cuts",
+        "My hypothesis is the bottleneck is paint line changeovers, not labor rates",
+        "Improving OEE from 62% to 70% on the constraint line unlocks most throughput value",
+        "Closing one warehouse shifts cost but may hurt lead time — I would model service impact",
+        "Procurement savings on spec harmonization are faster than greenfield automation",
+        "This lever saves $12M annually with $3M capex — I would prioritize it first",
+        "Headcount reduction is a last resort after process and schedule fixes",
+        "So what: phase one changeover program in 90 days; phase two maintenance analytics next year"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Common mistakes",
+      "items": [
+        "Generic cost-cutting without diagnosing operational root cause",
+        "Optimizing non-constraint steps that do not increase throughput",
+        "Ignoring quality, safety, or customer service tradeoffs",
+        "Benchmarking without adjusting for mix, scale, or automation level",
+        "Underestimating implementation time and change management",
+        "Treating symptoms like overtime without fixing scheduling or downtime",
+        "Inventory cuts that increase stockouts and revenue loss",
+        "Automation business cases without maintenance and training costs",
+        "Network changes without modeling freight and lead time together",
+        "Savings claims without linking to unit economics on the P&L"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Interviewer probes",
+      "items": [
+        "Where is the bottleneck and how would you fix it?",
+        "Calculate savings if OEE improves 5 points",
+        "Would you close a plant? What data do you need?",
+        "How do you reduce logistics cost without hurting service?",
+        "When is automation worth it versus labor redesign?",
+        "What if demand is volatile — how does that change inventory policy?",
+        "How would you approach a hospital emergency department wait times?",
+        "What risks arise from aggressive headcount reduction?",
+        "How do you sustain savings after the project ends?",
+        "How does this differ for a tech ops cost case versus a factory?"
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "How this connects to other frameworks",
+      "left": "Operations is the execution layer behind profitability cost levers and competitive response when cost leadership is the defense. Market entry and growth cases fail if operational capacity cannot deliver.",
+      "right": "Use profitability to translate savings to margin, pricing when cost floor shifts, supply chain cases with market sizing for demand, and M&A for synergy capture in combined networks."
+    },
+    {
+      "type": "prose",
+      "title": "Pro tip",
+      "body": "Strong operations cases sound like engineering plus finance. Map the value chain, find the constraint, quantify the KPI gap, and size savings before recommending capex. Interviewers listen for whether you protect customer outcomes while improving unit economics."
+    },
+    {
+      "type": "list",
+      "title": "Practice prompts",
+      "items": [
+        "A airline's unit cost is 12% above peers. Identify operational levers.",
+        "A e-commerce retailer has rising fulfillment cost per order. Structure fixes.",
+        "A hospital wants to cut length of stay without harming outcomes.",
+        "A food manufacturer has 8% scrap rate. Diagnose and improve yield.",
+        "A SaaS company cloud bill grew faster than revenue. Optimize infrastructure ops."
+      ]
+    }
+  ]
+}

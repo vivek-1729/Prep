@@ -1,0 +1,155 @@
+{
+  "moduleId": "four-ps",
+  "moduleTitle": "4Ps",
+  "generationBatch": "four-ps-f3d749c486",
+  "theoryContentHash": "d33b397e",
+  "generatedAt": "2026-05-23T10:18:49.622Z",
+  "questions": [
+    {
+      "id": "four-ps-mcq-01",
+      "type": "mcq",
+      "kind": "recall",
+      "difficulty": 1,
+      "prompt": "What does the 'Product' component of the 4Ps encompass?",
+      "options": [
+        "Advertising strategies and discounts",
+        "Features, quality, design, and packaging",
+        "Sales channels and logistics",
+        "Customer segments and target demographics"
+      ],
+      "correctIndex": 1,
+      "explanation": "The 'Product' component of the 4Ps includes attributes such as features, quality, design, packaging, and service."
+    },
+    {
+      "id": "four-ps-mcq-02",
+      "type": "mcq",
+      "kind": "recall",
+      "difficulty": 1,
+      "prompt": "Which situation is a trigger for using the 4Ps framework?",
+      "options": [
+        "Developing a new product from scratch",
+        "Increasing production capacity",
+        "Launching or repositioning a product",
+        "Determining employee compensation"
+      ],
+      "correctIndex": 2,
+      "explanation": "The 4Ps framework is particularly useful when launching or repositioning a product or when addressing declining sales."
+    },
+    {
+      "id": "four-ps-mcq-03",
+      "type": "mcq",
+      "kind": "recall",
+      "difficulty": 1,
+      "prompt": "What does the 'Place' element of the 4Ps refer to?",
+      "options": [
+        "The product's pricing strategy",
+        "The marketing budget allocation",
+        "Distribution channels and logistics",
+        "Advertising and promotion strategies"
+      ],
+      "correctIndex": 2,
+      "explanation": "The 'Place' element refers to distribution channels, logistics, and how the product is made available to customers."
+    },
+    {
+      "id": "four-ps-mcq-04",
+      "type": "mcq",
+      "kind": "application",
+      "difficulty": 2,
+      "prompt": "A snack brand is losing market share and needs to revamp its marketing mix. What should be prioritized to improve sales?",
+      "options": [
+        "Increase promotional advertising without changes",
+        "Revise product packaging and improve distribution",
+        "Raise prices to enhance perceived value",
+        "Use discounts to encourage trials"
+      ],
+      "correctIndex": 1,
+      "explanation": "For the snack brand, prioritizing product packaging and addressing distribution gaps can have a more lasting impact on improving sales."
+    },
+    {
+      "id": "four-ps-mcq-05",
+      "type": "mcq",
+      "kind": "application",
+      "difficulty": 2,
+      "prompt": "In a case analysis of declining sales, which P would you likely investigate first if the issue is identified as low product availability?",
+      "options": [
+        "Product specifications and features",
+        "Promotional campaigns and messaging",
+        "Price points compared to competitors",
+        "Place and distribution channels"
+      ],
+      "correctIndex": 3,
+      "explanation": "If the issue is low product availability, the 'Place' component should be investigated to identify distribution challenges."
+    },
+    {
+      "id": "four-ps-mcq-06",
+      "type": "mcq",
+      "kind": "application",
+      "difficulty": 2,
+      "prompt": "If a company notices that their deep discounts are training customers to seek out deals, which P should they address to rectify this?",
+      "options": [
+        "Product offerings and quality",
+        "Promotion strategy and frequency",
+        "Distribution channels",
+        "Price architecture and tiers"
+      ],
+      "correctIndex": 1,
+      "explanation": "To rectify the training of customers to seek deep discounts, the company should re-evaluate its promotional strategies and frequency."
+    },
+    {
+      "id": "four-ps-short-01",
+      "type": "short_answer",
+      "kind": "application",
+      "difficulty": 3,
+      "prompt": "Describe how you would approach a situation where a company is facing chronic out-of-stocks in key channels.",
+      "rubric": [
+        "Clear identification of the issue",
+        "Recommended actions to improve distribution",
+        "Consideration of related Ps that might align",
+        "Potential impact on sales and volume"
+      ],
+      "sampleAnswer": "In addressing the chronic out-of-stocks, I would first identify the distribution channels experiencing these issues. Next, I would recommend increasing inventory levels and working closely with retailers to improve stock management. Additionally, I would examine the Place element closely to ensure proper logistics and availability. A robust solution would integrate adjustments in Promotion to manage consumer expectations during transitions."
+    },
+    {
+      "id": "four-ps-short-02",
+      "type": "short_answer",
+      "kind": "application",
+      "difficulty": 3,
+      "prompt": "How would you implement changes to the Product and Pricing P when rebranding a mature product?",
+      "rubric": [
+        "Thoughtful rationale for product changes",
+        "Clear pricing strategy aligned with rebranding",
+        "Consideration of customer perceptions",
+        "Impact on overall marketing mix"
+      ],
+      "sampleAnswer": "To implement changes for rebranding a mature product, I would initiate a product redesign focusing on modern aesthetics while enhancing features. This would be paired with a pricing strategy that reflects the perceived higher value, possibly introducing tiered pricing to cater to different segments. To ensure alignment, the new product characteristics would be communicated through effective promotion, reinforcing the brand's updated image."
+    },
+    {
+      "id": "four-ps-short-03",
+      "type": "short_answer",
+      "kind": "application",
+      "difficulty": 3,
+      "prompt": "What steps would you take to address a logistics issue causing delayed product deliveries?",
+      "rubric": [
+        "Identification of the root cause of the logistics issue",
+        "Recommended logistics improvements",
+        "Consideration of implications on Place and Promotion",
+        "Frequency of communication with stakeholders"
+      ],
+      "sampleAnswer": "To address the logistics issue causing delivery delays, I would first analyze the current supply chain to pinpoint bottlenecks. Enhancements like optimizing shipment routes or partnering with additional carriers could be suggested as improvements. Additionally, I would consider how these changes affect the Place element of our marketing mix and ensure transparent communication with customers and retailers to manage expectations during the resolution process."
+    },
+    {
+      "id": "four-ps-short-04",
+      "type": "short_answer",
+      "kind": "application",
+      "difficulty": 3,
+      "prompt": "If a competitor has launched a successful product, how would you assess the impact on your current product mix?",
+      "rubric": [
+        "Analysis of competitor's product features",
+        "Assessment of your Product mix strengths and weaknesses",
+        "Strategic recommendations for alignment",
+        "Plan for monitoring market response"
+      ],
+      "sampleAnswer": "In assessing the impact of a competitor’s successful product launch, I would analyze the competitor's features and overall value proposition compared to our Product mix. A SWOT analysis could highlight areas where our products could improve or need repositioning. I would recommend innovation or reformulation where necessary and suggest pricing adjustments to enhance competitiveness. Furthermore, I would set up a feedback loop to monitor the market’s response to gauge effectiveness after any adjustments."
+    }
+  ]
+}

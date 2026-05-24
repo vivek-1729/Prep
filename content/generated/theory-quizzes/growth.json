@@ -1,0 +1,155 @@
+{
+  "moduleId": "growth",
+  "moduleTitle": "Growth Strategy Framework",
+  "generationBatch": "growth-3630ec3d6f",
+  "theoryContentHash": "87d6661a",
+  "generatedAt": "2026-05-23T10:19:13.548Z",
+  "questions": [
+    {
+      "id": "growth-mcq-01",
+      "type": "mcq",
+      "kind": "recall",
+      "difficulty": 1,
+      "prompt": "When should you use the growth framework?",
+      "options": [
+        "To evaluate a merger with another company",
+        "When the client needs to accelerate revenue or reverse stagnation",
+        "To assess the impact of an economic downturn",
+        "When planning a marketing strategy for a new product launch"
+      ],
+      "correctIndex": 1,
+      "explanation": "The growth framework is specifically designed to address situations where clients need to accelerate revenue or reverse stagnation, among other triggers."
+    },
+    {
+      "id": "growth-mcq-02",
+      "type": "mcq",
+      "kind": "recall",
+      "difficulty": 1,
+      "prompt": "What is a primary growth objective according to the framework?",
+      "options": [
+        "Product innovation",
+        "Revenue, share, users, or profit growth",
+        "Geographic expansion",
+        "Channel partnerships"
+      ],
+      "correctIndex": 1,
+      "explanation": "The framework identifies revenue, share, users, or profit growth as the key growth objectives that need to be clarified at the start."
+    },
+    {
+      "id": "growth-mcq-03",
+      "type": "mcq",
+      "kind": "recall",
+      "difficulty": 1,
+      "prompt": "Which of the following is not a key driver of growth?",
+      "options": [
+        "Market growth",
+        "Retention and churn",
+        "Employee satisfaction",
+        "Pricing and mix"
+      ],
+      "correctIndex": 2,
+      "explanation": "Employee satisfaction is not identified as a direct key driver of growth within the outlined growth framework."
+    },
+    {
+      "id": "growth-mcq-04",
+      "type": "mcq",
+      "kind": "application",
+      "difficulty": 2,
+      "prompt": "If a company is experiencing flat organic growth, which step should be taken first according to the growth framework?",
+      "options": [
+        "Map growth vectors across core, adjacency, and transformational buckets",
+        "Diagnose current performance to identify where growth stalled",
+        "Stress-test risks involved in potential growth strategies",
+        "Clarify growth targets and timeline"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diagnosing current performance to pinpoint where growth has stalled is crucial before taking further actions."
+    },
+    {
+      "id": "growth-mcq-05",
+      "type": "mcq",
+      "kind": "application",
+      "difficulty": 2,
+      "prompt": "A company's revenue has shrunk due to high churn rates. Which lever should be prioritized to address this issue?",
+      "options": [
+        "Enter new geographic markets",
+        "Reduce customer acquisition costs",
+        "Focus on retention and churn reduction",
+        "Increase penetration in existing segments"
+      ],
+      "correctIndex": 2,
+      "explanation": "Focusing on retention and churn reduction is essential to mitigating revenue loss caused by high churn rates."
+    },
+    {
+      "id": "growth-mcq-06",
+      "type": "mcq",
+      "kind": "application",
+      "difficulty": 3,
+      "prompt": "A national retailer wants to ensure e-commerce makes up 30% of their sales. What should they consider when structuring their path?",
+      "options": [
+        "Increasing product prices across all channels",
+        "Prioritizing new customer acquisition in-store",
+        "Expanding distribution digitally and enhancing online marketing",
+        "Reducing product offerings online"
+      ],
+      "correctIndex": 2,
+      "explanation": "To achieve the goal, the retailer must focus on expanding digital distribution and improving online marketing strategies."
+    },
+    {
+      "id": "growth-short-01",
+      "type": "short_answer",
+      "kind": "application",
+      "difficulty": 2,
+      "prompt": "How would you analyze a situation where a company's revenue has stagnated for two consecutive years?",
+      "rubric": [
+        "Identifies key performance indicators",
+        "Discusses core, segment, channel, or product diagnosis",
+        "Outlines growth vector mapping",
+        "Suggests prioritization of actions"
+      ],
+      "sampleAnswer": "I would first analyze key performance indicators such as market share and customer retention. Then, I would diagnose the stall by looking into potential issues across core, segment, channel, or product. Mapping growth vectors would help illustrate possible paths forward, followed by prioritizing actionable steps based on their potential impact and feasibility."
+    },
+    {
+      "id": "growth-short-02",
+      "type": "short_answer",
+      "kind": "application",
+      "difficulty": 3,
+      "prompt": "What actions would you recommend to a SaaS company with high net revenue retention but slowing new customer acquisition?",
+      "rubric": [
+        "Identifies retention strategies",
+        "Suggests marketing tactics for new customer acquisition",
+        "Considers operational capabilities",
+        "Addresses potential market segments"
+      ],
+      "sampleAnswer": "I would recommend focusing on improving retention strategies, such as enhancing customer support and improving user experience. For new customer acquisition, I would suggest targeted marketing campaigns, perhaps emphasizing success stories and product unique value. Additionally, exploring new market segments and refining operational capabilities can facilitate better customer engagement."
+    },
+    {
+      "id": "growth-short-03",
+      "type": "short_answer",
+      "kind": "application",
+      "difficulty": 3,
+      "prompt": "If a company is seeing a decline in share, what priorities should be set to regain its position?",
+      "rubric": [
+        "Analyzes competitive landscape",
+        "Focuses on customer feedback",
+        "Identifies potential product or service improvements",
+        "Suggests possible growth vectors"
+      ],
+      "sampleAnswer": "To regain market share, I would analyze the competitive landscape to understand key threats and opportunities. Gathering customer feedback will provide insights into areas for improvement in products or services. I would then identify potential growth vectors such as enhancing brand positioning or expanding channels to reach unserved customers."
+    },
+    {
+      "id": "growth-short-04",
+      "type": "short_answer",
+      "kind": "application",
+      "difficulty": 2,
+      "prompt": "What key factors should be evaluated when considering a merger to accelerate growth?",
+      "rubric": [
+        "Discusses strategic alignment",
+        "Considers cultural fit and integration challenges",
+        "Evaluates potential market synergies",
+        "Looks at financial implications and risks"
+      ],
+      "sampleAnswer": "When considering a merger for growth, key factors include ensuring strategic alignment between both companies to maximize synergies. Evaluating the cultural fit is crucial as integration challenges can derail potential benefits. It's also important to analyze market opportunities that the merger could create, along with a thorough assessment of the financial implications and associated risks."
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "id": "online-assessments",
+  "section": "firm",
+  "placeholder": false,
+  "tag": "Firm Format",
+  "title": "Online Assessments",
+  "subtitle": "Pre-interview screens (Solve, Casey, Bain assessments) test logic, data interpretation, and structured communication — prepare separately from live cases.",
+  "blocks": [
+    {
+      "type": "prose",
+      "title": "When to use",
+      "body": "Use this module early in your recruiting timeline — often before or between first-round interviews. McKinsey Solve (and legacy Problem Solving Test concepts), BCG's online steps including Casey in many processes, and Bain's situational judgment and quantitative screens filter for structured thinking under time pressure without a live interviewer.\n\nThese assessments are not substitutes for case practice, but failing them ends the process before your case skills matter. Block dedicated prep weeks before deadlines; do not cram the night before."
+    },
+    {
+      "type": "links",
+      "title": "Official resources",
+      "links": [
+        {
+          "label": "McKinsey Solve",
+          "url": "https://www.mckinsey.com/careers/interviewing/solve"
+        },
+        {
+          "label": "BCG careers & interview process",
+          "url": "https://www.bcg.com/careers/interview-process"
+        },
+        {
+          "label": "Bain careers & hiring process",
+          "url": "https://www.bain.com/careers/hiring-process/"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "title": "What to expect",
+      "items": [
+        "McKinsey Solve: game-based and/or problem-solving tasks — logic, prioritization, data interpretation, pattern recognition under time limits",
+        "BCG: office-specific path — may include Casey (chatbot case with typed structured answers) and other digital assessments; check BCG careers for your region",
+        "Bain: online assessments often include situational judgment, numerical reasoning, and personality-style inventories (e.g. SOVA depending on office)",
+        "Timed sections — pace matters; flag hard questions and return if allowed",
+        "Less coaching than live cases — instructions are fixed; read carefully",
+        "Results combined with resume and interviews — strong cases do not override a failed screen",
+        "Retake rules vary by firm and office — confirm policy on official sites"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "How to prepare",
+      "steps": [
+        "Read the official firm pages above for your office's current format (formats change)",
+        "Complete all available official practice materials for Solve first",
+        "Drill mental math, percent change, ratios, and chart reading daily for 2-3 weeks",
+        "Practice structured typing for BCG Casey-style prompts — MECE bullets, answer first",
+        "For Bain-style SJTs: think client impact, integrity, team collaboration — not \"nice\" answers",
+        "Simulate test conditions: quiet room, stable internet, full screen, timed blocks",
+        "Day before: sleep, light review only — no all-night cramming",
+        "After passing, shift primary prep to live cases in the app library"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "How to practice in app",
+      "items": [
+        "Theory → McKinsey / BCG / Bain Case Style — live cases after assessments, not instead of them",
+        "McKinsey library: Beautify, Diconsa, Electro-Light, Talbot Trucks — math and exhibit speed",
+        "BCG library: Foods Inc., GenCo — chart interpretation and structured conclusions",
+        "Bain library: Coffee Shop Co., FashionCo — numerical option comparison under time pressure",
+        "Practice → quantitative drills and market sizing modules for arithmetic fluency",
+        "Casey prep: practice typing concise frameworks in a timer (8-10 min per question)",
+        "Debrief wrong answers by category: logic, math, reading comprehension, prioritization"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Common mistakes",
+      "items": [
+        "Only prepping live cases and ignoring Solve/Casey/Bain screens until 48 hours before",
+        "Assuming last year's format without checking official careers pages",
+        "Unstructured chat answers in Casey — walls of text without bullets or recommendation",
+        "Spending too long on one puzzle — poor time allocation across sections",
+        "Guessing randomly on SJTs instead of consistent client-impact logic",
+        "Technical issues on test day — no backup device or unstable Wi-Fi",
+        "Fatigue from back-to-back tests — schedule rest between firm deadlines",
+        "Treating practice games as entertainment instead of analyzing mistakes",
+        "Ignoring instructions (units, rounding rules, number of responses allowed)"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Interviewer probes",
+      "items": [
+        "Live interviews may ask: How did you find Solve / Casey / the Bain assessment?",
+        "Some offices use assessment results to tailor case difficulty — stay consistent",
+        "If you failed once, know retake policy before asking recruiters",
+        "Be ready to explain how you prep under time pressure (shows discipline)",
+        "Connect assessment skills to live cases: \"Solve trained my prioritization — I used that in the breakeven\"",
+        "Written Casey answers preview written-case skill — interviewers may probe clarity",
+        "Ethical SJTs sometimes have \"best bad\" options — defend with client and team logic",
+        "Do not share proprietary test content with peers — firms treat items as confidential"
+      ]
+    },
+    {
+      "type": "prose",
+      "title": "Pro tip",
+      "body": "Treat online assessments like a sport with repeatable warmup: official practice, timed reps, error log. The live case interview rewards the same underlying skills — clarity, prioritization, and calm under a clock — but assessments punish careless reading. Read every instruction twice."
+    },
+    {
+      "type": "list",
+      "title": "Practice prompts",
+      "items": [
+        "Complete one full official McKinsey Solve practice session and log top three error types",
+        "Casey-style: typed 200-word answer with recommendation first and three MECE supports",
+        "20-minute chart sprint: five exhibits, one \"so what\" sentence each",
+        "SJT drill: 10 scenarios — pick best action and one-sentence rationale",
+        "After passing screens, run one McKinsey + one BCG + one Bain case in the app same week"
+      ]
+    }
+  ]
+}

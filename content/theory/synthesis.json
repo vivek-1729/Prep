@@ -1,0 +1,113 @@
+{
+  "id": "synthesis",
+  "section": "meta",
+  "placeholder": false,
+  "tag": "Case Meta-Skill",
+  "title": "Synthesis & Close",
+  "subtitle": "The close is a consultant deliverable — answer the question first, support with evidence, name risks, and specify next steps.",
+  "blocks": [
+    {
+      "type": "prose",
+      "title": "When to use",
+      "body": "Use structured synthesis at the end of every case and whenever the interviewer asks for a recommendation, summary, or \"what would you tell the CEO?\" Synthesis is also valuable mid-case every 10-15 minutes to prevent drift.\n\nThis skill matters most when: time is running out, you have analyzed multiple branches, the case had curveballs, or you are in a written case where the memo must stand alone.\n\nA common failure mode is recapping everything you did without answering the question. Interviewers want a decision, not a tour of your notes."
+    },
+    {
+      "type": "steps",
+      "title": "Core approach",
+      "steps": [
+        "Answer first: one clear recommendation tied to the stated objective",
+        "Three pillars: 2-3 supporting reasons grounded in your analysis (not new brainstorming)",
+        "Quantify where possible: impact, timing, or order of magnitude",
+        "Risks and mitigations: what could go wrong and how to monitor",
+        "Next steps: what data, pilots, or analyses would increase confidence",
+        "Optional: brief alternatives considered and why rejected"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "How to run it in a live case",
+      "steps": [
+        "Signal you are closing: \"I'd like to summarize my recommendation\"",
+        "Lead with the answer in one sentence — no preamble",
+        "Give pillar 1 with the strongest quantitative or exhibit-backed proof",
+        "Give pillars 2 and 3 — distinct reasons, not three versions of the same point",
+        "State the main risk and mitigation (one each is enough under time pressure)",
+        "Offer 2-3 concrete next steps the client should take in the next 90 days",
+        "Pause for questions and pushback — defend with logic, concede when fair",
+        "If time is short, use pyramid depth 2 instead of 3 pillars — never skip the answer-first line"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "What good sounds like",
+      "items": [
+        "I recommend we proceed with the virtual advisor program, because the economics turn profitable in under three years and customer research supports the shift",
+        "First, the NPV of the investment is positive under base-case assumptions; second, competitive AI data shows a clear upside; third, operational costs are manageable relative to revenue",
+        "The main risk is consultant adoption — we'd mitigate with phased training and retention incentives",
+        "Next steps: pilot in two regions, measure conversion and margin by channel, and revisit pricing after six months",
+        "We considered staying in-store only, but that fails the CEO's digital mandate and worsens margin trajectory",
+        "In summary: the decline is mix-driven, not volume — fix channel economics before broad cost cuts"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Common mistakes",
+      "items": [
+        "Recapping the case chronologically instead of recommending",
+        "Hedging with \"it depends\" without a default recommendation",
+        "Introducing new analysis in the close that was not tested earlier",
+        "Three pillars that are really one point repeated",
+        "Ignoring the client's stated objective or success metric",
+        "No risks — sounds unrealistic to senior interviewers",
+        "Vague next steps (\"do more research\") instead of actionable items",
+        "Forgetting to tie back to the opening hypothesis — whether confirmed or revised",
+        "Running over time and getting cut off before the actual recommendation",
+        "Collapsing under pushback without separating judgment from facts"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Interviewer probes",
+      "items": [
+        "Summarize for the CEO in 60 seconds",
+        "What is the one thing you would do tomorrow?",
+        "Why not the alternative you rejected?",
+        "What data would make you change your mind?",
+        "How would you implement this in an organization resistant to change?",
+        "What is the biggest risk to your recommendation?",
+        "If the client only had half the budget, what would you cut?",
+        "Quantify the impact of your recommendation",
+        "What did you not have time to analyze?",
+        "The partner disagrees — respond without abandoning structure"
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "Firm differences",
+      "left": "McKinsey: ultra-tight synthesis — often 60-90 seconds after a deep quantitative branch. Answer first, one number, one risk. Less storytelling.",
+      "right": "BCG/Bain: slightly more room for implementation and nuance; still pyramid style. Written cases require the same answer-first discipline in prose with exhibit citations."
+    },
+    {
+      "type": "prose",
+      "title": "Pro tip",
+      "body": "Write your recommendation sentence before you speak. If you cannot state it in 15 words, you are not ready to close. The best candidates sound like they are presenting to a client steering committee — decisive, evidence-backed, and aware of what could go wrong."
+    },
+    {
+      "type": "list",
+      "title": "Practice prompts",
+      "items": [
+        "Close the Beautify case: virtual advisors yes or no, with economics and customer insight",
+        "60-second CEO summary for Diconsa financial services at rural stores",
+        "FashionCo: recommend between loyalty program and new stores with risks",
+        "Electro-Light: pricing or portfolio recommendation after margin analysis",
+        "You have 45 seconds left — deliver a complete pyramid close"
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "How this connects to other frameworks",
+      "left": "Synthesis translates framework work into a decision: profitability closes on levers with P&L impact, market entry on go/no-go and mode, pricing on price level and volume tradeoff, M&A on proceed/pass and integration priorities.",
+      "right": "Built on Case Opening (answer the question you framed) and Communicating While Thinking (pyramid delivery). Practice closes in Full Case Prep after McKinsey, BCG, and Bain library cases."
+    }
+  ]
+}

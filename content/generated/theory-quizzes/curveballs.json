@@ -1,0 +1,155 @@
+{
+  "moduleId": "curveballs",
+  "moduleTitle": "Handling Curveballs",
+  "generationBatch": "curveballs-7c12acae30",
+  "theoryContentHash": "2fa26bc1",
+  "generatedAt": "2026-05-23T10:18:22.503Z",
+  "questions": [
+    {
+      "id": "curveballs-mcq-01",
+      "type": "mcq",
+      "kind": "recall",
+      "difficulty": 1,
+      "prompt": "What is a curveball as defined in the handling curveballs module?",
+      "options": [
+        "A fundamental mistake in logic",
+        "Any new data or changes that could invalidate your plan",
+        "A method for error correction",
+        "A follow-up question from the interviewer"
+      ],
+      "correctIndex": 1,
+      "explanation": "A curveball is defined as any new data or change that invalidates your plan, such as contradictory information or a shift in objectives."
+    },
+    {
+      "id": "curveballs-mcq-02",
+      "type": "mcq",
+      "kind": "recall",
+      "difficulty": 1,
+      "prompt": "Which of the following is NOT a common mistake when handling curveballs?",
+      "options": [
+        "Ignoring contradictory data",
+        "Adapting recommendations to the new context",
+        "Over-apologizing after a math mistake",
+        "Adding random ideas without structure"
+      ],
+      "correctIndex": 1,
+      "explanation": "Adapting recommendations to new contexts is not a mistake; rather, it is a crucial part of addressing curveballs effectively."
+    },
+    {
+      "id": "curveballs-mcq-03",
+      "type": "mcq",
+      "kind": "recall",
+      "difficulty": 2,
+      "prompt": "In the core approach, what is the first step when a curveball arises?",
+      "options": [
+        "Re-test the analysis",
+        "Acknowledge the change",
+        "Reframe the hypothesis",
+        "Synthesize the new recommendation"
+      ],
+      "correctIndex": 1,
+      "explanation": "The first step is to acknowledge the change, such as naming new data, goals, or mistakes that affect the current analysis."
+    },
+    {
+      "id": "curveballs-mcq-04",
+      "type": "mcq",
+      "kind": "application",
+      "difficulty": 2,
+      "prompt": "If an interviewer states that the CEO now cares about employee morale instead of cost, what should your first action be?",
+      "options": [
+        "Defend your previous analysis",
+        "Synthesize a new recommendation",
+        "Reframe your hypothesis based on the new objective",
+        "Consult with your team"
+      ],
+      "correctIndex": 2,
+      "explanation": "You should reframe your hypothesis to reflect the new priority, which is now employee morale instead of cost."
+    },
+    {
+      "id": "curveballs-mcq-05",
+      "type": "mcq",
+      "kind": "application",
+      "difficulty": 3,
+      "prompt": "In a market entry case where new regulation blocks foreign ownership, what would be an appropriate action?",
+      "options": [
+        "Ignore the regulation and proceed with the original plan",
+        "Revise your structure to account for the regulatory block",
+        "Concede that the entry is impossible",
+        "Reapply the previous analysis without changes"
+      ],
+      "correctIndex": 1,
+      "explanation": "You must revise your structure to reflect the regulatory changes that impact the market entry strategy."
+    },
+    {
+      "id": "curveballs-mcq-06",
+      "type": "mcq",
+      "kind": "application",
+      "difficulty": 2,
+      "prompt": "After learning that the elasticity of demand is -3 just after recommending a price increase, what should you do?",
+      "options": [
+        "Stick with your recommendation as is",
+        "Revisit the recommendation and adjust it",
+        "Ignore the new data since you’ve already presented",
+        "Argue that the new data is flawed"
+      ],
+      "correctIndex": 1,
+      "explanation": "You should revisit and adjust your recommendation based on the new elasticity data, as it has significant implications for your pricing strategy."
+    },
+    {
+      "id": "curveballs-short-01",
+      "type": "short_answer",
+      "kind": "application",
+      "difficulty": 3,
+      "prompt": "Describe how you would respond if you identified a math error in your analysis during a case.",
+      "rubric": [
+        "Demonstrates understanding of error acknowledgment",
+        "Explains the correction process clearly",
+        "Maintains a professional and calm demeanor",
+        "Outlines how to adjust subsequent conclusions based on the correction"
+      ],
+      "sampleAnswer": "If I realize I made a math error, I would first pause to acknowledge the issue clearly and calmly. I would then identify the specific step where the error occurred and recalculate it accurately. After correcting the error, I would explain how it impacts my analysis and adjust my final recommendation accordingly."
+    },
+    {
+      "id": "curveballs-short-02",
+      "type": "short_answer",
+      "kind": "application",
+      "difficulty": 3,
+      "prompt": "How would you approach a scenario where pushback on your recommendation is fair and valid?",
+      "rubric": [
+        "Recognizes the validity of the pushback",
+        "Explains the importance of separating facts from judgment",
+        "Describes how to concede or defend logically",
+        "Maintains a positive and professional attitude"
+      ],
+      "sampleAnswer": "In the face of valid pushback, I would first acknowledge the interviewer’s concern as legitimate. I would separate the facts underpinning my recommendation from the judgment involved. If necessary, I would concede certain points while defending my analysis with logic and data, aiming to foster a collaborative discussion rather than becoming defensive."
+    },
+    {
+      "id": "curveballs-short-03",
+      "type": "short_answer",
+      "kind": "application",
+      "difficulty": 2,
+      "prompt": "If an exhibit you requested turns out to present contradictory data, what would you do?",
+      "rubric": [
+        "Indicates the ability to recognize contradictions",
+        "Describes the importance of pivoting effectively",
+        "Shows willingness to reconstruct analysis logically",
+        "Demonstrates clear communication of adjustments"
+      ],
+      "sampleAnswer": "Upon discovering contradictory data in an exhibit, I would recognize the contradiction and pause my analysis. I would then take a moment to pivot effectively by adjusting my hypothesis to align with the new information. It’s essential to communicate these changes clearly to the interviewer, outlining how the new data impacts my overall recommendations."
+    },
+    {
+      "id": "curveballs-short-04",
+      "type": "short_answer",
+      "kind": "application",
+      "difficulty": 1,
+      "prompt": "Explain why it is important to stay MECE after a pivot in your analysis.",
+      "rubric": [
+        "Defines MECE and its significance",
+        "Demonstrates the impact of lack of structure",
+        "Connects MECE principles to clarity in communication",
+        "Illustrates with examples or scenarios"
+      ],
+      "sampleAnswer": "Staying MECE, which stands for Mutually Exclusive, Collectively Exhaustive, is critical after a pivot to maintain clarity and avoid redundancy in my analysis. A lack of structure can lead to confusion, making it difficult for both myself and the interviewer to follow the logic of my recommendations. By adhering to MECE principles, I ensure that my analysis remains clear, organized, and easy to follow, which is essential for effective communication."
+    }
+  ]
+}

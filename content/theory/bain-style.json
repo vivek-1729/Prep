@@ -1,0 +1,102 @@
+{
+  "id": "bain-style",
+  "section": "firm",
+  "placeholder": false,
+  "tag": "Firm Format",
+  "title": "Bain Case Style",
+  "subtitle": "Candidate-led and conversational — practical scenarios, clear structure, and first-principles math that feels like solving a real client problem with a sharp colleague.",
+  "blocks": [
+    {
+      "type": "prose",
+      "title": "When to use",
+      "body": "Use this module when preparing for Bain live case interviews and Bain's online assessment steps (e.g. SOVA or office-specific screens). Bain cases are typically candidate-led with approachable business situations — coffee shops, fashion retail, consumer brands — and interviewers who nudge when you drift off structure.\n\nThe app's Bain library — Coffee Shop Co. and FashionCo. — matches the firm's practical tone, option-based decisions, and emphasis on clear recommendations with sensible math."
+    },
+    {
+      "type": "list",
+      "title": "What to expect",
+      "items": [
+        "Candidate-led: you own structure, pacing, and data requests",
+        "Conversational interviewers — firm culture often described as collegial",
+        "Realistic, relatable case setups (retail, food service, consumer)",
+        "First-principles quantitative questions (options compared, simple formulas)",
+        "Option evaluation: compare A vs B with pros, cons, and quantitative support",
+        "Pushback on recommendations — test judgment, not memorized frameworks",
+        "Possible written components or online assessments before final rounds (varies by office)",
+        "Strong fit with PEI and \"why Bain\" — results-oriented, team-oriented stories"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "How to prepare",
+      "steps": [
+        "Practice candidate-led cases end-to-end with explicit time checks every 10 minutes",
+        "Run Coffee Shop Co. and FashionCo. in Guided then Free modes",
+        "Drill option comparison: build a quick table of impact, feasibility, risk",
+        "Prepare mental math for revenue, margin, and customer economics — Bain math is often approachable but must be clean",
+        "Complete Bain careers assessment prep (see Online Assessments) for your office",
+        "Craft PEI stories emphasizing teamwork, results, and measurable outcomes",
+        "Review meta-skills: signposting, hypothesis updates, decisive synthesis"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "How to practice in app",
+      "items": [
+        "Full Case Prep → Case Library → Bain → Coffee Shop Co. (unit economics, growth, operational levers)",
+        "FashionCo. (five-year revenue decline — diagnose causes, compare strategic options, CEO recommendation)",
+        "Simulation: candidate-led format; practice asking for customer, competitor, and financial data",
+        "Guided mode for FashionCo option tradeoffs; Free mode for full 40-45 minute runs",
+        "After FashionCo, debrief whether you addressed root causes vs only short-term revenue levers",
+        "Pair with Theory → Handling Curveballs when interviewer shifts CEO priorities",
+        "Use Communicating While Thinking — Bain rewards clear, friendly narration"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Common mistakes",
+      "items": [
+        "Over-formal tone — Bain interviews can feel conversational; stay natural but structured",
+        "Listing ideas without prioritization or recommendation",
+        "Choosing an option without quantifying tradeoffs between A and B",
+        "Ignoring root cause (e.g. digital and assortment) and jumping to a promotional fix",
+        "Not driving the case — waiting for interviewer questions in a candidate-led format",
+        "Weak close — no clear \"what the CEO should do this week\"",
+        "Skipping official Bain assessment practice",
+        "Memorizing frameworks instead of adapting to retail/consumer context",
+        "Failing to connect math results to the business decision"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Interviewer probes",
+      "items": [
+        "Which option would you choose and why?",
+        "Quantify the difference between Option A and Option B",
+        "What's the root cause vs the symptom?",
+        "What data would you want from the client team?",
+        "How would competitors respond?",
+        "What are the risks of your recommendation?",
+        "Tell me something not on your resume (PEI)",
+        "Why Bain vs other firms?",
+        "If the CEO only funds one initiative, which one?",
+        "Summarize for the management meeting at end of week (FashionCo framing)"
+      ]
+    },
+    {
+      "type": "prose",
+      "title": "Pro tip",
+      "body": "Bain cases often feel like a conversation with a smart operator. Bring energy and curiosity — \"I'd love to understand how customers behave in-store vs online\" beats a silent framework sketch. Coffee Shop is perfect for tightening unit economics; FashionCo for full-loop diagnosis and option-heavy closes."
+    },
+    {
+      "type": "list",
+      "title": "Practice prompts",
+      "items": [
+        "Coffee Shop Co.: identify the biggest profit lever in 30 minutes",
+        "FashionCo.: diagnose five-year decline and recommend between loyalty program vs new stores",
+        "Compare two growth options with a 2x2 (impact vs feasibility) and a number on each",
+        "60-second CEO close after a Bain-style case",
+        "Bain assessment-style: timed logical reasoning + situational judgment block"
+      ]
+    }
+  ]
+}

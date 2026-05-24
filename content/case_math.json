@@ -1,0 +1,10 @@
+[
+  {
+    "id": "cm-1",
+    "type": "break-even",
+    "prompt": "A subscription software company has fixed costs of $2.4M per year and variable cost of $8 per subscriber. Annual price is $120 per subscriber. How many subscribers to break even?",
+    "given_data": "Fixed $2.4M; variable $8/subscriber/year; price $120/subscriber/year.",
+    "correct_answer": "21818",
+    "worked_solution": "Contribution = 120 - 8 = $112. Break-even = 2,400,000 / 112 ≈ 21,429 subscribers."
+  }
+]

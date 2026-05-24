@@ -1,0 +1,107 @@
+{
+  "id": "interviewer-led",
+  "section": "meta",
+  "placeholder": false,
+  "tag": "Case Meta-Skill",
+  "title": "Interviewer vs Candidate-Led",
+  "subtitle": "Who drives the case changes pacing, communication, and prep — McKinsey interviewer-led versus BCG/Bain candidate-led are different exams wearing the same suit.",
+  "blocks": [
+    {
+      "type": "prose",
+      "title": "When to use",
+      "body": "Use this lens when choosing how to practice, which cases to run in the app, and how to behave in the room. Format is not a minor detail — it changes how much structure you show upfront, how long you speak, when you ask for data, and how you are scored.\n\nInterviewer-led (classically McKinsey): the interviewer steers question by question; you deliver crisp answers and synthesis on demand.\n\nCandidate-led (classically BCG and Bain): you own the roadmap; the interviewer supplies data when asked and nudges when you drift.\n\nMany candidates prepare only for candidate-led and struggle in McKinsey rounds, or over-talk in Bain rounds. Calibrate explicitly."
+    },
+    {
+      "type": "compare",
+      "title": "Core approach",
+      "left": "Interviewer-led: listen to each question, answer directly, then stop. Keep a mental map of the full problem but do not lecture. Excel at math, exhibit reading, and 60-second synthesis. Structure is often implicit in how you answer each prompt.",
+      "right": "Candidate-led: present MECE structure early, hypothesis, and plan. Ask for exhibits proactively. Signpost branches, synthesize mid-case, and manage time across buckets. Interviewer interrupts when you ramble or miss MECE."
+    },
+    {
+      "type": "steps",
+      "title": "How to run it in a live case",
+      "steps": [
+        "Before the interview: confirm firm format with recruiter or peers; prep the right case library",
+        "Interviewer-led: brief recap + short clarifiers; answer Q1 tightly; wait for Q2 — do not preempt the full tree",
+        "Candidate-led: full opening with framework, hypothesis, and first branch; request data explicitly",
+        "Interviewer-led: when given an exhibit, state what you look for, interpret, answer the question asked only",
+        "Candidate-led: when given an exhibit, tie back to your structure and say what you learn and where you go next",
+        "Both: narrate math; both: update hypothesis when data shifts",
+        "Interviewer-led close: often abrupt — be ready with answer-first synthesis in under 90 seconds",
+        "Candidate-led close: reserve 3-5 minutes; announce you are synthesizing"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "What good sounds like",
+      "items": [
+        "Interviewer-led: \"The breakeven is roughly 2.5 years — primarily driven by incremental revenue exceeding the upfront IT and training investment\"",
+        "Interviewer-led: \"Yes — I'd like to take 30 seconds to structure before calculating\" (when appropriate)",
+        "Candidate-led: \"I'll break this into market, customer, economics, and implementation — may I see channel profitability data?\"",
+        "Candidate-led: \"That exhibit supports my mix-shift hypothesis — next I'll test variable costs in fulfillment\"",
+        "Both: \"Let me play back the question to ensure I'm answering what you need\"",
+        "Format-aware: \"Since we're short on time, I'll give the recommendation first, then one supporting point\""
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Common mistakes",
+      "items": [
+        "Running a 10-minute monologue in McKinsey-style interviewer-led cases",
+        "Waiting passively for questions in Bain/BCG cases without driving structure",
+        "Asking for all data upfront in interviewer-led (you earn exhibits question by question)",
+        "Never asking for exhibits in candidate-led (you look unprepared)",
+        "Using the same opening length for all firms",
+        "Ignoring the interviewer's attempt to redirect you",
+        "Failing to practice both formats and being surprised on interview day",
+        "Assuming written cases replace live candidate-led skills — they complement, not substitute",
+        "Over-checkpointing with partners who want speed",
+        "Treating AI simulation as only candidate-led — set format in Case Prep to match target firm"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Interviewer probes",
+      "items": [
+        "Why did you go down this branch first?",
+        "I will steer — follow my questions (implicit in McKinsey style)",
+        "What else would you want to analyze if you had more time?",
+        "Ask me for any data you need (explicit in candidate-led)",
+        "Your structure missed X — how would you add it?",
+        "Stop and summarize what you've learned so far",
+        "Answer only this question — not the whole case",
+        "How would your approach differ at McKinsey vs Bain?",
+        "Drive the case for the next five minutes without my prompts",
+        "We're switching to a new objective — adapt your plan"
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "Firm differences",
+      "left": "McKinsey: archetypal interviewer-led live cases; Solve and PEI are separate gates. Practice Beautify, Diconsa, Electro-Light, Talbot Trucks in interviewer-led simulation.",
+      "right": "BCG: candidate-led live + possible Casey chatbot + written cases in some offices. Bain: candidate-led, conversational tone + SOVA-style screens. Practice BCG Foods Inc. and GenCo; Bain Coffee Shop and FashionCo."
+    },
+    {
+      "type": "prose",
+      "title": "Pro tip",
+      "body": "Prep two playlists in the app: McKinsey cases on interviewer-led format, BCG/Bain on candidate-led. The content is similar; the performance is not. When in doubt in a live room, mirror the interviewer's energy — if they ask short questions, give short answers."
+    },
+    {
+      "type": "list",
+      "title": "Practice prompts",
+      "items": [
+        "Run Beautify in interviewer-led mode — 45 minutes, no self-driven detours",
+        "Run Foods Inc. candidate-led — you must request exhibit data at the right time",
+        "Same profitability prompt — open once McKinsey-style (60 sec) and once Bain-style (3 min)",
+        "Mid-case switch: interviewer takes control for one branch, then hands back",
+        "Debrief: which format felt harder and what communication change fixes it?"
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "How this connects to other frameworks",
+      "left": "Format does not replace frameworks — it changes delivery. Profitability, market sizing, and market entry still apply; interviewer-led compresses breadth, candidate-led rewards proactive segmentation.",
+      "right": "Read firm modules: McKinsey Case Style, BCG Case Style, Bain Case Style, Written Cases, Online Assessments. Meta-skills: Case Opening, Communicating While Thinking, Synthesis & Close."
+    }
+  ]
+}

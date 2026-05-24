@@ -1,0 +1,194 @@
+{
+  "id": "market-entry",
+  "section": "core",
+  "placeholder": false,
+  "tag": "Core Framework",
+  "title": "Market Entry Framework",
+  "subtitle": "Evaluate whether, where, and how to enter a new market by balancing attractiveness, competitive position, capability, and economics.",
+  "blocks": [
+    {
+      "type": "prose",
+      "title": "When to use",
+      "body": "Use the market entry framework when the client asks whether to enter a new geography, customer segment, product category, or channel. Typical triggers include international expansion, adjacency moves, responding to a competitor's launch, or evaluating greenfield versus partnership options.\n\nThis framework is especially useful when the decision requires comparing multiple markets or entry modes under uncertainty. It applies to consumer, B2B, industrial, digital, and regulated industries where barriers, economics, and capability gaps differ materially.\n\nDo not collapse market entry into market sizing alone. Size informs attractiveness, but entry decisions hinge on competitive intensity, right to win, operating model, investment requirements, and risk. Avoid recommending entry without articulating how the client will win and earn acceptable returns."
+    },
+    {
+      "type": "tree",
+      "title": "Core structure",
+      "nodes": [
+        {
+          "label": "Entry Decision",
+          "sub": "Go / no-go / when / where; tie to corporate strategy and opportunity cost of capital",
+          "accent": "gold"
+        },
+        {
+          "label": "Market Attractiveness",
+          "sub": "Size, growth, margins, regulation, customer needs, and macro stability",
+          "accent": "accent"
+        },
+        {
+          "label": "Competitive Landscape",
+          "sub": "Incumbent strength, fragmentation, switching costs, and likely competitive reaction",
+          "accent": "accent"
+        },
+        {
+          "label": "Right to Win",
+          "sub": "Differentiation, brand, distribution, cost position, IP, and local partnerships",
+          "accent": "accent"
+        },
+        {
+          "label": "Entry Mode",
+          "sub": "Organic build, acquisition, JV, licensing, franchise, or digital-only launch",
+          "accent": "accent"
+        },
+        {
+          "label": "Economics & Risk",
+          "sub": "Investment, payback, breakeven, operational complexity, regulatory and execution risk",
+          "accent": "accent"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Key drivers deep dive",
+      "items": [
+        "Strategic fit: adjacency to core business, portfolio logic, and whether entry reinforces the corporate thesis",
+        "Market size and growth: revenue potential, CAGR, and whether growth comes from penetration or category expansion",
+        "Profit pool: industry margins, pricing power, and value chain capture by incumbents versus suppliers",
+        "Customer needs: unmet demand, willingness to switch, localization requirements, and purchase barriers",
+        "Competitive structure: concentration, share stability, price wars, and proprietary assets held by leaders",
+        "Barriers to entry: capital intensity, regulation, licenses, network effects, scale economies, and brand loyalty",
+        "Capability gaps: local talent, supply chain, go-to-market, technology, and compliance infrastructure",
+        "Entry mode tradeoffs: speed versus control, cost versus risk, and reversibility if the bet fails",
+        "Economics: upfront investment, time to breakeven, required share for target returns, and currency or tax effects",
+        "Exit and downside: stranded assets, reputational risk, and opportunity cost versus core market investments"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "How to run it in a live case",
+      "steps": [
+        "Clarify what market means: geography, segment, product line, or channel — and the client's strategic objective",
+        "State an initial hypothesis on attractiveness versus capability as the binding constraint",
+        "Size the opportunity directionally to determine if the market is worth detailed strategic analysis",
+        "Assess industry structure: growth, margins, regulation, and where profit pools sit in the value chain",
+        "Map competitors and likely reactions; identify white space versus head-to-head battlegrounds",
+        "Evaluate right to win: transferable assets, required local adaptations, and partnership needs",
+        "Compare entry modes on speed, cost, control, and risk; recommend a primary and backup path",
+        "Build a simple economic case: investment, timeline, share scenarios, and breakeven",
+        "Synthesize risks and mitigations: regulatory, operational, competitive, and organizational",
+        "Recommend go/no-go with sequencing: pilot market, phasing, and success metrics"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Clarifying questions",
+      "items": [
+        "Which market are we considering and what does success look like?",
+        "Is this offensive growth or defensive response to a competitor?",
+        "What is the client's current footprint and transferable capabilities?",
+        "How attractive is the market in size, growth, and profitability?",
+        "Who are the leading incumbents and how concentrated is share?",
+        "What barriers exist: regulation, capital, brand, or distribution?",
+        "What entry modes are on the table: organic, M&A, JV, franchise?",
+        "What investment level and payback timeline are acceptable?",
+        "Are there partnership or local-operator options?",
+        "What is the opportunity cost versus investing in the core business?"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Quant / math hooks",
+      "items": [
+        "Market sizing for TAM/SAM and realistic obtainable share (SOM)",
+        "Breakeven: Fixed entry costs ÷ Contribution margin per unit or customer",
+        "NPV or simple payback: cumulative cash flows versus upfront investment",
+        "Share needed for target revenue: Target revenue ÷ Market size",
+        "Customer acquisition cost versus lifetime value in new geographies",
+        "Capex and opex build for stores, plants, or digital infrastructure",
+        "Synergy or dis-synergy from shared overhead and supply chain",
+        "Scenario analysis: base, upside, and downside share and margin cases",
+        "Currency and tariff impact on landed cost and pricing",
+        "Pilot economics: cost of test market versus learning value"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Mini walkthrough",
+      "steps": [
+        "A U.S. quick-service restaurant chain is evaluating entry into Germany.",
+        "I would first confirm strategic intent: growth, diversification, or following a competitor.",
+        "On attractiveness, I would size German QSR demand, growth, and margin benchmarks versus the U.S. core market.",
+        "On competition, I would map local incumbents, real estate costs, and labor regulation as profit drivers.",
+        "My initial recommendation is a phased JV or franchise model to access local operations while limiting capex risk, with a pilot in two cities before national rollout."
+      ]
+    },
+    {
+      "type": "list",
+      "title": "What good sounds like",
+      "items": [
+        "I want to separate market attractiveness from whether this client can actually win",
+        "My hypothesis is that regulation and labor costs, not demand, are the binding constraint",
+        "The market is large enough, but incumbents own the prime distribution — we need a differentiated wedge",
+        "Organic build is too slow; an acquisition or JV gets us local capability faster",
+        "I would pilot in one city to test unit economics before committing national capex",
+        "The key tradeoff is speed to scale versus control of brand and operations",
+        "Even if we enter, breakeven likely requires mid-single-digit share within five years",
+        "So what: enter via partnership, not wholly owned stores, unless pilot margins exceed threshold X"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Common mistakes",
+      "items": [
+        "Sizing the market without assessing competitive intensity or right to win",
+        "Assuming home-market advantages transfer without localization analysis",
+        "Ignoring regulatory, tax, or compliance barriers until the end",
+        "Recommending entry mode without comparing speed, cost, and control",
+        "Underestimating incumbent reaction and price wars in concentrated markets",
+        "Skipping economics: investment, breakeven, and required share",
+        "Treating all geographies as equal instead of prioritizing a short list",
+        "Overlooking organizational and talent constraints",
+        "Binary go/no-go without phasing, pilots, or exit criteria",
+        "Failing to link recommendation to the client's stated strategic objective"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Interviewer probes",
+      "items": [
+        "Which market would you enter first and why?",
+        "What if the largest competitor drops prices 20% on entry?",
+        "Build versus buy versus partner — defend your choice",
+        "How long until breakeven and what share do you need?",
+        "What capabilities must be local versus centralized?",
+        "How would you structure a pilot?",
+        "What if regulation blocks your preferred operating model?",
+        "How does this compare to investing in the core market?",
+        "What are the top three execution risks?",
+        "When would you recommend not entering?"
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "How this connects to other frameworks",
+      "left": "Market entry consumes market sizing for opportunity quantification and often flows into profitability for unit economics, operations for footprint build, and competitive response for incumbent reaction.",
+      "right": "M&A and JV structures overlap with the M&A framework. Pricing and four Ps inform positioning. Growth strategy handles post-entry scaling. Porter and 3Cs deepen industry and customer analysis."
+    },
+    {
+      "type": "prose",
+      "title": "Pro tip",
+      "body": "Strong candidates sequence the decision: attractive market, winnable position, feasible entry mode, acceptable economics. Interviewers listen for whether you distinguish a big market from a good market for this specific client. End with how you would enter, not just whether the market is large."
+    },
+    {
+      "type": "list",
+      "title": "Practice prompts",
+      "items": [
+        "A European bank wants to enter U.S. retail banking. Should it?",
+        "A streaming service is considering emerging markets. Prioritize countries.",
+        "A industrial equipment maker wants to sell direct in Asia instead of through distributors.",
+        "A fashion brand is debating marketplace versus owned e-commerce in a new country.",
+        "A pharma company seeks to launch an OTC product in Mexico. Structure the entry decision."
+      ]
+    }
+  ]
+}

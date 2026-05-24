@@ -1,0 +1,194 @@
+{
+  "id": "ma",
+  "section": "core",
+  "placeholder": false,
+  "tag": "Core Framework",
+  "title": "M&A / Due Diligence",
+  "subtitle": "Evaluate acquisitions from strategic logic through valuation, synergies, integration risk, and whether the deal creates shareholder value.",
+  "blocks": [
+    {
+      "type": "prose",
+      "title": "When to use",
+      "body": "Use the M&A framework when the client is considering buying, selling, merging with, or divesting a business. Typical triggers include inorganic growth, capability acquisition, consolidation plays, vertical integration, defensive moves, and private equity or corporate development diligence.\n\nThis framework is especially useful when the case requires weighing strategic rationale against price, synergy realism, and integration complexity. It applies across industries but must be tailored to regulated sectors, tech platforms with network effects, and asset-heavy businesses with distinct capex profiles.\n\nDo not stop at strategic buzzwords like scale or synergies. Quantify value creation, stress-test assumptions, and separate stand-alone target quality from deal-specific benefits. Avoid recommending a deal without articulating price discipline and integration priorities."
+    },
+    {
+      "type": "tree",
+      "title": "Core structure",
+      "nodes": [
+        {
+          "label": "Deal Thesis",
+          "sub": "Why this deal now; value creation story and alternatives to transacting",
+          "accent": "gold"
+        },
+        {
+          "label": "Strategic Rationale",
+          "sub": "Growth, capability, consolidation, vertical integration, geographic expansion, or defense",
+          "accent": "accent"
+        },
+        {
+          "label": "Target Quality",
+          "sub": "Market position, revenue durability, margins, management, and cultural fit",
+          "accent": "accent"
+        },
+        {
+          "label": "Synergies",
+          "sub": "Revenue uplift, cost takeout, capex avoidance; timing and capture rate",
+          "accent": "accent"
+        },
+        {
+          "label": "Valuation & Financing",
+          "sub": "Price, multiples, premium, leverage, dilution, and returns versus WACC",
+          "accent": "accent"
+        },
+        {
+          "label": "Integration & Risk",
+          "sub": "Day-one priorities, talent retention, systems, regulation, and downside scenarios",
+          "accent": "accent"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Key drivers deep dive",
+      "items": [
+        "Strategic fit: adjacency, portfolio role, and whether the deal accelerates the corporate strategy versus distracts",
+        "Buy versus build: time to market, capability gaps, and cost of organic development",
+        "Target market attractiveness: growth, fragmentation, and sustainability of the target's position",
+        "Revenue quality: recurring vs one-time, customer concentration, churn, pricing power, and pipeline",
+        "Cost structure and margin profile: scalability, fixed-cost overlap, and procurement leverage",
+        "Revenue synergies: cross-sell, geographic fill-in, bundling — often harder and slower than projected",
+        "Cost synergies: G&A elimination, procurement, manufacturing footprint, and IT consolidation",
+        "Valuation anchors: trading comps, precedent transactions, DCF, and synergy-adjusted value",
+        "Premium justification: what incremental value pays for the control premium and integration cost",
+        "Integration risks: culture, key talent, systems fragmentation, regulatory approval, and customer disruption"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "How to run it in a live case",
+      "steps": [
+        "Clarify deal context: buyer, target, motivation, timeline, and whether this is buy-side or sell-side",
+        "State hypothesis on whether the issue is strategy, price, synergies, or integration risk",
+        "Evaluate stand-alone target attractiveness before layering deal benefits",
+        "Articulate strategic rationale and compare to alternatives: organic, partnership, or no action",
+        "Size synergy buckets separately with explicit capture rates and timing",
+        "Assess valuation and whether the proposed price leaves headroom for value creation",
+        "Map integration priorities: revenue retention, cost programs, and regulatory milestones",
+        "Identify deal-breakers: antitrust, financing, cultural clash, or customer attrition",
+        "Synthesize recommendation: proceed, renegotiate, walk away, or structure differently (earn-out, JV)",
+        "Define success metrics and 100-day plan themes if the deal closes"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Clarifying questions",
+      "items": [
+        "Is the client the acquirer, target, or advisor — and what is the strategic objective?",
+        "Why buy now versus build organically or wait?",
+        "What is known about target revenue, growth, margins, and customer concentration?",
+        "What is the asking price and how was it set?",
+        "What synergy types are credible: revenue, cost, or capex?",
+        "How overlapping are functions, geographies, and product lines?",
+        "Are there regulatory or antitrust constraints?",
+        "How will the deal be financed: cash, debt, stock — and impact on balance sheet?",
+        "What integration capabilities does the client have from prior deals?",
+        "What happens if key customers or talent leave post-close?"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Quant / math hooks",
+      "items": [
+        "Enterprise value = Equity value + Net debt; EV/EBITDA and P/E multiples",
+        "Synergy NPV: annual run-rate synergies × capture % ÷ discount rate minus one-time costs",
+        "Accretion/dilution: combined EPS versus stand-alone buyer EPS",
+        "Premium % = (Offer price − Unaffected share price) ÷ Unaffected share price",
+        "Breakeven synergy: premium paid ÷ expected annual after-tax synergies",
+        "WACC versus IRR or ROIC on invested capital for value creation test",
+        "Customer concentration: top customer % of revenue",
+        "Pro forma leverage: Net debt ÷ EBITDA post-deal",
+        "Sensitivity on synergy timing: year-one 30% capture vs year-three 90%",
+        "Walk-away price: maximum EV where returns still exceed hurdle rate"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Mini walkthrough",
+      "steps": [
+        "A regional health insurer is acquiring a tech-enabled care navigation startup for $800M.",
+        "I would first validate strategic fit: does the target improve medical cost trend and member retention?",
+        "On target quality, I would examine revenue growth, margin path, and concentration in payer contracts.",
+        "On synergies, I would separate medical cost savings (harder to attribute) from admin cost overlap (more tangible).",
+        "I would recommend proceeding only if priced below a synergy-adjusted threshold and if integration prioritizes retaining engineering talent and payer integrations."
+      ]
+    },
+    {
+      "type": "list",
+      "title": "What good sounds like",
+      "items": [
+        "I want to assess the target stand-alone before crediting synergies",
+        "My hypothesis is that the strategic logic is sound but the price embeds unrealistic revenue synergies",
+        "Cost synergies in G&A look credible at 60% capture; revenue cross-sell is a year-three upside only",
+        "The premium implies $120M of annual synergies — that is aggressive versus overlap",
+        "Integration risk is talent retention, not IT — I would structure retention pools day one",
+        "Alternatives include a minority investment or partnership with lower control risk",
+        "On returns, pro forma ROIC exceeds WACC only in the upside case",
+        "So what: negotiate price down 10–15% or walk; do not rely on unmodeled revenue synergies"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Common mistakes",
+      "items": [
+        "Leading with synergies without evaluating target quality",
+        "Treating revenue synergies as certain and immediate",
+        "Ignoring integration cost and management distraction",
+        "Using comps without adjusting for growth, margin, and control premium",
+        "Skipping financing impact and balance sheet constraints",
+        "Underestimating culture and talent flight risk",
+        "No walk-away price or sensitivity on key assumptions",
+        "Conflating strategic narrative with economic value creation",
+        "Missing regulatory or antitrust blockers",
+        "Recommending deal close without a 100-day integration thesis"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Interviewer probes",
+      "items": [
+        "What is the maximum price you would pay and why?",
+        "Which synergies would you underwrite versus treat as upside?",
+        "How would you structure the deal to align incentives?",
+        "What if 20% of target customers churn post-close?",
+        "Build versus buy — when is organic better?",
+        "How do you prioritize integration in the first 100 days?",
+        "What antitrust issues could block the transaction?",
+        "How does dilution affect the recommendation for a stock deal?",
+        "What diligence red flags would make you walk away?",
+        "How would you value a pre-profit tech target differently?"
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "How this connects to other frameworks",
+      "left": "M&A is often the entry mode in market entry cases and a growth lever in portfolio strategy. Due diligence pulls profitability for target margins, competitive for share dynamics, and operations for synergy capture.",
+      "right": "After a deal, transition into operations and change management for integration. Market sizing validates revenue synergy upside. Pricing may reset combined portfolio. Competitive response covers rival bids or consolidation moves."
+    },
+    {
+      "type": "prose",
+      "title": "Pro tip",
+      "body": "Interviewers want price discipline, not cheerleading. Separate stand-alone value from synergies, haircut revenue synergies aggressively, and name integration risks early. The highest signal is whether you can say walk away when the math does not work even if the strategy sounds compelling."
+    },
+    {
+      "type": "list",
+      "title": "Practice prompts",
+      "items": [
+        "A consumer goods giant is buying a DTC skincare brand. Evaluate the deal.",
+        "Two airlines are merging. Assess rationale and regulatory risk.",
+        "A PE firm is bidding on a B2B software platform. What diligence matters most?",
+        "A tech company should sell a non-core division. Structure the sell-side logic.",
+        "A hospital chain acquires a physician group. Where are the synergies and risks?"
+      ]
+    }
+  ]
+}

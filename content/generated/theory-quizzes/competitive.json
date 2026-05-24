@@ -1,0 +1,155 @@
+{
+  "moduleId": "competitive",
+  "moduleTitle": "Competitive Response",
+  "generationBatch": "competitive-04b8a5b4fb",
+  "theoryContentHash": "8d7633e6",
+  "generatedAt": "2026-05-23T10:18:03.881Z",
+  "questions": [
+    {
+      "id": "competitive-mcq-01",
+      "type": "mcq",
+      "kind": "recall",
+      "difficulty": 1,
+      "prompt": "What is the primary purpose of the competitive response framework?",
+      "options": [
+        "To understand consumer behavior",
+        "To decide how to react when a rival moves",
+        "To improve operational efficiency",
+        "To develop new product features"
+      ],
+      "correctIndex": 1,
+      "explanation": "The competitive response framework is designed to help businesses decide how to react when competitors make moves in the market."
+    },
+    {
+      "id": "competitive-mcq-02",
+      "type": "mcq",
+      "kind": "recall",
+      "difficulty": 1,
+      "prompt": "Which of the following is NOT a typical trigger for using the competitive response framework?",
+      "options": [
+        "Price wars",
+        "Disruptive entrants",
+        "Promotion development",
+        "Share erosion"
+      ],
+      "correctIndex": 2,
+      "explanation": "Promotion development is not a typical trigger for utilizing the competitive response framework."
+    },
+    {
+      "id": "competitive-mcq-03",
+      "type": "mcq",
+      "kind": "recall",
+      "difficulty": 1,
+      "prompt": "Which component of the competitive response framework assesses customer segments most likely to switch?",
+      "options": [
+        "Threat Assessment",
+        "Competitor Intent",
+        "Client Position",
+        "Profit Impact"
+      ],
+      "correctIndex": 0,
+      "explanation": "The Threat Assessment component evaluates which customers or segments are exposed to competitive actions and likely to switch."
+    },
+    {
+      "id": "competitive-mcq-04",
+      "type": "mcq",
+      "kind": "application",
+      "difficulty": 2,
+      "prompt": "If a competitor reduces their prices significantly, which of the following response options might be most appropriate to retain customers?",
+      "options": [
+        "Ignore the price change",
+        "Differentiate through improved service",
+        "Reduce production costs",
+        "Acquisition of a competitor"
+      ],
+      "correctIndex": 1,
+      "explanation": "Differentiating through improved service can help retain customers who might be tempted by the competitor's reduced prices."
+    },
+    {
+      "id": "competitive-mcq-05",
+      "type": "mcq",
+      "kind": "application",
+      "difficulty": 2,
+      "prompt": "In a scenario where a major competitor is filling excess capacity by cutting prices, what is a critical factor to assess?",
+      "options": [
+        "Client's product uniqueness",
+        "Competitor's sustainability of the price cut",
+        "Loyalty of the sales team",
+        "Market entry barriers"
+      ],
+      "correctIndex": 1,
+      "explanation": "Assessing whether the competitor can sustain the price cut is crucial to determine the response strategy."
+    },
+    {
+      "id": "competitive-mcq-06",
+      "type": "mcq",
+      "kind": "application",
+      "difficulty": 2,
+      "prompt": "When assessing the risk of revenue loss due to a competitor's actions, which calculation would you perform?",
+      "options": [
+        "Volume increase needed for a new product",
+        "Revenue at risk: Exposed share × Market size × Price",
+        "New pricing matrix implementation",
+        "Customer satisfaction index analysis"
+      ],
+      "correctIndex": 1,
+      "explanation": "Calculating revenue at risk provides a quantitative measure of potential losses from competitive actions."
+    },
+    {
+      "id": "competitive-short-01",
+      "type": "short_answer",
+      "kind": "application",
+      "difficulty": 2,
+      "prompt": "Describe how you would assess a competitor's intent after a price cut in the market.",
+      "rubric": [
+        "Identifies the competitor's goals",
+        "Considers sustainability of the price cut",
+        "Assesses impact on market share",
+        "Evaluates potential customer responses"
+      ],
+      "sampleAnswer": "To assess the competitor's intent after a price cut, I would first analyze their market share and business goals to see if they aim for short-term gains or long-term positioning. Furthermore, I would examine whether they have the financial capacity to sustain these low prices and the potential effects on their customer base. This analysis will help in determining the appropriate response strategy."
+    },
+    {
+      "id": "competitive-short-02",
+      "type": "short_answer",
+      "kind": "application",
+      "difficulty": 2,
+      "prompt": "How would you determine which customer segments are most likely to switch in response to a competitor's price cut?",
+      "rubric": [
+        "Examines customer pricing sensitivity",
+        "Analyzes customer loyalty metrics",
+        "Identifies market trends affecting customer behavior",
+        "Considers contract and integration barriers"
+      ],
+      "sampleAnswer": "Determining which customer segments are likely to switch requires analyzing customer pricing sensitivity and loyalty metrics. I would track historical data on customer behavior regarding price changes, considering any existing contractual obligations or integration challenges that may act as barriers to switching. Understanding market trends can also provide insights into how customers perceive value, further informing my assessment."
+    },
+    {
+      "id": "competitive-short-03",
+      "type": "short_answer",
+      "kind": "application",
+      "difficulty": 2,
+      "prompt": "Explain how you would model the profit impact of responding to a competitor's pricing strategy.",
+      "rubric": [
+        "Identifies revenue and margin changes",
+        "Models various response scenarios",
+        "Assesses volume assumptions",
+        "Evaluates broader market implications"
+      ],
+      "sampleAnswer": "To model the profit impact of a response to a competitor's pricing strategy, I would first quantify potential revenue changes based on different response scenarios, such as matching the price or introducing a bundled offering. I would assess margin implications, taking into account fixed costs and volume assumptions for each option. Additionally, evaluating broader market implications, including potential competitor counter-moves, will provide a comprehensive view of the profit impact."
+    },
+    {
+      "id": "competitive-short-04",
+      "type": "short_answer",
+      "kind": "application",
+      "difficulty": 2,
+      "prompt": "What factors would you consider when recommending a response to a competitor's strategic move?",
+      "rubric": [
+        "Evaluates client positioning and strengths",
+        "Identifies different response options",
+        "Analyzes competitor's potential reactions",
+        "Considers market and legal constraints"
+      ],
+      "sampleAnswer": "When recommending a response to a competitor's strategic move, I would evaluate our client's positioning and strengths, such as brand loyalty and cost advantages. I would explore various response options, including price adjustments or differentiation strategies. It is equally important to analyze potential competitor reactions and how they might escalate the situation. Additionally, assessing any legal or market constraints ensures our response is not only strategic but also compliant."
+    }
+  ]
+}

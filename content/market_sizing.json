@@ -1,0 +1,8 @@
+[
+  {
+    "id": "ms-1",
+    "question": "Estimate the annual revenue of coffee shops in Manhattan.",
+    "approach": "Top-down from NYC population → coffee drinkers → visits per week → spend per visit, or bottom-up from number of shops × average revenue per shop.",
+    "key_anchoring_facts": "Manhattan ~1.6M residents; heavy tourist/workday population; ~3,000+ food service locations."
+  }
+]

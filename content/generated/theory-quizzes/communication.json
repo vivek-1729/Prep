@@ -1,0 +1,155 @@
+{
+  "moduleId": "communication",
+  "moduleTitle": "Communicating While Thinking",
+  "generationBatch": "communication-d0a5f6da91",
+  "theoryContentHash": "d9bb3929",
+  "generatedAt": "2026-05-23T10:17:34.198Z",
+  "questions": [
+    {
+      "id": "communication-mcq-01",
+      "type": "mcq",
+      "kind": "recall",
+      "difficulty": 1,
+      "prompt": "What is the main purpose of signposting during a consulting case interview?",
+      "options": [
+        "To state where you are in the case and what comes next",
+        "To present your final conclusion",
+        "To fill silence with noise",
+        "To define jargon for the interviewer"
+      ],
+      "correctIndex": 0,
+      "explanation": "Signposting helps frame the discussion by clearly stating your current focus and what you intend to explore next."
+    },
+    {
+      "id": "communication-mcq-02",
+      "type": "mcq",
+      "kind": "recall",
+      "difficulty": 1,
+      "prompt": "Which of the following is a common mistake in consulting interviews?",
+      "options": [
+        "Stating conclusions without explaining the reasoning chain",
+        "Using benchmarks during calculations",
+        "Employing check-ins with the interviewer",
+        "Providing a structured analysis"
+      ],
+      "correctIndex": 0,
+      "explanation": "Failing to explain the reasoning chain can lead to misunderstandings and a lack of clarity for the interviewer."
+    },
+    {
+      "id": "communication-mcq-03",
+      "type": "mcq",
+      "kind": "recall",
+      "difficulty": 1,
+      "prompt": "Which statement is accurate regarding how to run a live case?",
+      "options": [
+        "You should avoid verbalizing options when stuck",
+        "You should check your math silently",
+        "You should announce the first branch and its priority",
+        "You should always refer back to the case prompt"
+      ],
+      "correctIndex": 2,
+      "explanation": "Announcing the first branch and its priority helps set the stage for your analysis and demonstrates structured thinking."
+    },
+    {
+      "id": "communication-mcq-04",
+      "type": "mcq",
+      "kind": "application",
+      "difficulty": 2,
+      "prompt": "If you are mid-calculation and unsure about your inputs, what should you do?",
+      "options": [
+        "Proceed without clarifying your thought process",
+        "Ask the interviewer to clarify for you",
+        "Verbalize what you are thinking and state your expected outcomes",
+        "Revert to the previous step completely"
+      ],
+      "correctIndex": 2,
+      "explanation": "Thinking aloud helps clarify your logic and can lead to receiving guidance or correcting your path."
+    },
+    {
+      "id": "communication-mcq-05",
+      "type": "mcq",
+      "kind": "application",
+      "difficulty": 2,
+      "prompt": "During a case discussion, if new data contradicts your hypothesis, what should you do?",
+      "options": [
+        "Ignore the new data",
+        "Acknowledge it and pivot your analysis",
+        "Stick to your original hypothesis",
+        "Only communicate the new data to the interviewer"
+      ],
+      "correctIndex": 1,
+      "explanation": "Acknowledging new data and pivoting demonstrates adaptability and strong analytical skills."
+    },
+    {
+      "id": "communication-mcq-06",
+      "type": "mcq",
+      "kind": "application",
+      "difficulty": 2,
+      "prompt": "You have just completed a branch of analysis. What should you do next?",
+      "options": [
+        "Dive into the next branch without summarizing",
+        "Close the loop by stating your conclusions and whether the hypothesis holds",
+        "Skip to the conclusion",
+        "Ask the interviewer for their thoughts first"
+      ],
+      "correctIndex": 1,
+      "explanation": "Closing the loop ensures clarity in your thought process and confirms whether your hypothesis remains valid."
+    },
+    {
+      "id": "communication-short-01",
+      "type": "short_answer",
+      "kind": "application",
+      "difficulty": 2,
+      "prompt": "Explain how you would communicate your thought process during a difficult math problem in a case interview.",
+      "rubric": [
+        "Demonstrates understanding of math communication",
+        "Incorporates signposting",
+        "Expresses expected outcomes clearly",
+        "Shows awareness of confirming reasoning"
+      ],
+      "sampleAnswer": "While approaching the math problem, I would first state, 'I’m now examining the cost savings calculation.' Then, I'd discuss the inputs I plan to use and my expected outcomes, saying something like, 'I anticipate that this will yield approximately $40 million in savings, based on the input assumptions.' Throughout the calculation, I’ll keep verbalizing my process to keep the interviewer engaged and informed."
+    },
+    {
+      "id": "communication-short-02",
+      "type": "short_answer",
+      "kind": "application",
+      "difficulty": 2,
+      "prompt": "How would you structure your analysis at the beginning of a case?",
+      "rubric": [
+        "Identifies key components of structure",
+        "Explains prioritization of branches",
+        "Communicates clearly",
+        "Demonstrates awareness of the case context"
+      ],
+      "sampleAnswer": "At the start of a case, I would outline my analysis into three main parts, focusing on customer economics first due to its significant impact on overall profitability. I would explain my reasoning by stating that this area has the largest gap and thus requires immediate attention. This structured approach sets a clear framework for my upcoming analysis."
+    },
+    {
+      "id": "communication-short-03",
+      "type": "short_answer",
+      "kind": "application",
+      "difficulty": 2,
+      "prompt": "Describe a situation where you might need to checkpoint during your analysis with the interviewer.",
+      "rubric": [
+        "Identifies a scenario requiring checkpointing",
+        "Explains the importance of checkpointing",
+        "Demonstrates clarity in communication",
+        "Showcases ability to engage interviewer"
+      ],
+      "sampleAnswer": "A situation that would require checkpointing is when I’m deep into analyzing data and I realize that my conclusions may not align with the previous hypothesis. At this point, I would pause and say, 'Before I proceed further, can I confirm that this direction makes sense to you?' This helps ensure alignment with the interviewer and allows them to provide necessary feedback or redirect my focus."
+    },
+    {
+      "id": "communication-short-04",
+      "type": "short_answer",
+      "kind": "application",
+      "difficulty": 3,
+      "prompt": "How would you summarize your findings in a case interview after a significant analysis phase?",
+      "rubric": [
+        "Articulates main findings",
+        "Provides actionable insights",
+        "Demonstrates clarity in synthesis",
+        "Engages the interviewer effectively"
+      ],
+      "sampleAnswer": "After completing a major analysis phase, I would summarize my findings by stating, 'To recap, we have found that the revenue decline is primarily concentrated in Region B, driven by a mix shift rather than a drop in volume. Therefore, focusing our efforts on improving the product mix in this region seems crucial for recovery. Would you like me to explore more on this aspect or pivot to another area?'"
+    }
+  ]
+}

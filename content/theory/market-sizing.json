@@ -1,0 +1,194 @@
+{
+  "id": "market-sizing",
+  "section": "core",
+  "placeholder": false,
+  "tag": "Core Framework",
+  "title": "Market Sizing Framework",
+  "subtitle": "Estimate demand, revenue, or unit opportunity with structured assumptions that are transparent, segmentable, and sanity-checked.",
+  "blocks": [
+    {
+      "type": "prose",
+      "title": "When to use",
+      "body": "Use market sizing when the case asks how large an opportunity is, whether a market is attractive enough to enter, what share is realistic, or how to prioritize geographies, segments, or product lines. Typical triggers include new market entry, investment decisions, capacity planning, TAM/SAM/SOM discussions, and revenue forecasts for greenfield initiatives.\n\nThis framework is especially useful when the interviewer wants to test structured thinking under uncertainty rather than spreadsheet precision. It works across B2C volume businesses, B2B contract markets, subscription models, and industrial demand with identifiable unit drivers.\n\nDo not treat market sizing as a standalone answer in strategy cases. Size the market to inform a decision, then connect the estimate to competitive dynamics, economics, and feasibility. Avoid hiding behind false precision when assumptions drive most of the output."
+    },
+    {
+      "type": "tree",
+      "title": "Core structure",
+      "nodes": [
+        {
+          "label": "Market Size",
+          "sub": "Define what you are sizing: revenue, units, transactions, or installed base; state time horizon and geography",
+          "accent": "gold"
+        },
+        {
+          "label": "Segmentation",
+          "sub": "Split by customer type, geography, product tier, channel, or use case to avoid blended averages",
+          "accent": "accent"
+        },
+        {
+          "label": "Demand Drivers",
+          "sub": "Population, households, businesses, GDP, category spend, regulation, or category growth rates",
+          "accent": "accent"
+        },
+        {
+          "label": "Penetration / Adoption",
+          "sub": "Share of addressable population or businesses that buy or could buy the product",
+          "accent": "accent"
+        },
+        {
+          "label": "Frequency / Utilization",
+          "sub": "Purchases per year, usage hours, trips, seats filled, or capacity utilization",
+          "accent": "accent"
+        },
+        {
+          "label": "Price / ARPU",
+          "sub": "Average price per unit, contract value, subscription ARPU, or revenue per transaction",
+          "accent": "accent"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Key drivers deep dive",
+      "items": [
+        "Definition clarity: revenue versus units versus profit pool; annual versus cumulative; geographic boundary",
+        "Top-down logic: start from a credible anchor (population, GDP, industry revenue) and apply layered filters",
+        "Bottom-up logic: build from countable units (stores, machines, subscribers, fleet size) multiplied by throughput and price",
+        "Segment heterogeneity: enterprise versus consumer, urban versus rural, premium versus mass — each segment needs distinct assumptions",
+        "Penetration rates: category adoption, brand awareness, regulatory mandates, or substitution from adjacent products",
+        "Purchase frequency: one-time versus repeat; seasonality; contract renewal cycles; utilization caps",
+        "Pricing and mix: average selling price, discounting, bundling, and shift between product tiers",
+        "Market maturity: growth markets allow penetration expansion; mature markets rely on share shift or price",
+        "Substitutes and adjacencies: size the relevant wallet, not an artificially narrow label",
+        "Sanity checks: compare to known industry reports, competitor revenues, or household budget shares"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "How to run it in a live case",
+      "steps": [
+        "Confirm what is being sized, for which geography, and over what time period",
+        "Choose top-down, bottom-up, or hybrid based on available data and industry structure",
+        "Lay out the equation verbally before calculating so the interviewer can follow the logic",
+        "Segment the market when heterogeneity is material; calculate each segment separately",
+        "State assumptions explicitly and justify them with analogies, benchmarks, or common sense",
+        "Round aggressively to keep math tractable; track orders of magnitude, not false decimals",
+        "Perform the calculation cleanly; narrate each step and pause for directional feedback if needed",
+        "Sanity-check the result against a second method, competitor scale, or per-capita spend",
+        "Translate the size into strategic implications: attractive or not, share needed, growth headroom",
+        "Flag sensitivity: which assumptions move the answer most if the interviewer pushes"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Clarifying questions",
+      "items": [
+        "Are we sizing revenue, units, transactions, or something else?",
+        "Which geography and time horizon matter for this decision?",
+        "Is this the total market, serviceable market, or the client's obtainable share?",
+        "Who is the end customer and what is the primary purchase occasion?",
+        "Is demand driven by population, businesses, regulation, or replacement cycles?",
+        "Is the category growing, stable, or declining?",
+        "What is the typical purchase frequency and average price point?",
+        "Are there meaningful segments we should model separately?",
+        "Do substitutes or adjacent categories constrain the relevant wallet?",
+        "What level of precision does the decision require — directional or detailed?"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Quant / math hooks",
+      "items": [
+        "Market revenue = Customers × Penetration × Frequency × Price",
+        "Top-down: Total population × Relevant % × Adoption × Spend per buyer",
+        "Bottom-up: # of outlets/units × Sales per outlet × Price per unit",
+        "TAM / SAM / SOM layering for entry and share scenarios",
+        "Per-capita spend check: Market size ÷ Population = spend per person per year",
+        "Growth from penetration vs frequency vs price decomposition",
+        "Capacity-constrained markets: min(Demand, Supply capacity) × Utilization × Price",
+        "B2B: # of firms × Employees or sites × Spend per site × Contract length",
+        "Subscription: Subscribers × ARPU × Months; churn adjusts net active base",
+        "Sensitivity: rerun with penetration ±1–2 points or price ±10% to test robustness"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Mini walkthrough",
+      "steps": [
+        "The client wants to estimate annual U.S. revenue for a premium dog-walking subscription service.",
+        "I would segment by urban households with dogs, focusing on cities where density supports a subscription model.",
+        "Bottom-up: estimate number of target households, apply willingness-to-pay penetration, multiply by walks per month and subscription price.",
+        "Top-down sanity check: compare implied spend per dog-owning household to other pet services spend.",
+        "I would conclude with a range, state the binding assumptions (penetration and frequency), and note whether the market is large enough to support the client's growth target."
+      ]
+    },
+    {
+      "type": "list",
+      "title": "What good sounds like",
+      "items": [
+        "Before I calculate, I want to confirm we are sizing annual U.S. revenue, not global units",
+        "I will use a bottom-up approach because outlets and throughput are the natural drivers in this industry",
+        "My equation is households times adoption times trips per year times price per trip",
+        "I am assuming 15% penetration based on comparable subscription categories in urban markets",
+        "That implies roughly $2B — let me sanity-check that against total pet services spend",
+        "The estimate is most sensitive to penetration; if adoption is half as high, revenue halves",
+        "Directionally this is attractive, but share capture depends on competitive density we have not sized yet",
+        "So what: even at the low end of the range, the market supports the client's expansion thesis"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Common mistakes",
+      "items": [
+        "Starting calculation without defining revenue vs units or geographic scope",
+        "Using one blended average when segments differ materially in behavior or price",
+        "Choosing an implausible top-down anchor with no justification",
+        "Arithmetic errors from unrounded numbers and unnecessary decimal precision",
+        "Forgetting purchase frequency in consumer categories",
+        "Double-counting customers across overlapping segments",
+        "Ignoring substitutes that define the true wallet share",
+        "Presenting a point estimate without ranges or sensitivity",
+        "Skipping sanity checks against known industry or competitor scale",
+        "Sizing the market without linking the result to the strategic question"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Interviewer probes",
+      "items": [
+        "Walk me through your equation before you calculate",
+        "What if penetration is half your assumption?",
+        "How would you size this top-down instead?",
+        "Does your answer pass a per-capita or per-household sanity check?",
+        "Which segment is largest and why did you prioritize it?",
+        "How would the estimate change in a recession?",
+        "What data would you want to refine this estimate?",
+        "How do you get from total market to the client's realistic share?",
+        "What if price falls 20% due to competition?",
+        "Is this market growing from more buyers or more spend per buyer?"
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "How this connects to other frameworks",
+      "left": "Market sizing often precedes market entry, growth prioritization, and investment cases. It quantifies opportunity but does not prove attractiveness — economics, competition, and capability still determine go/no-go.",
+      "right": "Pair with profitability for margin pools, pricing for willingness-to-pay, competitive response for share capture, and operations for capacity-limited supply. In M&A, sizing informs synergy and revenue upside cases."
+    },
+    {
+      "type": "prose",
+      "title": "Pro tip",
+      "body": "Interviewers reward transparent logic more than a perfect number. State your equation early, round aggressively, narrate assumptions, and sanity-check with a second lens. The signal they want is whether you can decompose an ambiguous market into measurable drivers without getting lost in math."
+    },
+    {
+      "type": "list",
+      "title": "Practice prompts",
+      "items": [
+        "Estimate annual U.S. revenue for ride-hailing in a major metro.",
+        "Size the global market for enterprise cybersecurity software.",
+        "How many golf balls fit in a school bus — structure the approach, then quantify.",
+        "Estimate demand for EV charging stations in Europe over the next decade.",
+        "Size the addressable market for a direct-to-consumer meal-kit launch in the UK."
+      ]
+    }
+  ]
+}

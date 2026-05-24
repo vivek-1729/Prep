@@ -1,0 +1,194 @@
+{
+  "id": "pricing",
+  "section": "core",
+  "placeholder": false,
+  "tag": "Core Framework",
+  "title": "Pricing Framework",
+  "subtitle": "Set or change prices by aligning willingness to pay, competitive context, cost floor, and strategic objectives across segments and channels.",
+  "blocks": [
+    {
+      "type": "prose",
+      "title": "When to use",
+      "body": "Use the pricing framework when the case asks how to price a new product, whether to raise or lower prices, how to respond to competitor price moves, or how to fix margin compression through price. Typical triggers include launch pricing, premiumization, discounting discipline, subscription tier design, and inflation pass-through.\n\nThis framework is especially useful when demand elasticity, competitive benchmarks, and cost structure interact. It applies to B2C packaged goods, B2B contracts, SaaS, airlines, healthcare, and industrial bids where price is negotiated or list-based.\n\nDo not treat pricing as cost-plus alone. Value-based and competitive lenses matter, and volume reactions determine profit impact. Avoid recommending a price change without estimating volume and margin tradeoffs."
+    },
+    {
+      "type": "tree",
+      "title": "Core structure",
+      "nodes": [
+        {
+          "label": "Pricing Objective",
+          "sub": "Margin, share, penetration, surplus extraction, or competitive defense — define success metric",
+          "accent": "gold"
+        },
+        {
+          "label": "Customer Value",
+          "sub": "Willingness to pay, segmentation, price sensitivity, and economic value versus alternatives",
+          "accent": "accent"
+        },
+        {
+          "label": "Competitive Reference",
+          "sub": "Comparable products, price indices, switching costs, and expected rival reaction",
+          "accent": "accent"
+        },
+        {
+          "label": "Cost Floor",
+          "sub": "Variable cost, contribution margin target, and floor below which volume does not help",
+          "accent": "accent"
+        },
+        {
+          "label": "Price Architecture",
+          "sub": "List price, discounting, bundling, tiers, geographies, and channel price fences",
+          "accent": "accent"
+        },
+        {
+          "label": "Implementation",
+          "sub": "Communication, contract renegotiation, testing, and monitoring elasticity over time",
+          "accent": "accent"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Key drivers deep dive",
+      "items": [
+        "Willingness to pay: perceived benefits, reference prices, risk reduction, and emotional or status value",
+        "Price elasticity: volume response to price changes; varies by segment, channel, and competitive density",
+        "Segmentation: price fences by customer type, usage, geography, or feature tier to capture surplus",
+        "Competitive positioning: premium, parity, or value play; how price signals quality",
+        "Cost and margin: variable cost floor, contribution margin targets, and fixed-cost absorption at new volume",
+        "Product economics: attach rates, bundling, razors-and-blades, and subscription versus transactional models",
+        "Discounting discipline: promo depth, trade spend, and whether discounts erode reference price",
+        "Regulatory and contractual constraints: price caps, most-favored-nation clauses, and bid rules",
+        "Channel conflict: MAP policies, wholesale versus retail margin, and marketplace undercutting",
+        "Dynamic pricing: seasonality, yield management, and algorithmic adjustments in digital markets"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "How to run it in a live case",
+      "steps": [
+        "Clarify pricing objective: maximize profit, gain share, enter market, or retain customers",
+        "Segment customers and identify heterogeneity in willingness to pay and elasticity",
+        "Establish value drivers and benchmark against substitutes and competitors",
+        "Estimate cost floor and target contribution margin",
+        "Develop price options: single price, tiers, bundles, or geographic variations",
+        "Model profit impact: new price times expected volume minus variable costs",
+        "Anticipate competitive reaction and customer communication risks",
+        "Recommend price architecture and guardrails on discounting",
+        "Define rollout: pilot, phased increase, grandfathering, or contract renegotiation",
+        "Set metrics to monitor: volume, mix, churn, and competitive price index"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Clarifying questions",
+      "items": [
+        "Are we setting initial price, changing price, or responding to a competitor?",
+        "What is the primary objective: profit, share, or customer acquisition?",
+        "Who is the customer and what alternatives do they consider?",
+        "How differentiated is the product versus competitors?",
+        "What is the current price, margin, and discount structure?",
+        "How price-sensitive is demand — any historical elasticity data?",
+        "Are there contractual, regulatory, or channel constraints?",
+        "Will competitors likely match a price move?",
+        "Is the product sold alone, bundled, or on subscription?",
+        "What is the timeline and risk tolerance for customer pushback?"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Quant / math hooks",
+      "items": [
+        "Profit impact: (New price − Variable cost) × New volume − Old profit",
+        "Price elasticity: % change in volume ÷ % change in price",
+        "Breakeven volume for price cut: Lost margin per unit ÷ Margin per incremental unit",
+        "Contribution margin = Price − Variable cost",
+        "Consumer surplus capture: tiering to separate high vs low WTP segments",
+        "Promo lift analysis: incremental volume versus baseline and post-promo dip",
+        "Price waterfall: list price minus rebates, discounts, and logistics to net realization",
+        "SaaS ARPU and expansion revenue from upsell tiers",
+        "Bid pricing: cost floor plus risk-adjusted margin target",
+        "Inflation pass-through: required price increase % to hold margin if costs rise X%"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Mini walkthrough",
+      "steps": [
+        "A industrial adhesives manufacturer is considering a 8% list price increase amid raw material inflation.",
+        "I would clarify whether the goal is margin recovery or share defense versus private-label entrants.",
+        "On value, I would assess switching costs, spec-in status, and performance differentiation by customer segment.",
+        "On elasticity, I would estimate volume at risk in price-sensitive commodity accounts versus spec-in OEMs.",
+        "I would recommend segmented increases: full increase on differentiated lines, smaller increase on contested accounts with volume guardrails, and monitoring monthly churn in top accounts."
+      ]
+    },
+    {
+      "type": "list",
+      "title": "What good sounds like",
+      "items": [
+        "I want to anchor on willingness to pay before looking at cost-plus",
+        "My hypothesis is that elasticity is low in spec-in segments but high in distributor resale",
+        "A 8% price increase with 3% volume loss still raises profit given contribution margin",
+        "Competitors will likely match on commodities but not on patented formulations",
+        "I would use tiered packaging to capture premium segments without losing price-sensitive buyers",
+        "The risk is training customers to wait for promos — we need discount discipline",
+        "Net price realization matters more than list price given trade spend leakage",
+        "So what: increase prices on 60% of SKUs where WTP is highest; hold price on contested bids"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Common mistakes",
+      "items": [
+        "Cost-plus only without customer value or competitive context",
+        "Ignoring volume elasticity in profit calculations",
+        "Uniform price change across segments with different WTP",
+        "Underestimating competitor matching and share loss",
+        "Confusing list price with net realization after discounts",
+        "Premium pricing a commodity with low differentiation",
+        "Deep discounting that destroys reference price long term",
+        "No plan for customer communication or contract renegotiation",
+        "Missing channel conflict when online undercuts retail",
+        "Recommending price moves without quantified profit impact"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Interviewer probes",
+      "items": [
+        "Calculate profit impact if price rises 10% and volume falls 5%",
+        "How would you price a new product with no direct comparable?",
+        "What if the competitor does not match your increase?",
+        "How do you segment customers for tiered pricing?",
+        "When is penetration pricing rational versus profit maximization?",
+        "How would pricing differ in B2B contracts versus retail?",
+        "What metrics tell you the increase failed?",
+        "How do bundling and unbundling change willingness to pay?",
+        "What is your floor price if variable costs keep rising?",
+        "How would dynamic pricing work in this industry?"
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "How this connects to other frameworks",
+      "left": "Pricing sits inside profitability as the price lever on revenue and is central to competitive response when rivals move list prices. New product launches use pricing for penetration versus skimming decisions.",
+      "right": "Pair with market sizing for addressable demand, four Ps for promotion and placement alignment, growth for land-and-expand tiering, and operations when cost floor shifts. M&A may reset portfolio price architecture."
+    },
+    {
+      "type": "prose",
+      "title": "Pro tip",
+      "body": "Always tie price to profit, not revenue. Narrate elasticity assumptions explicitly and run a quick before-and-after contribution margin. Interviewers reward candidates who segment WTP and anticipate competitive reaction instead of debating abstract fair price."
+    },
+    {
+      "type": "list",
+      "title": "Practice prompts",
+      "items": [
+        "A airline is introducing basic economy. How should it price bundles?",
+        "A SaaS vendor wants to raise prices 20% on legacy customers. Structure the decision.",
+        "A CPG brand faces private-label pressure. Raise, hold, or invest in brand?",
+        "A hospital system is renegotiating payer contracts. How do you approach pricing?",
+        "A EV startup is pricing its first mass-market model. Skim or penetrate?"
+      ]
+    }
+  ]
+}

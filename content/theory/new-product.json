@@ -1,0 +1,199 @@
+{
+  "id": "new-product",
+  "section": "core",
+  "placeholder": false,
+  "tag": "Core Framework",
+  "title": "New Product Launch",
+  "subtitle": "An end-to-end structure for evaluating, designing, and executing a launch from opportunity sizing through go-to-market and risk control.",
+  "blocks": [
+    {
+      "type": "prose",
+      "title": "When to use",
+      "body": "Use the new product launch framework when the client is introducing a new SKU, service, feature, business line, or geographic offering and must decide whether to proceed, how to position, and how to commercialize. Typical triggers include innovation pipeline choices, startup scale-up, brand extension, digital product release, or recovery from a failed launch.\n\nThis framework is especially useful when the case spans market attractiveness, customer fit, economics, operations, and launch sequencing. It integrates market sizing, competitive positioning, pricing, channel strategy, and implementation risk in one narrative.\n\nDo not collapse a launch case into only market sizing or only marketing buzzwords. Many candidates skip unit economics, operational readiness, or competitive response, and recommend launch without a clear success metric or staged rollout plan."
+    },
+    {
+      "type": "tree",
+      "title": "Core structure",
+      "nodes": [
+        {
+          "label": "Launch Decision",
+          "sub": "Go / no-go based on market, fit, economics, readiness, and risk",
+          "accent": "gold"
+        },
+        {
+          "label": "Market Opportunity",
+          "sub": "Size, growth, segments, unmet needs, regulation, timing",
+          "accent": "accent"
+        },
+        {
+          "label": "Competitive Position",
+          "sub": "Alternatives, differentiation, barriers, expected rival response",
+          "accent": "accent"
+        },
+        {
+          "label": "Product & Economics",
+          "sub": "Value prop, COGS, pricing, margin, breakeven, capex",
+          "accent": "accent"
+        },
+        {
+          "label": "Go-to-Market",
+          "sub": "Channel, pricing architecture, promotion, sales, partnerships",
+          "accent": "accent"
+        },
+        {
+          "label": "Operations & Risk",
+          "sub": "Supply, quality, scale-up, legal, cannibalization, exit options",
+          "accent": "accent"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Key drivers deep dive",
+      "items": [
+        "Customer problem validation: severity, frequency, and willingness to pay for the new offer",
+        "Segment targeting: beachhead segment versus broad launch; jobs-to-be-done clarity",
+        "Market sizing: TAM/SAM/SOM with explicit assumptions on penetration and adoption curves",
+        "Category growth and lifecycle: whether launch rides tailwinds or fights maturity",
+        "Competitive gap: white space versus crowded me-too launches",
+        "Differentiation and proof points: technology, brand, network effects, or cost advantage",
+        "Pricing strategy: skimming, penetration, freemium, or tiered bundles; competitive price corridors",
+        "Unit economics: contribution margin, payback period, and sensitivity to volume shortfalls",
+        "Cannibalization and portfolio impact: net incremental revenue versus internal share shift",
+        "Channel choice: direct, retail, marketplace, enterprise sales; slotting and partner incentives",
+        "Launch marketing: awareness goals, trial drivers, and CAC versus LTV in repeat categories",
+        "Operational readiness: manufacturing capacity, QA, staffing, IT, and customer support",
+        "Regulatory and IP: approvals, claims, data privacy, and defensibility",
+        "Stage-gating: pilot, beta, regional rollout, and kill criteria if KPIs miss thresholds"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "How to run it in a live case",
+      "steps": [
+        "Clarify what is new: product line, feature, geography, or business model; define success metrics",
+        "Assess market opportunity and prioritize the initial target segment (beachhead)",
+        "Map competitors and substitutes; articulate why the client wins for that segment",
+        "Define the value proposition and minimum viable offer for launch v1",
+        "Build economics: price, cost, margin, investment, breakeven volume, and payback timing",
+        "Design go-to-market: channel, messaging, promotion, and sales motion aligned to segment",
+        "Test operational feasibility: supply, quality, scale, and customer service load",
+        "Identify risks: cannibalization, brand dilution, regulatory delay, and competitive retaliation",
+        "Recommend launch scope: pilot vs. full rollout, timeline, and investment phasing",
+        "Define KPIs and decision gates at 30/90/180 days with explicit pivot or stop rules"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Clarifying questions",
+      "items": [
+        "What customer problem does the new product solve and for whom?",
+        "Is this a new category entry or an extension of an existing brand?",
+        "What are launch success metrics: revenue, share, margin, or strategic positioning?",
+        "What is the expected price point and cost structure at launch versus at scale?",
+        "Who are the primary competitors and close substitutes today?",
+        "Which channel will reach the target customer fastest and most credibly?",
+        "What investment is required for R&D, capex, marketing, and sales enablement?",
+        "What is the risk of cannibalizing existing products?",
+        "Are there regulatory, safety, or certification hurdles before sale?",
+        "Does the client prefer a fast land-grab or a disciplined pilot learning approach?"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Quant / math hooks",
+      "items": [
+        "TAM = population or firms x adoption rate x annual spend per user",
+        "SOM = SAM x realistic share capture in the launch horizon",
+        "Contribution margin per unit = Price - Variable cost",
+        "Breakeven volume = Fixed launch and ongoing costs / Contribution margin per unit",
+        "Payback period = Upfront investment / Annual incremental profit",
+        "NPV or IRR on launch investment with scenario sensitivities",
+        "Customer acquisition cost and lifetime value for subscription or repeat purchases",
+        "Cannibalization rate applied to baseline revenue forecast",
+        "Capacity utilization and ramp curve for manufacturing or service delivery",
+        "Price-volume scenarios: penetration pricing vs. premium skimming outcomes"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Mini walkthrough",
+      "steps": [
+        "A personal care conglomerate considers launching a refillable deodorant line in Europe.",
+        "Market: sustainability-oriented segment is growing double digits but remains a minority of category users.",
+        "Competition: two indie brands own eco positioning; incumbents sell standard sticks with higher margin.",
+        "Product/economics: refill model lowers per-use COGS at scale but requires new dispenser capex and higher initial price.",
+        "GTM: start in e-commerce and specialty retail where eco shoppers over-index; partner with recycling messaging.",
+        "Risk: operational complexity and consumer habit change; recommend UK pilot, measure repeat refill rate before EU rollout."
+      ]
+    },
+    {
+      "type": "list",
+      "title": "What good sounds like",
+      "items": [
+        "I would start with a beachhead segment where unmet need and willingness to pay are highest",
+        "Launch is attractive only if incremental margin exceeds cannibalization and fixed launch costs",
+        "Differentiation is credible on sustainability only if operations can support refill logistics",
+        "A national rollout is premature; pilot in one geography with explicit kill criteria",
+        "Pricing should reward trial but protect contribution margin after introductory period",
+        "Competitive response likely is fast follower SKUs; speed and shelf contracts matter",
+        "Success metric is repeat purchase rate, not just launch-week awareness",
+        "So what: proceed with limited pilot, not full capex commitment, until unit economics validate"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Common mistakes",
+      "items": [
+        "Declaring launch without sizing the market or defining the target segment",
+        "Ignoring cannibalization and counting gross revenue as incremental",
+        "Underestimating operational and quality risks behind a glossy marketing plan",
+        "Using vanity metrics (awareness) instead of unit economics and retention",
+        "Copying competitor features without a differentiated value proposition",
+        "Full-scale rollout when a pilot would de-risk assumptions",
+        "Separating pricing from product cost realities at low volume",
+        "Neglecting channel partner incentives and listing requirements",
+        "No competitive response narrative",
+        "Failing to specify investment, timeline, and decision gates"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Interviewer probes",
+      "items": [
+        "Would you launch now or wait twelve months if regulation is pending?",
+        "How do you set introductory price without training customers to expect discounts?",
+        "What if first-year volume is 40% below plan?",
+        "Build vs. buy vs. partner for a critical technology component?",
+        "How would you limit cannibalization of the flagship SKU?",
+        "Which KPI would make you kill the product after the pilot?",
+        "How does launch strategy differ for B2B enterprise software?",
+        "What if the largest retailer refuses to list until year two?",
+        "How would you prioritize markets in a sequential global rollout?",
+        "What organizational capabilities must be in place day one?"
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "How this connects to other frameworks",
+      "left": "New product launch is the execution layer for innovation and growth cases. Market sizing quantifies opportunity; 3Cs and competitive analysis set positioning; 4Ps and pricing frameworks detail commercial levers; profitability validates economics. Use market entry logic when the launch is also a geographic or capability entry decision.",
+      "right": "After launch structure, drill into operations for scale-up, marketing mix for consumer tactics, and growth strategy for portfolio sequencing. M&A may be an alternative to organic launch if speed or technology gaps dominate."
+    },
+    {
+      "type": "prose",
+      "title": "Pro tip",
+      "body": "Treat launch as an investment decision with gates, not a creativity exercise. Interviewers want beachhead focus, quantified economics, operational credibility, and a phased plan with clear metrics that would make you stop as well as scale."
+    },
+    {
+      "type": "list",
+      "title": "Practice prompts",
+      "items": [
+        "A telecom operator should launch a streaming bundle. Structure the decision.",
+        "A pharma company weighs a biosimilar launch in a crowded therapy area.",
+        "A car OEM plans an EV model for fleet buyers. Assess launch readiness.",
+        "A fintech wants to add buy-now-pay-later to its app. Go or no-go?",
+        "A restaurant chain tests ghost kitchens in three cities. Design the pilot."
+      ]
+    }
+  ]
+}

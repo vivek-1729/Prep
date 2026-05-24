@@ -1,0 +1,25 @@
+{
+  "name": "case-prep",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "cases:validate": "node scripts/validate-cases.mjs",
+    "cases:audit": "node scripts/audit-case-questions.mjs",
+    "cases:public": "node scripts/build-cases-public.mjs",
+    "theory:shells": "node scripts/generate-theory-shells.mjs",
+    "theory:validate": "node scripts/validate-theory-json.mjs",
+    "quiz:generate": "node scripts/generate-theory-quizzes.mjs --all",
+    "quiz:validate": "node scripts/validate-theory-quizzes.mjs",
+    "quiz:coverage": "node scripts/quiz-coverage.mjs",
+    "smoke": "node scripts/smoke-ui.mjs",
+    "seed": "node scripts/seed-content.mjs",
+    "supabase:deploy": "node scripts/supabase-deploy.mjs",
+    "dev": "npm run dev --prefix web",
+    "build": "npm run cases:public && npm run build --prefix web"
+  },
+  "devDependencies": {
+    "@supabase/supabase-js": "^2.49.1",
+    "pg": "^8.16.0",
+    "playwright": "^1.50.1"
+  }
+}

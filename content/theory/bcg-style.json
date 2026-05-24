@@ -1,0 +1,102 @@
+{
+  "id": "bcg-style",
+  "section": "firm",
+  "placeholder": false,
+  "tag": "Firm Format",
+  "title": "BCG Case Style",
+  "subtitle": "Candidate-led with creative problem solving — you drive the investigation, request data, and connect exhibits to a clear recommendation.",
+  "blocks": [
+    {
+      "type": "prose",
+      "title": "When to use",
+      "body": "Use this module when preparing for BCG live interviews, the Casey chatbot assessment (where applicable), and written-case rounds in offices that use them. BCG cases reward candidates who propose a clear structure, update hypotheses with new information, and ask for the right data at the right time.\n\nThe app's BCG library cases — Foods Inc. (channel strategy with Big M Mart) and GenCo Healthcare (healthcare growth and portfolio) — reflect candidate-led pacing, exhibit-driven insights, and recommendations with implementation undertones."
+    },
+    {
+      "type": "list",
+      "title": "What to expect",
+      "items": [
+        "Candidate-led flow: you present structure and lead the case",
+        "Interviewer as data source — ask for exhibits, customer data, or competitor context",
+        "Creative and strategic questions beyond pure cost cutting",
+        "Chart and table interpretation with clear \"so what\"",
+        "Quantitative work embedded in business judgment, not only mental math speed",
+        "Possible written case (20-30 min read + structured memo) in some regions",
+        "Casey online assessment: structured written answers in a chat interface",
+        "Conversational tone with pushback when logic is weak or MECE breaks"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "How to prepare",
+      "steps": [
+        "Practice full candidate-led openings: framework, hypothesis, first branch, data requests",
+        "Run Foods Inc. and GenCo in the app — Guided then Free",
+        "Drill exhibit reading: hypothesis before looking, insight after looking",
+        "Prepare for written cases: timed reading, outline, answer-first memo (see Written Cases module)",
+        "If your office uses Casey, practice concise typed structure (see Online Assessments)",
+        "Build 3-4 industry snapshots (consumer, healthcare, tech) for quick context in cases",
+        "Debrief each mock: Did you drive? Did you ask for the right data? Was the close decisive?"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "How to practice in app",
+      "items": [
+        "Full Case Prep → Case Library → BCG → Foods Inc. (distribution strategy, Big M Mart growth, channel conflict)",
+        "GenCo Healthcare (portfolio and growth strategy — healthcare-specific structure and exhibits)",
+        "Use candidate-led format in simulation; explicitly ask the coach for exhibits when stuck",
+        "Guided mode: learn where to request data; Free mode: practice time management across branches",
+        "After each case, write a 3-sentence pyramid close without looking at notes",
+        "Cross-train with Theory → Communicating While Thinking and Synthesis & Close",
+        "If preparing written cases, pair with Written Cases module and time-box exhibit notes"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Common mistakes",
+      "items": [
+        "Waiting for the interviewer to feed the next step instead of driving",
+        "Framework too generic — not tailored to healthcare vs CPG vs tech",
+        "Asking for every possible dataset instead of prioritizing the hypothesis",
+        "Describing exhibits without implications for the recommendation",
+        "Analysis paralysis — too many branches, no synthesis mid-case",
+        "Recommendation that ignores tradeoffs between growth, margin, and channel conflict",
+        "Under-preparing written/Casey formats and only practicing live verbal cases",
+        "Over-talking without signposts — interviewer loses the thread",
+        "Brainstorming without prioritization or impact sizing"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Interviewer probes",
+      "items": [
+        "What data do you need next and why?",
+        "How would you structure this problem for the CEO?",
+        "Interpret this chart — what should the client do?",
+        "What are the top three drivers and how would you test them?",
+        "Push back on your recommendation — defend or revise",
+        "What did you not analyze that could change your mind?",
+        "How would you implement this in the organization?",
+        "Compare two strategic options with pros, cons, and risks",
+        "Summarize in 60 seconds for an executive audience",
+        "Written case: is your memo answer-first with exhibit citations?"
+      ]
+    },
+    {
+      "type": "prose",
+      "title": "Pro tip",
+      "body": "BCG interviewers often reward intellectual curiosity — link analysis to \"what would you do Monday morning?\" Foods Inc. is ideal for practicing channel tradeoffs; GenCo for healthcare nuance and portfolio logic. Drive the case like you own the engagement, but checkpoint when you pivot."
+    },
+    {
+      "type": "list",
+      "title": "Practice prompts",
+      "items": [
+        "Foods Inc.: should the cereal division double down on Big M Mart — structure and close",
+        "GenCo: prioritize growth initiatives with limited investment budget",
+        "Candidate-led drill: 30-minute case with at least three explicit data requests",
+        "Written drill: 25-minute read + one-page memo with recommendation and risks",
+        "Casey-style drill: typed answer with MECE bullets in under 8 minutes per question"
+      ]
+    }
+  ]
+}

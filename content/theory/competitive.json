@@ -1,0 +1,194 @@
+{
+  "id": "competitive",
+  "section": "core",
+  "placeholder": false,
+  "tag": "Core Framework",
+  "title": "Competitive Response",
+  "subtitle": "Decide how to react when a rival moves on price, product, capacity, or strategy — balancing share defense, profit, and long-term positioning.",
+  "blocks": [
+    {
+      "type": "prose",
+      "title": "When to use",
+      "body": "Use the competitive response framework when a competitor launches a product, cuts price, adds capacity, acquires a player, or enters your market. Typical triggers include share erosion, price wars, disruptive entrants, and strategic uncertainty about whether to match, ignore, or differentiate.\n\nThis framework is especially useful when the client must act under time pressure with incomplete information about rival intent and staying power. It applies across industries but requires tailoring to digital platforms with network effects, commodities with marginal cost pricing, and regulated markets with approval lags.\n\nDo not reflexively match competitor moves. Assess whether the threat is structural or tactical, whether the rival can sustain the move, and what response maximizes long-term economics. Avoid price wars without a clear path to profit recovery."
+    },
+    {
+      "type": "tree",
+      "title": "Core structure",
+      "nodes": [
+        {
+          "label": "Threat Assessment",
+          "sub": "What changed, who moved, magnitude, and which customers or segments are exposed",
+          "accent": "gold"
+        },
+        {
+          "label": "Competitor Intent",
+          "sub": "Share grab, capacity fill, exit signal, or structural disruption — test sustainability",
+          "accent": "accent"
+        },
+        {
+          "label": "Client Position",
+          "sub": "Share, differentiation, cost advantage, loyalty, and ability to absorb a fight",
+          "accent": "accent"
+        },
+        {
+          "label": "Response Options",
+          "sub": "Match, partial match, differentiate, bundle, segment fence, or hold price",
+          "accent": "accent"
+        },
+        {
+          "label": "Profit Impact",
+          "sub": "Volume, price, margin, and fixed-cost implications of each response",
+          "accent": "accent"
+        },
+        {
+          "label": "Execution & Signaling",
+          "sub": "Speed, communication, capacity, legal constraints, and follow-on moves",
+          "accent": "accent"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Key drivers deep dive",
+      "items": [
+        "Threat magnitude: share at risk, revenue exposure, and customer segments most likely to switch",
+        "Competitor economics: cost position, excess capacity, funding runway, and margin tolerance for a price war",
+        "Move type: price, product feature, service level, distribution, marketing spend, or M&A",
+        "Customer switching costs: contracts, integration, brand habit, and multi-year relationships",
+        "Differentiation buffer: proprietary tech, quality, network effects, or regulatory approvals",
+        "Asymmetric responses: innovate, bundle, reposition premium, or target niches instead of head-on match",
+        "Game theory and signaling: whether matching invites escalation or deters further aggression",
+        "Legal and regulatory limits: antitrust on collusion, predatory pricing standards, IP litigation",
+        "Internal constraints: plant capacity, sales force bandwidth, and cash to fund a prolonged fight",
+        "Long-term industry structure: whether response shapes consolidation or commoditization"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "How to run it in a live case",
+      "steps": [
+        "Clarify the competitive event: what happened, when, and which markets are affected",
+        "Quantify exposure: share, revenue, and margin at risk in vulnerable segments",
+        "Assess competitor intent and sustainability of their move",
+        "Evaluate client strengths: cost, brand, loyalty, and capacity to respond",
+        "Generate response options across price, product, marketing, and distribution",
+        "Model profit and share impact for each option under realistic volume assumptions",
+        "Consider second-order effects: rival counter-moves and industry price level",
+        "Recommend a primary response with guardrails and segments to protect",
+        "Define execution timeline, metrics, and exit criteria if the fight escalates",
+        "Synthesize strategic message: what capability or position you are reinforcing long term"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Clarifying questions",
+      "items": [
+        "What exactly did the competitor do and in which markets?",
+        "How large is the competitor and what is their cost position?",
+        "Which customer segments are most likely to defect?",
+        "Is our share stable nationally but eroding in a region or channel?",
+        "Do we have contractual or loyalty buffers?",
+        "Can the competitor sustain low prices — funding, capacity, or cost advantage?",
+        "What responses are feasible short term: price, product, service, capacity?",
+        "What are regulatory or legal constraints?",
+        "What is management willing to sacrifice: margin or share?",
+        "Is this a one-time tactical move or a structural shift?"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Quant / math hooks",
+      "items": [
+        "Revenue at risk: Exposed share × Market size × Price",
+        "Margin bridge if matching price: (New price − Cost) × Volume − prior profit",
+        "Elasticity scenario: share gained/lost per point of price gap",
+        "Cost advantage: competitor marginal cost vs client for same SKU",
+        "Capacity utilization: incremental volume needed to justify price cut",
+        "Promotional ROI: incremental contribution versus baseline",
+        "Customer lifetime value loss if churn increases X%",
+        "Break-even share to fund increased marketing spend",
+        "Game-tree thinking: payoff matrix for match vs hold strategies",
+        "War chest: months of cash burn at promotional intensity"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Mini walkthrough",
+      "steps": [
+        "A regional telecom competitor cut unlimited plan prices 15% in three states where our client leads.",
+        "I would size exposed subscribers and annual revenue at risk if churn rises 3–5 points.",
+        "I would assess whether the rival is filling excess network capacity or pursuing permanent share shift.",
+        "Response options: partial price match on mass tier, bundle streaming and fiber, or hold and reinforce premium service in business segment.",
+        "I would recommend targeted match in mass consumer with bundled differentiation, not a national price war, and monitor churn weekly with a six-month review trigger."
+      ]
+    },
+    {
+      "type": "list",
+      "title": "What good sounds like",
+      "items": [
+        "I want to quantify revenue at risk before choosing to match on price",
+        "My read is the competitor is clearing capacity — their margin floor may be lower than ours",
+        "Matching nationally destroys $200M margin; a segment-specific response limits exposure",
+        "We should reinforce differentiation on reliability rather than racing to the bottom",
+        "If we match, we need volume lift of X% just to hold profit — unlikely given elasticity",
+        "Signaling matters: a partial match deters further cuts without escalating industry pricing",
+        "Business customers are less price-sensitive — hold price there and defend with service SLAs",
+        "So what: localized promotional match plus bundle; do not reset national list price"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Common mistakes",
+      "items": [
+        "Automatic price matching without economics or segment view",
+        "Ignoring competitor cost advantage and sustainability",
+        "Treating all customers as equally likely to switch",
+        "Underestimating second-round competitive retaliation",
+        "Focusing on share without profit consequences",
+        "No asymmetric options beyond price — product or service neglected",
+        "Missing legal constraints on coordinated or predatory pricing",
+        "Slow execution when digital rivals move in weeks",
+        "Confusing temporary promotion with permanent price level change",
+        "No metrics or exit criteria for ending a price war"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Interviewer probes",
+      "items": [
+        "Would you match the price cut? Walk through the math.",
+        "What if the competitor has 20% lower unit cost?",
+        "How do you protect premium customers while fighting in mass market?",
+        "What non-price responses would you consider?",
+        "When should you ignore the competitor entirely?",
+        "How long can you sustain a promotional war?",
+        "What if two competitors move at once?",
+        "How does this differ in a network-effects platform?",
+        "What signals would make you escalate versus de-escalate?",
+        "How do you prevent a race to the bottom industry-wide?"
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "How this connects to other frameworks",
+      "left": "Competitive response intersects pricing for elasticity and profit bridges, profitability for margin tradeoffs, and market entry when a rival enters your geography. Porter and 3Cs deepen industry and competitor analysis.",
+      "right": "After choosing a response, use growth strategy for share recovery initiatives and operations for cost leadership if the fight becomes margin-based. M&A may be the response if consolidation is the industry answer."
+    },
+    {
+      "type": "prose",
+      "title": "Pro tip",
+      "body": "Treat competitive response as an economic decision, not a pride fight. Size exposure, test whether the rival can last, and present at least one non-price option. Interviewers reward candidates who avoid industry-wide price wars unless the client has a durable cost advantage."
+    },
+    {
+      "type": "list",
+      "title": "Practice prompts",
+      "items": [
+        "A low-cost airline enters your hub with 30% lower fares. How do you respond?",
+        "Amazon launches a private label next to your CPG product. What is your plan?",
+        "A SaaS startup offers freemium undercutting your enterprise tool. Structure the response.",
+        "Two competitors merge, creating a 40% share player. What should the client do?",
+        "A retailer match cuts online prices nationwide. Defend margin and share."
+      ]
+    }
+  ]
+}

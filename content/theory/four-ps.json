@@ -1,0 +1,198 @@
+{
+  "id": "four-ps",
+  "section": "core",
+  "placeholder": false,
+  "tag": "Core Framework",
+  "title": "4Ps",
+  "subtitle": "Product, Price, Place, and Promotion — the marketing mix for aligning offer, economics, distribution, and demand generation.",
+  "blocks": [
+    {
+      "type": "prose",
+      "title": "When to use",
+      "body": "Use the 4Ps when the case involves consumer or retail go-to-market choices: launching or repositioning a product, fixing declining sales, optimizing trade spend, channel conflict, or brand portfolio decisions. Typical triggers include share loss in a category, promotional inefficiency, distribution gaps, pricing architecture problems, or marketing ROI scrutiny.\n\nThis framework is especially useful in CPG, retail, e-commerce, hospitality, and B2C services where levers are tangible and interconnected. A price change affects perceived product value; place decisions (which channels stock the SKU) affect promotion effectiveness; product formulation drives willingness to pay.\n\nDo not force the 4Ps onto pure B2B industrial cases, cost-turnaround problems, or regulatory strategy unless marketing levers are central. Many candidates discuss four buckets in isolation without stating target segment, strategic position, or how Ps reinforce each other."
+    },
+    {
+      "type": "tree",
+      "title": "Core structure",
+      "nodes": [
+        {
+          "label": "Marketing Mix",
+          "sub": "Integrated levers to deliver value to a defined target segment",
+          "accent": "gold"
+        },
+        {
+          "label": "Product",
+          "sub": "Features, quality, design, portfolio, packaging, service layer, innovation pipeline",
+          "accent": "accent"
+        },
+        {
+          "label": "Price",
+          "sub": "List price, discounts, trade terms, bundling, premium vs. value architecture",
+          "accent": "accent"
+        },
+        {
+          "label": "Place",
+          "sub": "Channels, distribution breadth, shelf placement, e-commerce, availability, logistics",
+          "accent": "accent"
+        },
+        {
+          "label": "Promotion",
+          "sub": "Advertising, digital, in-store promo, PR, influencers, loyalty, sales force",
+          "accent": "accent"
+        },
+        {
+          "label": "Target Segment",
+          "sub": "Which customer the mix is designed for; anchor all four Ps here",
+          "accent": "accent"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Key drivers deep dive",
+      "items": [
+        "Product attributes: performance, reliability, ingredients, sustainability claims, and line extensions",
+        "Portfolio roles: hero SKU, traffic builder, premium image carrier, and rationalization of tail SKUs",
+        "Packaging and sizing: unit economics, pantry loading, and channel-appropriate formats",
+        "Price architecture: good-better-best tiers, opening price points, and competitive index targets",
+        "Promotional depth and frequency: trade promotions, coupons, and margin dilution from deep discounting",
+        "Elasticity and cross-effects: how price changes shift volume and category mix",
+        "Place coverage: numeric and weighted distribution, out-of-stocks, and regional gaps",
+        "Channel economics: margin splits, slotting, retailer power, and DTC versus wholesale",
+        "Omnichannel consistency: price parity, click-and-collect, and last-mile cost",
+        "Promotion mix ROI: TV versus search versus in-store display; diminishing returns by segment",
+        "Brand equity: awareness, consideration, and permission to charge premium",
+        "Competitive benchmarking: which rival owns which P and where white space exists",
+        "Regulatory and labeling constraints that bound product and promotion claims"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "How to run it in a live case",
+      "steps": [
+        "Define the target customer segment and the job the product solves for them",
+        "Clarify the strategic stance: premium, mass, value, or niche focus",
+        "Diagnose performance by P: is the issue awareness, availability, price perception, or product fit",
+        "Use data where possible: distribution, price index, promo lift, and SKU-level margin",
+        "Identify misalignments: e.g., premium product in deep-discount channels undermines brand",
+        "Prioritize the one or two Ps that move the business outcome; avoid boiling all four equally",
+        "Design integrated fixes: product change may require price and placement updates together",
+        "Quantify impact on volume, revenue, and contribution margin after trade spend",
+        "Plan retailer or partner implications when changing price or promotion",
+        "Recommend a test-and-learn or regional pilot before national rollout when uncertainty is high"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Clarifying questions",
+      "items": [
+        "Which customer segment and occasion are we trying to win?",
+        "How does our product compare on key attributes versus the category leader?",
+        "What is our price index versus competitors and private label?",
+        "Where are distribution gaps or chronic out-of-stocks?",
+        "What is the current promotional intensity and ROI by tactic?",
+        "Are sales declining due to volume, price, or mix?",
+        "Which channels are growing: grocery, club, convenience, e-commerce?",
+        "What are retailer requirements and power dynamics?",
+        "What margin does the client earn after trade and promotional spend?",
+        "Are there legal, labeling, or claim restrictions on product or advertising?"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Quant / math hooks",
+      "items": [
+        "Revenue = Price x Volume; decompose volume into distribution x velocity",
+        "Weighted distribution and numeric distribution by channel",
+        "Price elasticity: percent volume change per percent price change",
+        "Promotional lift and base vs. incremental volume during promotions",
+        "Trade spend as percent of gross sales and net price realization",
+        "Contribution margin per SKU after variable costs and promo",
+        "Marketing ROI: incremental margin divided by media or promo spend",
+        "Shelf share versus market share (fair share analysis)",
+        "Break-even on a new pack size or line extension",
+        "Cannibalization rate within portfolio when launching a flanker SKU"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Mini walkthrough",
+      "steps": [
+        "A snack brand lost 8 points of share over two years in US grocery despite stable marketing spend.",
+        "Product: formulation still competitive but packaging looks dated versus insurgent brands.",
+        "Price: list price is at parity but higher everyday depth of discount from rivals erodes perceived value.",
+        "Place: weighted distribution fell as two regional chains delisted slow-moving SKUs.",
+        "Promotion: heavy couponing lifts short-term volume but trains deal-seeking behavior.",
+        "Recommendation: refresh packaging, narrow deep discounts, reinvest in distribution recovery, and shift spend to digital targeted at households with kids."
+      ]
+    },
+    {
+      "type": "list",
+      "title": "What good sounds like",
+      "items": [
+        "I will anchor on the target household and which P is misaligned for them",
+        "The core issue is availability in winning channels, not product formulation",
+        "Deep promotions are buying volume but destroying brand premium and margin",
+        "A price increase only works if product differentiation justifies it for that segment",
+        "We should fix place before scaling promotion spend into empty shelves",
+        "Portfolio role clarity: this SKU should be a premium margin driver, not a traffic loss leader",
+        "Integrated plan: reposition product and reduce discount depth together",
+        "So what: fixing distribution alone could recover half the share gap with limited capex"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Common mistakes",
+      "items": [
+        "Treating the four Ps as independent checklists without a target segment",
+        "Recommending more advertising when distribution or product fit is the bottleneck",
+        "Ignoring trade spend and reporting only list price changes",
+        "Pushing premium positioning while selling primarily through deep-discount channels",
+        "Launching line extensions that cannibalize core SKUs without incremental category demand",
+        "Using 4Ps in B2B cases where solution selling and contracts dominate",
+        "Failing to quantify promo ROI and base volume erosion",
+        "Overlooking retailer power and slotting constraints on place decisions",
+        "Confusing short-term promo lifts with sustainable brand building",
+        "No prioritization across Ps when resources are constrained"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Interviewer probes",
+      "items": [
+        "Which P would you fix first with a fixed budget?",
+        "How would you measure success six months after a packaging refresh?",
+        "What if the largest retailer demands deeper trade terms?",
+        "Should the client launch a fighter brand at a lower price point?",
+        "How do you balance DTC margin with retail partner conflict?",
+        "When is it rational to delist a SKU?",
+        "How would elasticities differ online versus in-store?",
+        "What if competitors match a price cut immediately?",
+        "How would you redesign the price pack architecture for club stores?",
+        "What risks come from reducing promotional intensity?"
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "How this connects to other frameworks",
+      "left": "The 4Ps operationalize marketing strategy for consumer businesses. Use 3Cs first when the case requires choosing segment and competitive position; use 4Ps to decide specific mix levers. Profitability analysis validates whether mix changes improve contribution margin, not just volume.",
+      "right": "Connect to pricing frameworks for elasticity and architecture, new product launch for innovation timing, growth strategy for category expansion, competitive analysis for rival benchmarks, and operations for supply chain and in-stock execution behind place."
+    },
+    {
+      "type": "prose",
+      "title": "Pro tip",
+      "body": "Interviewers listen for integration: the four Ps should tell one coherent story for one customer. State which P is binding, quantify tradeoffs, and show you understand that promotion cannot fix a weak product or empty shelves."
+    },
+    {
+      "type": "list",
+      "title": "Practice prompts",
+      "items": [
+        "A cosmetics brand wants to grow share among Gen Z without eroding premium image.",
+        "A beer company is over-reliant on shallow price promotions. Restructure the mix.",
+        "A grocer's private label is cannibalizing national brands on shelf. Advise the manufacturer.",
+        "A DTC mattress brand considers entering wholesale. Evaluate 4P implications.",
+        "A food company plans a healthier line extension. Structure the launch levers."
+      ]
+    }
+  ]
+}

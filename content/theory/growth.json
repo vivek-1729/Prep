@@ -1,0 +1,194 @@
+{
+  "id": "growth",
+  "section": "core",
+  "placeholder": false,
+  "tag": "Core Framework",
+  "title": "Growth Strategy Framework",
+  "subtitle": "Identify and prioritize revenue growth levers across core expansion, adjacencies, and capability bets while protecting economics.",
+  "blocks": [
+    {
+      "type": "prose",
+      "title": "When to use",
+      "body": "Use the growth framework when the client needs to accelerate revenue, reverse stagnation, prioritize investments, or build a multi-year growth agenda. Typical triggers include flat organic growth, share loss, portfolio expansion, digital transformation, or investor pressure to scale.\n\nThis framework is especially useful when multiple growth paths exist and capital or management attention is constrained. It applies to consumer brands, B2B enterprises, SaaS, retail networks, and industrial companies with distinct core, adjacency, and transformational options.\n\nDo not treat growth as a brainstorming list without prioritization. Quantify potential, feasibility, and strategic fit. Avoid pursuing growth that destroys margins or distracts from fixing a broken core unless the case explicitly calls for turnaround versus expansion."
+    },
+    {
+      "type": "tree",
+      "title": "Core structure",
+      "nodes": [
+        {
+          "label": "Growth Objective",
+          "sub": "Revenue, share, users, or profit growth; time horizon and risk appetite",
+          "accent": "gold"
+        },
+        {
+          "label": "Core Growth",
+          "sub": "Same product/market: share gain, penetration, frequency, price/mix, churn reduction",
+          "accent": "accent"
+        },
+        {
+          "label": "Customer & Segment",
+          "sub": "New segments, geographies, personas, or enterprise vs SMB motion",
+          "accent": "accent"
+        },
+        {
+          "label": "Product & Innovation",
+          "sub": "New features, SKUs, services, subscriptions, or R&D pipeline",
+          "accent": "accent"
+        },
+        {
+          "label": "Channel & GTM",
+          "sub": "Distribution expansion, partnerships, digital, sales force, or marketplace",
+          "accent": "accent"
+        },
+        {
+          "label": "M&A & Partnerships",
+          "sub": "Inorganic acceleration, JVs, licensing, and ecosystem plays",
+          "accent": "accent"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Key drivers deep dive",
+      "items": [
+        "Market growth: ride category CAGR versus taking share in a slow market",
+        "Core penetration: unserved customers in existing geographies or under-penetrated categories",
+        "Share of wallet: cross-sell, bundling, and increasing spend per customer",
+        "Retention and churn: reducing leakage often cheaper than acquisition",
+        "Acquisition efficiency: CAC, payback, channel mix, and sales productivity",
+        "Pricing and mix: premium tiers, upsell, and reducing discount reliance",
+        "Innovation pipeline: new products with clear value proposition and launch readiness",
+        "Geographic expansion: replicate proven model versus adapt for local needs",
+        "Channel expansion: e-commerce, retail partners, inside sales, or platform distribution",
+        "Portfolio choices: divest low-growth assets to fund winners; focus versus diversification"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "How to run it in a live case",
+      "steps": [
+        "Clarify growth target, timeline, and whether profit or revenue is the primary metric",
+        "Diagnose current performance: where growth stalled — core, segment, channel, or product",
+        "Size the market and benchmark growth rates versus client trajectory",
+        "Map growth vectors across core, adjacency, and transformational buckets",
+        "Evaluate each lever on impact, feasibility, time to value, and margin implications",
+        "Prioritize using an 80/20 lens; avoid unfunded laundry lists",
+        "Deep-dive the top two levers with operational and financial detail",
+        "Stress-test risks: competitive reaction, capability gaps, and capital requirements",
+        "Synthesize a sequenced roadmap: quick wins, medium-term builds, optional bets",
+        "Define KPIs and investment asks tied to each initiative"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Clarifying questions",
+      "items": [
+        "What growth rate is required and over what horizon?",
+        "Is the problem market growth, share loss, or under-monetization?",
+        "Which products, segments, or geographies drive most revenue today?",
+        "Where has growth decelerated recently?",
+        "What is the current customer acquisition and retention performance?",
+        "Are margins acceptable for aggressive growth investment?",
+        "What capabilities exist: sales, product, digital, M&A?",
+        "How concentrated is revenue in a few customers or products?",
+        "What competitive moves are constraining growth?",
+        "Is the mandate organic-first or open to inorganic options?"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Quant / math hooks",
+      "items": [
+        "Revenue growth decomposition: market growth + share change + price/mix",
+        "Customer growth: New customers + Retained expansion − Churned revenue",
+        "LTV/CAC and payback period for acquisition investments",
+        "Same-store sales growth for retail: traffic × conversion × basket × price",
+        "SaaS: Net revenue retention = (Starting ARR + Expansion − Churn) ÷ Starting ARR",
+        "TAM penetration: Current share ÷ Addressable market headroom",
+        "Sales productivity: Revenue per rep × ramp time × quota attainment",
+        "Initiative ROI: incremental NPV versus investment and margin drag",
+        "Portfolio prioritization: impact × probability × strategic fit scoring",
+        "Breakeven on new channel: fixed launch cost ÷ contribution per order"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Mini walkthrough",
+      "steps": [
+        "A B2B payments company grew 8% last year but investors expect 20% annually.",
+        "I would decompose the gap: market growing 12%, implying share or monetization underperformance.",
+        "On core, I would analyze churn in SMB segment and sales cycle length in enterprise.",
+        "On vectors, I would compare international expansion, embedded finance APIs, and vertical SaaS partnerships.",
+        "I would prioritize API distribution for fastest scalable revenue with lower capex than greenfield country launches, while fixing SMB churn as a parallel quick win."
+      ]
+    },
+    {
+      "type": "list",
+      "title": "What good sounds like",
+      "items": [
+        "I want to separate market growth from share and monetization before ideating initiatives",
+        "My hypothesis is that churn in SMB, not lack of TAM, explains the growth gap",
+        "Core expansion in enterprise upsell has higher ROI than entering three new countries at once",
+        "I would rank initiatives on impact, feasibility, and time to revenue",
+        "This growth lever improves NRR but requires product investment — six-month payback",
+        "We should not chase revenue that dilutes margin without strategic rationale",
+        "Quick win: reduce churn 2 points; medium-term: API channel; optional bet: M&A in vertical SaaS",
+        "So what: reallocate sales capacity to enterprise expansion and fund API partnerships in Q1"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Common mistakes",
+      "items": [
+        "Brainstorming many ideas without prioritization or sizing",
+        "Ignoring churn and over-focusing on new customer acquisition",
+        "Pursuing adjacencies before fixing a weak core",
+        "Confusing revenue growth with healthy unit economics",
+        "Underestimating execution time and capability requirements",
+        "No competitive response view when gaining share",
+        "Treating all geographies or segments as equal opportunity",
+        "Missing channel conflict when expanding distribution",
+        "Inorganic growth without integration capacity",
+        "Recommendations without sequenced roadmap and KPIs"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Interviewer probes",
+      "items": [
+        "Rank three growth options and defend the top choice",
+        "What if the market is only growing 3% — how do you still hit 15%?",
+        "How would you reduce churn in a subscription business?",
+        "When is geographic expansion a mistake?",
+        "How do you trade growth versus margin?",
+        "What capabilities must you build first?",
+        "How would you measure success six months in?",
+        "What if a competitor copies your product extension?",
+        "Build versus partner for a new capability?",
+        "Which customer segment has the highest untapped potential?"
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "How this connects to other frameworks",
+      "left": "Growth strategy often follows profitability diagnosis when the mandate is to expand despite margin pressure, or market entry when growth requires new geographies. Competitive response explains share constraints.",
+      "right": "Use market sizing for headroom, pricing for monetization, operations for capacity to deliver, M&A for inorganic acceleration, and four Ps for go-to-market execution on new offers."
+    },
+    {
+      "type": "prose",
+      "title": "Pro tip",
+      "body": "Interviewers want prioritization, not a wish list. Start with why growth stalled, then present a short ranked set of levers with economics and timing. The best signal is linking each initiative to a measurable revenue bridge and saying what you would not do."
+    },
+    {
+      "type": "list",
+      "title": "Practice prompts",
+      "items": [
+        "A legacy bank needs digital revenue to grow 25% in three years. What levers?",
+        "A CPG brand is losing share to insurgents. Build a growth plan.",
+        "A mid-size SaaS company has high NRR but slowing new logos. Diagnose and fix.",
+        "A national retailer wants e-commerce to be 30% of sales. Structure the path.",
+        "A industrial OEM wants services revenue to double. How would you grow the line?"
+      ]
+    }
+  ]
+}

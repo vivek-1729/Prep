@@ -1,0 +1,225 @@
+[
+  {
+    "id": "mckinsey-beautify",
+    "title": "Beautify",
+    "firm": "McKinsey",
+    "source": "McKinsey Official",
+    "source_url": "https://www.mckinsey.com/careers/interviewing/beautify",
+    "type": "new_product_launch",
+    "secondary_type": "operations",
+    "industry": "Consumer Goods / Retail",
+    "difficulty": 2,
+    "format": "interviewer_led",
+    "opening_prompt": "Our client is Beautify, a global prestige cosmetics company that sells products mainly inside high-end department stores like Harrods and Shanghai No. 1, and online through specialty retailers like Sephora. Consumers are shifting to online shopping and too many beauty consultants are left working in empty department stores. Beautify's president and COO has engaged McKinsey to evaluate whether training the majority of beauty consultants to use virtual channels to connect with customers could be profitable for the company.",
+    "key_context": [
+      "Beautify produces makeup, fragrance, and skin care products under several brands",
+      "Beauty consultants are hired directly or through third-party agencies; Beautify pays for selection, training, and salaries",
+      "Consultants are managed independently by each brand in each country",
+      "The proposed shift: consultants become virtual social media-beauty advisors, selling through beautify.com and social platforms"
+    ],
+    "questions": [
+      {
+        "number": 1,
+        "type": "framework_structure",
+        "prompt": "Beautify is excited to support its current staff of beauty consultants on the journey to becoming virtual social media-beauty advisors. Consultants would still lead direct consumer engagement, maintain and grow a client base, sell products through their own pages on beautify.com, make appearances at major retail outlets, and be active on all social media platforms. What possible factors should Beautify consider when shifting this group of employees toward a new set of responsibilities?",
+        "what_tested": "Ability to structure an organizational change / transformation problem; people, process, technology thinking"
+      },
+      {
+        "number": 2,
+        "type": "qualitative_analysis",
+        "prompt": "One of the key areas that Beautify wants to understand is the reaction of current and potential new customers to the virtual social media-beauty advisors. Imagine you are a current Beautify customer who mostly shops at a local department store because you enjoy the high-touch service of in-store consultants. What features would make you consider switching to a mostly virtual sales experience?",
+        "what_tested": "Customer empathy, demand-side thinking, ability to think from a consumer perspective"
+      },
+      {
+        "number": 3,
+        "type": "case_math",
+        "prompt": "You want to ground the discussion in analysis — specifically, how long it will take for the investment to turn profitable (when incremental revenues exceed project costs). Assumptions: (1) 10% overall increase in incremental revenue in Year 1; (2) upfront investment: €50M IT + €25M training + €50M remodeling + €25M inventory = €150M total; (3) 5% annual depreciation on the upfront investment; (4) €10M all-in yearly operating costs starting Year 1; (5) Beautify's revenues are €1.3 billion. How many years would it take until the investment turns profitable?",
+        "given_data": {
+          "revenue": "€1.3 billion",
+          "incremental_revenue_pct": "10%",
+          "upfront_investment": "€150 million (€50M IT + €25M training + €50M remodeling + €25M inventory)",
+          "annual_depreciation": "5% of upfront investment = €7.5M/year",
+          "annual_operating_costs": "€10M/year"
+        },
+        "worked_solution": "Incremental revenue = 10% × €1.3B = €130M/year. Annual costs = €10M operating + €7.5M depreciation = €17.5M/year. Net annual benefit = €130M - €17.5M = €112.5M/year. Total investment to recover = €150M. Years to profitability = €150M ÷ €112.5M ≈ 1.3 years. So the investment turns profitable partway through Year 2.",
+        "what_tested": "Structured approach to break-even / payback period math; ability to talk through steps clearly"
+      },
+      {
+        "number": 4,
+        "type": "exhibit_interpretation",
+        "prompt": "Beautify is now considering how AI could enhance customer experience. The team generated data on how four top competitors' AI chatbots (Clarice, Lena, Jaki, Lola) have performed across various metrics since introduction. What does this data tell us about the potential benefits of using AI chatbots, and what would you recommend Beautify does next?",
+        "exhibit_description": "Chart showing metrics changes since AI chatbot introduction for four competitors — likely showing customer satisfaction, conversion rates, or engagement metrics",
+        "exhibit_url": "https://www.mckinsey.com/~/media/mckinsey/careers%20redesign/interviewing/beautify/beautify-exhibit-q4.png",
+        "what_tested": "Data interpretation, pattern recognition, ability to synthesize across competitors and form a recommendation"
+      }
+    ],
+    "framework_hint": "New Product Launch / Organizational Change: consider People (consultant readiness, training, incentives), Customers (demand for virtual service, willingness to switch), Technology (platform capabilities, social media infrastructure), Economics (cost-benefit, payback period)",
+    "key_themes": ["organizational transformation", "digital shift", "consumer behavior change", "investment payback"],
+    "interviewer_notes": "Classic McKinsey interviewer-led format. Q3 is the core math question — payback period. Q4 requires interpreting a visual exhibit. Candidate should drive toward a clear recommendation at the end."
+  },
+
+  {
+    "id": "mckinsey-diconsa",
+    "title": "Diconsa",
+    "firm": "McKinsey",
+    "source": "McKinsey Official",
+    "source_url": "https://www.mckinsey.com/careers/interviewing/diconsa",
+    "type": "market_entry",
+    "secondary_type": "social_impact",
+    "industry": "Financial Services / Public Sector",
+    "difficulty": 2,
+    "format": "interviewer_led",
+    "opening_prompt": "The Bill & Melinda Gates Foundation has asked McKinsey to design a basic financial-services offering for residents in remote communities in Mexico. The Mexican government owns and operates a chain of 22,000 stores called Diconsa throughout Mexico, which provide basic goods to rural populations. McKinsey has been asked to assess the possibility of using the Diconsa network to provide basic financial services — starting with dispensing government benefit payments and growing to include savings accounts, bill payments, insurance, and loans.",
+    "key_context": [
+      "Mexico's rural population is relatively poor and relies partly on government benefits",
+      "Most rural residents lack bank accounts and must travel long distances to collect benefits at state-owned bank branches",
+      "Travel to collect benefits is time-consuming and exposes people to crime risk",
+      "Diconsa has 22,000 stores supplied by central/regional warehouses and delivery trucks",
+      "The proposed service would start with benefit payments and expand to full financial products"
+    ],
+    "questions": [
+      {
+        "number": 1,
+        "type": "framework_structure",
+        "prompt": "What should the team investigate to determine whether the Diconsa network could and should be leveraged to provide a range of basic financial services to Mexico's rural population?",
+        "what_tested": "Ability to structure a feasibility assessment; thinking across demand, supply, operational, regulatory, and financial dimensions"
+      },
+      {
+        "number": 2,
+        "type": "case_math",
+        "prompt": "It currently costs a family 50 pesos/month in transportation and food to collect benefit payments. If benefits were available at local Diconsa stores: cost reduced by 30% for the 60% of rural population living furthest from a bank; cost reduced by 20% for the 40% living relatively close. Mexico's population is 140 million; 20% is rural; half of the rural population receives state benefits; average family size is 4. How much in total per year would be saved across all Mexican rural families receiving state benefits?",
+        "given_data": {
+          "current_monthly_cost_per_family": "50 pesos",
+          "population": "140 million",
+          "rural_pct": "20%",
+          "benefits_recipients_pct": "50% of rural",
+          "avg_family_size": "4",
+          "cost_reduction_far": "30% for 60% of rural population",
+          "cost_reduction_near": "20% for 40% of rural population"
+        },
+        "worked_solution": "Rural population = 140M × 20% = 28M. Families receiving benefits = 28M × 50% ÷ 4 = 3.5M families. Far families (60%) = 2.1M; saving = 50 × 30% = 15 pesos/month. Near families (40%) = 1.4M; saving = 50 × 20% = 10 pesos/month. Annual savings: Far = 2.1M × 15 × 12 = 378M pesos. Near = 1.4M × 10 × 12 = 168M pesos. Total = 546 million pesos per year.",
+        "what_tested": "Multi-step population math; careful segmentation; ability to organize and communicate calculations clearly"
+      },
+      {
+        "number": 3,
+        "type": "exhibit_interpretation",
+        "prompt": "The team conducted a survey in three regions of Mexico asking rural residents how much they agreed with statements about collecting benefits at their local Diconsa store. The exhibit shows average responses by region alongside data about Diconsa stores in each region (e.g. number of stores, condition, proximity). What are your observations and how would you explain these trends?",
+        "exhibit_description": "Two tables: (1) Average survey agreement scores by region for several attitude statements; (2) Diconsa store characteristics by region (number of stores, quality metrics, distance data)",
+        "exhibit_url": "https://www.mckinsey.com/~/media/mckinsey/careers%20redesign/interviewing/diconsa/diconsa-exhibit-q3.png",
+        "what_tested": "Ability to synthesize across two data sources; pattern identification; forming hypotheses about why attitudes differ"
+      },
+      {
+        "number": 4,
+        "type": "qualitative_analysis",
+        "prompt": "Representatives from the state-owned bank express concern about the challenges of offering basic financial products to a rural population with minimal financial education and significant crime and fraud. How could the bank sell these services effectively given these challenges?",
+        "what_tested": "Structured problem-solving around a people/change-management challenge; customer trust-building; practical recommendations under constraints"
+      }
+    ],
+    "framework_hint": "Market Entry / Feasibility: assess Demand (do rural residents want this? can they use it?), Supply/Operations (can Diconsa stores handle cash, security, transactions?), Financials (cost to implement vs. savings generated), Regulatory (financial services licensing), Risks (fraud, crime, trust)",
+    "key_themes": ["financial inclusion", "public sector", "last-mile distribution", "feasibility assessment"],
+    "interviewer_notes": "Unusual case because client is a foundation / government, not a for-profit. Candidate should recognize this changes the success metric — social impact matters alongside financial viability. Q2 math involves careful population segmentation."
+  },
+
+  {
+    "id": "mckinsey-electrolight",
+    "title": "Electro-Light",
+    "firm": "McKinsey",
+    "source": "McKinsey Official",
+    "source_url": "https://www.mckinsey.com/careers/interviewing/electrolight",
+    "type": "new_product_launch",
+    "secondary_type": "market_entry",
+    "industry": "Consumer Goods / Beverages",
+    "difficulty": 2,
+    "format": "interviewer_led",
+    "opening_prompt": "Our client is SuperSoda, a top-three beverage producer in the United States. SuperSoda is evaluating the launch of a new product — a flavored sports drink called Electro-Light. Unlike typical sports drinks that focus on energy replenishment via sugars, Electro-Light focuses on electrolyte replenishment with lower sugar content, aiming to capitalize on the trend away from high-sugar products. SuperSoda's VP of marketing has asked McKinsey to help analyze key factors surrounding the launch and SuperSoda's internal capabilities to support it.",
+    "key_context": [
+      "SuperSoda is an integrated beverage company — owns brand design, marketing, sales, production, bottling, packaging, and distribution",
+      "Has five large bottling plants and distribution agreements with major retailers",
+      "Electro-Light is a 16oz low-sugar electrolyte-focused sports drink",
+      "Two main competitors in the electrolyte segment: CoolSweat and RecoverPlus"
+    ],
+    "questions": [
+      {
+        "number": 1,
+        "type": "framework_structure",
+        "prompt": "What key factors should SuperSoda consider when deciding whether or not to launch Electro-Light?",
+        "what_tested": "New product launch framework; covering market, competition, company capability, financial viability"
+      },
+      {
+        "number": 2,
+        "type": "case_math",
+        "prompt": "Your team wants to understand what market share Electro-Light would need to break even. Additional data: Electro-Light launches in a 16oz format at $2 price to retailers; total fixed costs to launch = $40 million (marketing + production + distribution network upgrades); variable cost per bottle = $1.90 to produce and deliver. The US sports drink market data shows overall market size and the electrolyte drink segment share. What market share of the electrolyte drink market would Electro-Light need to capture to break even?",
+        "given_data": {
+          "price_per_bottle": "$2.00",
+          "variable_cost_per_bottle": "$1.90",
+          "contribution_margin_per_bottle": "$0.10",
+          "fixed_costs": "$40 million",
+          "exhibit_description": "US sports drink market size data with electrolyte segment share and competitor market shares"
+        },
+        "worked_solution": "Contribution margin = $2.00 - $1.90 = $0.10/bottle. Break-even volume = $40M ÷ $0.10 = 400 million bottles. From the exhibit, the US sports drink market is approximately 8 billion 8oz servings/year. Electrolyte segment = ~13% of sports drinks = ~1.04B 8oz servings. Converting to 16oz bottles: ~520M bottles in the electrolyte segment. Break-even share = 400M ÷ 520M ≈ ~77% — which reveals the economics are challenging, leading to the Q3 discussion. Note: exact market size comes from the exhibit; the key insight is the very thin margin making break-even very difficult.",
+        "what_tested": "Break-even analysis; contribution margin thinking; ability to use exhibit data in calculations"
+      },
+      {
+        "number": 3,
+        "type": "qualitative_analysis",
+        "prompt": "SuperSoda executives believe the company's position as a top-three beverage company gives it strategic impetus to achieve the desired market share. What would SuperSoda need to do to gain the required market share for Electro-Light following its launch?",
+        "what_tested": "Go-to-market strategy; leveraging existing capabilities (distribution, retail relationships, production); marketing and positioning thinking"
+      }
+    ],
+    "framework_hint": "New Product Launch: (1) Market — is the electrolyte segment growing? who is the target customer? (2) Competition — how entrenched are CoolSweat and RecoverPlus? what's their response? (3) Company — does SuperSoda have the capabilities? what needs investment? (4) Financials — break-even, margin, payback",
+    "key_themes": ["product launch", "break-even analysis", "consumer trends", "go-to-market strategy"],
+    "interviewer_notes": "Q2 is the pivotal math question — break-even analysis with thin margins. The math should reveal that achieving profitability is very hard, which naturally leads into a strategic discussion in Q3 about whether/how to proceed. Good candidates connect Q2 findings to Q3 recommendations."
+  },
+
+  {
+    "id": "mckinsey-talbot-trucks",
+    "title": "Talbot Trucks",
+    "firm": "McKinsey",
+    "source": "McKinsey Official",
+    "source_url": "https://www.mckinsey.com/careers/interviewing/talbot-trucks",
+    "type": "market_entry",
+    "secondary_type": "operations",
+    "industry": "Industrials / Automotive",
+    "difficulty": 2,
+    "format": "interviewer_led",
+    "opening_prompt": "Our client is Talbot Trucks, a Europe-based private truck OEM that produces and sells trucks globally and is considered a leader in quality manufacturing. Its customers include large trucking companies with thousands of trucks and smaller owner-operators. Talbot Trucks wants to explore reducing the carbon footprint of its fleet and is specifically asking about electric trucks (eTrucks). The CEO has engaged McKinsey to determine the attractiveness of an investment in eTruck manufacturing for the European market.",
+    "key_context": [
+      "Talbot Trucks is a private, Europe-based OEM with global sales",
+      "Primary customers: large fleet operators and owner-operators (smaller)",
+      "eTrucks differ from diesel in design (e-motor + batteries vs combustion) and refueling (slow charging vs quick diesel refill)",
+      "The technology shift is disruptive for both manufacturer and customer",
+      "There is a significant driver shortage in the market (relevant context for TCO analysis)"
+    ],
+    "questions": [
+      {
+        "number": 1,
+        "type": "framework_structure",
+        "prompt": "What information would you want to collect to understand the attractiveness for Talbot Trucks in producing and selling eTrucks in Europe?",
+        "what_tested": "Investment attractiveness framework; covering market demand, competitive landscape, company capability, financial returns, regulatory environment"
+      },
+      {
+        "number": 2,
+        "type": "exhibit_interpretation",
+        "prompt": "The team investigated the major cost drivers for buying and operating one diesel truck — known as total cost of ownership (TCO). You are given a comparison of TCO for a diesel truck vs. an eTruck. Additional context: 'Other' costs include tolls, insurance, taxes; diesel trucks cost €100,000 with no residual value; there is a significant driver shortage in the market. What can you infer about the differences in TCO between diesel trucks and eTrucks?",
+        "exhibit_description": "Bar or waterfall chart comparing total cost of ownership components (purchase price, fuel/energy, maintenance, driver costs, other) for diesel vs eTruck over vehicle lifetime",
+        "exhibit_url": "https://www.mckinsey.com/~/media/mckinsey/careers%20redesign/interviewing/talbot%20trucks/talbot%20trucks_exhibits_vf.png",
+        "what_tested": "Data interpretation; ability to identify key cost drivers; drawing non-obvious inferences (e.g. driver shortage hints at autonomous potential)"
+      },
+      {
+        "number": 3,
+        "type": "case_math",
+        "prompt": "After focus groups, the team concluded that the total cost of an eTruck needs to equal that of a diesel truck to be attractive to customers. A Talbot Trucks diesel truck costs €100,000. Using the TCO data from Q2 (which shows eTrucks have lower operating costs over their lifetime), what is the maximum price Talbot Trucks can charge for its eTruck so that total cost of ownership equals that of the diesel truck?",
+        "given_data": {
+          "diesel_truck_price": "€100,000",
+          "diesel_truck_residual_value": "€0",
+          "key_insight": "eTruck has lower fuel and maintenance costs over its lifetime; the question is how much more expensive the purchase price can be to offset those savings"
+        },
+        "worked_solution": "The logic: eTruck TCO = diesel TCO. eTruck purchase price + eTruck operating costs = diesel purchase price + diesel operating costs. Therefore: max eTruck price = diesel price + (diesel operating costs - eTruck operating costs). The exact number requires reading the TCO exhibit. The approach is: identify lifetime operating cost savings of eTruck vs diesel, add those savings to the €100,000 diesel purchase price to get maximum acceptable eTruck price.",
+        "what_tested": "TCO / pricing math; working backwards from a constraint; structured approach to a multi-variable calculation"
+      }
+    ],
+    "framework_hint": "Investment Attractiveness / Market Entry: (1) Market — is there demand for eTrucks in Europe? regulatory tailwinds? (2) Competition — who else is making eTrucks? Talbot's differentiation? (3) Company — does Talbot have manufacturing capability? supply chain for batteries? (4) Financials — what's the return on investment? what price can they charge? (5) Customer — what do fleet operators and owner-operators actually need?",
+    "key_themes": ["electric vehicles", "total cost of ownership", "investment attractiveness", "sustainability transition"],
+    "interviewer_notes": "Strong industrial / sustainability case. Q2 requires careful exhibit reading — candidate should identify that eTrucks likely have higher upfront cost but lower fuel and maintenance costs. The driver shortage mention is a red herring / bonus insight (eTrucks may eventually be more compatible with autonomous driving). Q3 is a classic max-price / TCO parity calculation."
+  }
+]

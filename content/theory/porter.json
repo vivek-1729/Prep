@@ -1,0 +1,197 @@
+{
+  "id": "porter",
+  "section": "core",
+  "placeholder": false,
+  "tag": "Core Framework",
+  "title": "Porter's Five Forces",
+  "subtitle": "A structured lens for assessing industry attractiveness, competitive intensity, and where profit pools are likely to be captured or eroded.",
+  "blocks": [
+    {
+      "type": "prose",
+      "title": "When to use",
+      "body": "Use Porter's Five Forces when the case asks whether an industry is attractive, why margins are compressed industry-wide, how competition will evolve, or whether the client should enter, expand, or exit a market. Typical triggers include market entry, investment decisions, pricing pressure across the sector, supplier or buyer consolidation, or strategic planning at the industry level rather than only inside the firm.\n\nThis framework is especially useful when profitability issues appear structural rather than company-specific, when evaluating long-term industry economics, or when comparing multiple verticals or geographies. It works well in fragmented consumer markets, capital-intensive manufacturing, airlines, telecom, healthcare payers, and any case where power dynamics between industry participants drive returns.\n\nDo not use Five Forces as a substitute for company-specific diagnosis when the problem is clearly internal execution, cost structure, or a single client's P&L. Many candidates list the five forces mechanically without ranking which force actually moves industry profit today, or without linking forces to concrete strategic implications for the client."
+    },
+    {
+      "type": "tree",
+      "title": "Core structure",
+      "nodes": [
+        {
+          "label": "Industry Attractiveness",
+          "sub": "Sustainable profit potential given structure; not the same as short-term growth",
+          "accent": "gold"
+        },
+        {
+          "label": "Rivalry Among Existing Competitors",
+          "sub": "Number, concentration, growth rate, differentiation, switching costs, exit barriers",
+          "accent": "accent"
+        },
+        {
+          "label": "Threat of New Entrants",
+          "sub": "Barriers: scale, capital, regulation, brand, distribution, learning curve, retaliation",
+          "accent": "accent"
+        },
+        {
+          "label": "Threat of Substitutes",
+          "sub": "Alternative solutions on price-performance; elasticity of substitution",
+          "accent": "accent"
+        },
+        {
+          "label": "Bargaining Power of Suppliers",
+          "sub": "Concentration, uniqueness, switching costs, forward integration threat",
+          "accent": "accent"
+        },
+        {
+          "label": "Bargaining Power of Buyers",
+          "sub": "Concentration, price sensitivity, information, backward integration, low switching costs",
+          "accent": "accent"
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Key drivers deep dive",
+      "items": [
+        "Rivalry intensity: industry growth versus zero-sum share fights; fixed-cost structures that incentivize price wars; product homogeneity and excess capacity",
+        "Concentration and balance: whether a few large players discipline price or many small players fragment the market",
+        "Differentiation and switching costs: branded goods, installed base, contracts, and integration that reduce pure price competition",
+        "Exit barriers: sunk assets, labor agreements, regulatory licenses, and emotional or strategic reasons to stay in a losing market",
+        "Entrant barriers: minimum efficient scale, capex, patents, licenses, access to channels, and network effects that protect incumbents",
+        "Expected retaliation: credible price wars, capacity additions, or bundling that deter entry even when static barriers look low",
+        "Substitute trajectory: technology shifts, business-model disruption, and cross-category competition (e.g., streaming vs. cable)",
+        "Supplier power: input scarcity, specialty components, labor unions, and single-source dependencies that squeeze margins",
+        "Buyer power: large retailers or procurement organizations, transparent pricing, and ability to multi-source or private-label",
+        "Complementors (optional extension): platforms, standards, and ecosystems that can raise or lower collective industry profit",
+        "Regulation and public policy: pricing caps, licensing, environmental rules, and trade policy that reshape force balance",
+        "Profit pool mapping: which layer of the value chain (manufacturing, distribution, retail, software) captures margin today"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "How to run it in a live case",
+      "steps": [
+        "Clarify the decision: enter, stay, invest, divest, or defend share; define the relevant industry boundary and geography",
+        "State an initial view on overall industry attractiveness before walking all five forces in detail",
+        "Assess each force with evidence: concentration data, growth rates, margin trends, and recent competitive moves",
+        "Rank the one or two forces that most constrain industry profit for this case; avoid equal weight on all five",
+        "Explain causal links: how a force translates into pricing pressure, capex needs, or share instability",
+        "Compare to adjacent industries or historical periods if the case is about change over time",
+        "Translate industry structure into client-specific strategy: where to play, how to win, and what to avoid",
+        "Quantify where possible: market growth, HHI or share concentration, margin benchmarks, capex per entrant",
+        "Synthesize: attractive or unattractive industry, which force is the binding constraint, and what the client should do",
+        "Recommend actions that shift forces in the client's favor (differentiation, integration, scale, niche focus, regulation)"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Clarifying questions",
+      "items": [
+        "How do we define the industry boundary: product, customer need, or value chain stage?",
+        "Is industry profitability rising, stable, or declining over the last several years?",
+        "How concentrated is the market and has share shifted recently?",
+        "What is industry growth versus GDP or adjacent categories?",
+        "Are products differentiated or largely commoditized?",
+        "What are typical barriers to entry: capital, regulation, brand, distribution?",
+        "Who are the largest suppliers and buyers, and how concentrated are they?",
+        "Are substitutes gaining share or improving on price-performance?",
+        "Have there been recent price wars, capacity additions, or new entrants?",
+        "Does the client aim to shape industry structure or merely compete within it?"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Quant / math hooks",
+      "items": [
+        "Market growth rate and implied capacity utilization effects on rivalry",
+        "Herfindahl-Hirschman Index or top-N share concentration as rivalry proxy",
+        "Industry average operating margin, ROIC, or EBITDA margin benchmarks",
+        "Minimum efficient scale and fixed-cost share of total cost (drives price wars)",
+        "Capex required for a new plant, store network, or fleet as entrant barrier",
+        "Switching cost estimation: contract breakage, retraining, or integration cost as percent of spend",
+        "Supplier concentration: share of cost from top suppliers",
+        "Buyer concentration: percent of industry revenue from largest customers",
+        "Substitute cross-price elasticity when pricing cases intersect Five Forces",
+        "Profit pool split: margin by value-chain stage (manufacturer vs. distributor vs. retailer)"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Mini walkthrough",
+      "steps": [
+        "The client is a regional airline evaluating whether to enter a new domestic route market.",
+        "I would first define the relevant industry as short-haul air travel in that country, not global aviation.",
+        "Rivalry appears high: several carriers, similar fleets, and price-sensitive leisure and SME travelers.",
+        "Entrant barriers include slot access, fleet capex, and safety regulation, but low-cost models have lowered effective barriers.",
+        "Buyer power is significant on comparison sites; substitutes include rail and videoconferencing for some segments.",
+        "My conclusion is moderate attractiveness unless the client can secure slots, build loyalty on a thin route, and avoid a fare war."
+      ]
+    },
+    {
+      "type": "list",
+      "title": "What good sounds like",
+      "items": [
+        "I want to assess industry attractiveness before recommending whether the client should enter",
+        "The binding constraint appears to be intense rivalry driven by excess capacity, not supplier power",
+        "New entry is possible but retaliation from incumbents with scale makes head-on entry risky",
+        "Substitutes are gaining on convenience and cost, which caps pricing power for the whole industry",
+        "The client should focus on a defensible niche where buyer power and rivalry are weaker",
+        "Industry margins are structurally lower than company-specific execution can fix alone",
+        "I would rank forces by impact: rivalry first, then buyer power, then entrants",
+        "So what: even a well-run player may earn subpar returns if industry structure stays unfavorable"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Common mistakes",
+      "items": [
+        "Listing five forces without prioritizing which ones matter for this industry and decision",
+        "Confusing industry attractiveness with company attractiveness or brand strength",
+        "Using generic textbook examples instead of case-specific evidence",
+        "Ignoring industry definition and comparing unrelated competitors",
+        "Treating all forces as static rather than discussing how technology or regulation shifts them",
+        "Forgetting complements and ecosystem dynamics in platform or two-sided markets",
+        "Stopping at industry analysis without client-specific strategic recommendations",
+        "Equating high industry growth with high profitability (growth can intensify rivalry)",
+        "Overlooking exit barriers that keep unprofitable competitors in the market",
+        "Failing to connect forces to quantified margin or share implications"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Interviewer probes",
+      "items": [
+        "Which single force would you try to weaken if you were the industry leader?",
+        "How would digital disruption change substitute threat over five years?",
+        "If regulation tightens entry, how does that affect rivalry among incumbents?",
+        "Would vertical integration with suppliers or buyers improve the client's position?",
+        "How does your assessment change for a niche premium player versus a cost leader?",
+        "What if a well-funded entrant ignores short-term profits to gain share?",
+        "How do network effects alter traditional Five Forces logic?",
+        "Is the industry consolidating, and what happens to margins post-consolidation?",
+        "How would you test whether buyer power or rivalry is the primary margin driver?",
+        "When would you recommend exit despite the client's strong internal capabilities?"
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "How this connects to other frameworks",
+      "left": "Five Forces explains industry-level profit potential and competitive pressure. It pairs with the 3Cs when you need to translate industry structure into how the client should win against customers and competitors. Use profitability frameworks when the case is firm-specific; use Five Forces when economics are industry-wide or entry or investment is on the table.",
+      "right": "Natural follow-ons include competitive strategy (cost vs. differentiation), market sizing for growth context, market entry for go/no-go, M&A for consolidation effects on rivalry, and pricing when buyer power or rivalry caps price. Operations and cost frameworks matter after you conclude the client can earn attractive returns despite structure."
+    },
+    {
+      "type": "prose",
+      "title": "Pro tip",
+      "body": "Interviewers reward candidates who treat Five Forces as a prioritization tool, not a checklist. Name the force that binds industry profit, explain why with facts, and show how the client's strategy either accepts that structure or deliberately shifts one force in its favor."
+    },
+    {
+      "type": "list",
+      "title": "Practice prompts",
+      "items": [
+        "Should a private equity firm invest in a fragmented dental services market?",
+        "A streaming entrant is considering sports rights. Assess industry attractiveness.",
+        "Industry margins fell 300 bps while revenues grew. Is this rivalry or buyer power?",
+        "A chemical producer faces rising input costs. How do supplier and buyer forces interact?",
+        "Two airlines are merging. How does consolidation change Five Forces outcomes?"
+      ]
+    }
+  ]
+}
