@@ -2,6 +2,11 @@ import { handleCaseCoachPost } from './case-coach-handler.mjs';
 import { handleCaseInterviewPost } from './case-interview-handler.mjs';
 import { handleCasesGet } from './cases-api-handler.mjs';
 import { handleChatPost } from './chat-handler.mjs';
+import {
+  handleVoiceStatusGet,
+  handleVoiceSttPost,
+  handleVoiceTtsPost,
+} from './voice-handler.mjs';
 
 /**
  * Vercel-style mock response for connect-style middleware.
@@ -60,6 +65,21 @@ export async function dispatchApi(url, method, body, res) {
 
   if (url === '/api/case-interview' && method === 'POST') {
     await handleCaseInterviewPost(body, mockRes);
+    return true;
+  }
+
+  if (url === '/api/voice/status' && method === 'GET') {
+    handleVoiceStatusGet(mockRes);
+    return true;
+  }
+
+  if (url === '/api/voice/stt' && method === 'POST') {
+    await handleVoiceSttPost(body, mockRes);
+    return true;
+  }
+
+  if (url === '/api/voice/tts' && method === 'POST') {
+    await handleVoiceTtsPost(body, mockRes);
     return true;
   }
 

@@ -86,6 +86,8 @@ Sign in with the magic link at `VITE_ALLOWED_EMAIL`. AI calls go to `ai-proxy` (
 
 Without Supabase, `npm run dev` still works: theory + quizzes from generated snapshots; coach uses `/api/chat` with `OPENAI_API_KEY` in `.env.local`.
 
+**Talk mode** (Practice → toggle): requires `DEEPGRAM_API_KEY` in repo root `.env` / `.env.local` or `web/.env.local`. Uses `/api/voice/stt` and `/api/voice/tts` (VAD in browser, keys server-side).
+
 ### 7. Deploy Vercel
 
 - **Root directory:** `web`
@@ -117,6 +119,6 @@ Without Supabase, `npm run dev` still works: theory + quizzes from generated sna
 | 1 | UI shell, design, local content |
 | 2 | Supabase auth + persistence + ai-proxy |
 | 3 | Content fill, PEI drill, written case |
-| 4 | Voice (Deepgram) |
+| 4 | Voice (Deepgram) — talk mode in Free Case + practice drills |
 
 The original prototype is `consulting-prep.jsx` (superseded).

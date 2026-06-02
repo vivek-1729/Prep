@@ -15,23 +15,11 @@ function apiPlugin() {
           return
         }
 
-        if (req.method === 'GET' && url === '/api/cases') {
+        if (req.method === 'GET' && (url === '/api/cases' || url === '/api/voice/status')) {
           try {
-            const { handleCasesGet } = await import('./lib/cases-api-handler.mjs')
-            const mockRes = {
-              statusCode: 200,
-              status(code) {
-                this.statusCode = code
-                res.statusCode = code
-                return this
-              },
-              json(obj) {
-                res.statusCode = this.statusCode
-                res.setHeader('Content-Type', 'application/json')
-                res.end(JSON.stringify(obj))
-              },
-            }
-            handleCasesGet(mockRes)
+            const { dispatchApi } = await import('./lib/api-router.mjs')
+            const handled = await dispatchApi(url, 'GET', null, res)
+            if (!handled) next()
           } catch (e) {
             console.error(e)
             res.statusCode = 500
@@ -53,7 +41,7 @@ function apiPlugin() {
         req.on('end', async () => {
           try {
             const parsed = body ? JSON.parse(body) : {}
-            const handled = await dispatchApi(url, req.method, parsed, res)
+            const handled = await dispatchApi(url, req.method ?? 'POST', parsed, res)
             if (!handled) next()
           } catch (e) {
             console.error(e)

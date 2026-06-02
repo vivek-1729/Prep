@@ -1,13 +1,16 @@
-import { useState, useRef, useEffect } from 'react';
+import { useState, useRef, useEffect, useCallback } from 'react';
 import { streamChat } from '../../lib/ai';
 import { streamCaseInterview } from '../../lib/case-interview-api';
 import { saveCaseSession } from '../../lib/db';
 import { loadCases } from '../../lib/content';
 import { useProgress } from '../../hooks/useProgress';
+import { useTalkMode } from '../../hooks/useTalkMode';
 import { CASE_GOAL } from '../../lib/supabase';
+import { readTalkModePreference, writeTalkModePreference } from '../../lib/talk-mode-preference';
 import { ModuleHeader } from '../../components/ModuleHeader';
 import { PlaceholderState } from '../../components/PlaceholderState';
 import { LoadingDot } from '../../components/LoadingDot';
+import { TalkModePanel, TalkModeToggle } from '../../components/TalkModePanel';
 import { CaseBrief } from '../../components/CaseBrief';
 import { CaseLibrary } from './CaseLibrary';
 import { CaseQuestionPractice, CaseQuestionProgressBar } from './CaseQuestionPractice';
@@ -71,8 +74,12 @@ export function FullCasePrep({ casesCompleted = 0 }) {
   const [input, setInput] = useState('');
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState(null);
+  const [talkMode, setTalkMode] = useState(readTalkModePreference);
+  const [talkEngage, setTalkEngage] = useState(0);
+  const [talkIntro, setTalkIntro] = useState(null);
   const startedAtRef = useRef(null);
   const endRef = useRef(null);
+  const messagesRef = useRef([]);
 
   useEffect(() => {
     loadCases().then((rows) => {
@@ -81,7 +88,27 @@ export function FullCasePrep({ casesCompleted = 0 }) {
     });
   }, []);
 
+  useEffect(() => {
+    messagesRef.current = messages;
+  }, [messages]);
+
   const scroll = () => setTimeout(() => endRef.current?.scrollIntoView({ behavior: 'smooth' }), 50);
+
+  const engageTalk = (speech) => {
+    if (speech?.trim()) setTalkIntro(speech.trim());
+    setTalkEngage((n) => n + 1);
+  };
+
+  const onTalkModeChange = (next) => {
+    setTalkMode(next);
+    writeTalkModePreference(next);
+    if (next && view === 'chat' && mode === 'free') {
+      const last = [...messagesRef.current].reverse().find((m) => m.role === 'interviewer' && m.text);
+      engageTalk(last?.text);
+    } else {
+      setTalkIntro(null);
+    }
+  };
 
   const startInterview = async (interviewMode, caseCtx) => {
     setMode(interviewMode);
@@ -121,6 +148,9 @@ export function FullCasePrep({ casesCompleted = 0 }) {
         );
       }
       setMessages([{ role: 'interviewer', text: intro }]);
+      if (talkMode && interviewMode === 'free') {
+        engageTalk(intro);
+      }
     } catch (e) {
       setError(e.message);
     } finally {
@@ -148,57 +178,85 @@ export function FullCasePrep({ casesCompleted = 0 }) {
     }
   };
 
+  const processUserTurn = useCallback(
+    async (userMsg) => {
+      const prev = messagesRef.current;
+      const next = [...prev, { role: 'user', text: userMsg }];
+      setMessages(next);
+      setLoading(true);
+      setError(null);
+
+      const apiMessages = next.map((m) => ({
+        role: m.role === 'user' ? 'user' : 'assistant',
+        content: m.text,
+      }));
+
+      const system =
+        mode === 'guided'
+          ? 'You are an MBB case interviewer running a guided case. Guide clarifying questions → structure → analysis → synthesis.'
+          : 'You are a senior MBB interviewer. Present a realistic case and respond naturally. Debrief at the end.';
+
+      try {
+        let response = '';
+        setMessages((p) => [...p, { role: 'interviewer', text: '', streaming: true }]);
+        if (selectedCase?.id && (mode === 'guided' || mode === 'free')) {
+          await streamCaseInterview(
+            { caseId: selectedCase.id, mode, messages: apiMessages },
+            (chunk) => {
+              response += chunk;
+              setMessages((p) => {
+                const copy = [...p];
+                copy[copy.length - 1] = { role: 'interviewer', text: response, streaming: true };
+                return copy;
+              });
+            }
+          );
+        } else {
+          await streamChat({ messages: apiMessages, system }, (chunk) => {
+            response += chunk;
+            setMessages((p) => {
+              const copy = [...p];
+              copy[copy.length - 1] = { role: 'interviewer', text: response, streaming: true };
+              return copy;
+            });
+          });
+        }
+        setMessages((p) => {
+          const copy = [...p];
+          copy[copy.length - 1] = { role: 'interviewer', text: response };
+          return copy;
+        });
+        scroll();
+        return response;
+      } catch (e) {
+        setError(e.message);
+        throw e;
+      } finally {
+        setLoading(false);
+      }
+    },
+    [mode, selectedCase]
+  );
+
   const sendMessage = async () => {
     if (!input.trim() || loading) return;
     const userMsg = input.trim();
     setInput('');
-    const next = [...messages, { role: 'user', text: userMsg }];
-    setMessages(next);
-    setLoading(true);
-    setError(null);
-
-    const apiMessages = next.map((m) => ({
-      role: m.role === 'user' ? 'user' : 'assistant',
-      content: m.text,
-    }));
-
-    try {
-      let response = '';
-      setMessages((prev) => [...prev, { role: 'interviewer', text: '', streaming: true }]);
-      if (selectedCase?.id && (mode === 'guided' || mode === 'free')) {
-        await streamCaseInterview(
-          { caseId: selectedCase.id, mode, messages: apiMessages },
-          (chunk) => {
-            response += chunk;
-            setMessages((prev) => {
-              const copy = [...prev];
-              copy[copy.length - 1] = { role: 'interviewer', text: response, streaming: true };
-              return copy;
-            });
-          }
-        );
-      } else {
-        await streamChat({ messages: apiMessages }, (chunk) => {
-          response += chunk;
-          setMessages((prev) => {
-            const copy = [...prev];
-            copy[copy.length - 1] = { role: 'interviewer', text: response, streaming: true };
-            return copy;
-          });
-        });
-      }
-      setMessages((prev) => {
-        const copy = [...prev];
-        copy[copy.length - 1] = { role: 'interviewer', text: response };
-        return copy;
-      });
-    } catch (e) {
-      setError(e.message);
-    } finally {
-      setLoading(false);
-      scroll();
-    }
+    await processUserTurn(userMsg);
   };
+
+  const talkSessionId = `${mode}-${selectedCase?.id ?? 'generic'}-${startedAtRef.current ?? 0}-${talkEngage}`;
+  const talkActive = view === 'chat' && mode === 'free' && messages.length > 0;
+
+  const { phase: talkPhase, configured: voiceConfigured, error: talkError, liveTranscript, bargeIn } =
+    useTalkMode({
+      enabled: talkMode,
+      active: talkActive,
+      sessionId: talkSessionId,
+      initialSpeech: talkIntro,
+      onTurn: processUserTurn,
+      onUserTranscript: (text) => setInput(text),
+    });
 
   const reset = async () => {
     await persistSession();
@@ -207,6 +265,7 @@ export function FullCasePrep({ casesCompleted = 0 }) {
     setSelectedCase(null);
     setMessages([]);
     setError(null);
+    setTalkIntro(null);
     startedAtRef.current = null;
   };
 
@@ -280,6 +339,14 @@ export function FullCasePrep({ casesCompleted = 0 }) {
               {selectedCase.format_label}
             </span>
           )}
+          {mode === 'free' && (
+            <TalkModeToggle
+              enabled={talkMode}
+              onChange={onTalkModeChange}
+              configured={voiceConfigured}
+              disabled={loading || messages.length === 0}
+            />
+          )}
           {selectedCase?.questions?.length > 0 && (
             <button
               type="button"
@@ -291,8 +358,10 @@ export function FullCasePrep({ casesCompleted = 0 }) {
             </button>
           )}
         </div>
-        {error && <p style={{ color: 'var(--wrong)', marginBottom: 12 }}>{error}</p>}
-        <div className="chat-window">
+        {(error || talkError) && (
+          <p style={{ color: 'var(--wrong)', marginBottom: 12 }}>{error || talkError}</p>
+        )}
+        <div className={`chat-window ${talkMode ? 'chat-window--talk' : ''}`}>
           <div className="chat-messages">
             {messages.length === 0 && loading && (
               <div style={{ textAlign: 'center', margin: 'auto', color: 'var(--muted)' }}>
@@ -328,11 +397,18 @@ export function FullCasePrep({ casesCompleted = 0 }) {
               type="button"
               className="btn btn-primary"
               onClick={sendMessage}
-              disabled={loading || !input.trim() || messages.length === 0}
+              disabled={loading || !input.trim() || messages.length === 0 || talkMode}
             >
               Send
             </button>
           </div>
+          <TalkModePanel
+            visible={talkMode}
+            phase={talkPhase}
+            liveTranscript={liveTranscript}
+            error={talkError}
+            onBargeIn={bargeIn}
+          />
         </div>
       </div>
     );

@@ -48,3 +48,7 @@ export async function streamCaseInterview({ caseId, mode, messages }, onChunk) {
   }
   return text;
 }
+
+export async function completeCaseInterview(opts) {
+  return streamCaseInterview(opts, () => {});
+}

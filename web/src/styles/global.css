@@ -1663,3 +1663,155 @@ body {
   color: var(--text);
   white-space: pre-wrap;
 }
+
+/* Talk mode */
+.talk-mode-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12.5px;
+  color: var(--muted);
+  cursor: pointer;
+  user-select: none;
+}
+
+.talk-mode-toggle--disabled {
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+.talk-mode-toggle input {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.talk-mode-toggle-track {
+  width: 36px;
+  height: 20px;
+  border-radius: 10px;
+  background: var(--border);
+  position: relative;
+  transition: background 0.2s;
+}
+
+.talk-mode-toggle-track::after {
+  content: '';
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--text);
+  transition: transform 0.2s;
+}
+
+.talk-mode-toggle input:checked + .talk-mode-toggle-track {
+  background: var(--accent);
+}
+
+.talk-mode-toggle input:checked + .talk-mode-toggle-track::after {
+  transform: translateX(16px);
+}
+
+.talk-mode-hint {
+  font-size: 11.5px;
+  color: var(--muted);
+}
+
+.talk-mode-panel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 20px 16px;
+  border-top: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.talk-mode-status {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text);
+  margin: 0;
+}
+
+.talk-mode-transcript {
+  font-size: 12px;
+  color: var(--muted);
+  text-align: center;
+  max-width: 480px;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.talk-mode-error {
+  font-size: 12px;
+  color: var(--wrong);
+  margin: 0;
+}
+
+.talk-orb {
+  position: relative;
+  width: 72px;
+  height: 72px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  padding: 0;
+}
+
+.talk-orb-core {
+  position: absolute;
+  inset: 18px;
+  border-radius: 50%;
+  background: var(--accent);
+  opacity: 0.85;
+  transition: transform 0.2s, opacity 0.2s;
+}
+
+.talk-orb-ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 2px solid var(--accent);
+  opacity: 0.35;
+}
+
+.talk-orb--listening .talk-orb-ring {
+  animation: talk-pulse 1.2s ease-in-out infinite;
+}
+
+.talk-orb--listening .talk-orb-core {
+  animation: talk-pulse 1.2s ease-in-out infinite reverse;
+}
+
+.talk-orb--speaking .talk-orb-core {
+  animation: talk-speak 0.6s ease-in-out infinite;
+}
+
+.talk-orb--thinking .talk-orb-core {
+  opacity: 0.5;
+  animation: talk-think 1s linear infinite;
+}
+
+@keyframes talk-pulse {
+  0%, 100% { transform: scale(1); opacity: 0.35; }
+  50% { transform: scale(1.08); opacity: 0.7; }
+}
+
+@keyframes talk-speak {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.06); }
+}
+
+@keyframes talk-think {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.chat-window--talk .chat-input-row {
+  opacity: 0.45;
+}
